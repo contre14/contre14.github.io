@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NSF droplet-impact research — Alexander Contreras</title>
+<title>Benchtop testing and MATLAB automation — Alexander Contreras</title>
 <meta name="description" content="Benchtop droplet-impact testing, standardized procedures, and MATLAB data reduction for solid propellant binder research. Co-author, npj Advanced Manufacturing (2024).">
 <meta property="og:type" content="website">
-<meta property="og:title" content="NSF droplet-impact research — Alexander Contreras">
+<meta property="og:title" content="Benchtop testing and MATLAB automation — Alexander Contreras">
 <meta property="og:description" content="Benchtop droplet-impact testing, standardized procedures, and MATLAB data reduction for solid propellant binder research. Co-author, npj Advanced Manufacturing (2024).">
 <meta property="og:url" content="https://contre14.github.io/nsf-wetting-research.html">
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
@@ -34,78 +34,58 @@
 <section class="case-head">
   <div class="container">
     <p class="crumbs"><a href="experience.html">Work</a> / NSF droplet-impact research</p>
-    <p class="eyebrow">Test engineering · CSULB Space &amp; Combustion Lab</p>
-    <h1>Three years of benchtop testing that ended in a peer-reviewed paper</h1>
-    <p class="role-line">NSF CSU-LSAMP Undergraduate Researcher · PI: Dr. Joseph Kalman · Jun 2021 – May 2024</p>
-    <p class="summary">Droplet-impact testing for solid propellant binder research. I ran the tests, made the benchtop setup repeatable, and automated the MATLAB analysis behind a co-authored paper in npj Advanced Manufacturing.</p>
-    <div class="result-strip"><div><b>3 years</b><span>of benchtop droplet-impact testing</span></div><div><b>15,000 fps</b><span>high-speed imaging</span></div><div><b>100+</b><span>test videos reduced by my MATLAB pipeline</span></div><div><b>1 paper</b><span>co-author, npj Advanced Manufacturing (2024)</span></div></div>
-    <p class="strip-note">Measured work. The paper&rsquo;s findings are a team result.</p>
-    <dl class="fact-strip"><div><dt>Team</dt><dd>Six authors. Four ran tests and analysis</dd></div><div><dt>Duration</dt><dd>3 years</dd></div><div><dt>Tools</dt><dd>MATLAB, high-speed imaging at 15,000 fps</dd></div><div><dt>Status</dt><dd>Published 2024</dd></div></dl>
-  </div>
-</section>
-<section class="section" style="padding-top:8px;padding-bottom:40px">
-  <div class="container">
+    <h1>Benchtop testing and MATLAB automation for binder wettability</h1>
+    <p class="role-line">NSF CSU-LSAMP Undergraduate Researcher · CSULB Space &amp; Combustion Lab · PI: Dr. Joseph Kalman · Jun 2021 – May 2024</p>
+    <p class="summary">Binder-jet printing of solid rocket propellant depends on how a binder droplet wets ammonium perchlorate. I ran the droplet-impact tests, tightened the test procedure, and built the MATLAB pipeline that pulls the measurements out of each high-speed video.</p>
+    <p class="outcome"><b>Outcome</b>One pipeline reduced 100+ test videos to the same three measurements and cut my analysis time per video by an estimated 50%. The data fed a peer-reviewed paper, which is a team result.</p>
+    <p class="case-meta">Six authors, four on tests and analysis · 3 years · MATLAB, high-speed imaging at 15,000 fps</p>
     <figure class="case-hero">
           <a href="assets/img/wetting-highspeed.jpg" target="_blank" rel="noopener"><img src="assets/img/wetting-highspeed.jpg" width="1400" height="490" alt="Droplet-impact test rig and a high-speed image sequence of a droplet spreading"></a>
-          <figcaption>The droplet-impact rig and a high-speed spreading sequence from the published paper.</figcaption>
+          <figcaption>The droplet-impact rig and one spreading sequence. From every frame the pipeline extracts spread diameter, contact angle, and contact-line velocity. Figure from the published paper (CC BY-NC-ND 4.0).</figcaption>
         </figure>
+    <nav class="case-jump" aria-label="On this page"><a href="#problem">Problem</a><a href="#my-work">My Work</a><a href="#result">Result</a><a href="#sources">Sources</a></nav>
   </div>
 </section>
-
-<section class="case-section">
+<section class="case-section" id="problem">
   <div class="container">
     <h2>Problem</h2>
-    <div class="case-item">
+    <div class="case-item case-item--full">
       <div>
-        <p>Binder-jet 3D printing of solid rocket propellant depends on how a binder droplet wets ammonium perchlorate after impact. The lab needed to measure how polybutadiene binder structure changes that spreading.</p>
-        <p>Two things made it hard. Spreading is over in milliseconds, so each test produces thousands of sub-millimeter frames that cannot be measured by hand. And the benchtop setup was not yet repeatable, so results varied from run to run.</p>
-      </div>
-      <div class="table-wrap">
+        <p>The lab needed to measure how the structure of a polybutadiene binder changes the way a droplet spreads after it hits a surface. Two things made that hard.</p>
+        <p>Spreading is over in milliseconds, so each test produces thousands of sub-millimeter frames that cannot be measured by hand. And the benchtop setup was not yet repeatable, so results varied from run to run.</p>
+        <details class="more-detail">
+          <summary>Technical details: test conditions</summary>
+          <div class="table-wrap">
         <table class="req-table">
           <caption>Test conditions, from the processing code and the paper.</caption>
           <thead><tr><th>Item</th><th>Value</th></tr></thead>
           <tbody>
             <tr><td>Imaging</td><td>High-speed video at 15,000 fps</td></tr>
-            <tr><td>Substrate</td><td>Heated surface at 80 °C</td></tr>
+            <tr><td>Substrate</td><td>Heated surface at 80 &deg;C</td></tr>
             <tr><td>Data set</td><td>100+ test videos</td></tr>
             <tr><td>Outputs</td><td>Spread diameter, dynamic contact angle, contact-line velocity</td></tr>
           </tbody>
         </table>
       </div>
+        </details>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="case-section">
+<section class="case-section" id="my-work">
   <div class="container">
     <h2>My Work</h2>
-    <div class="case-item case-item--full">
-      <p>The paper has six authors. Four of us conducted experiments and analyzed data, the PI was responsible for the concept, and three authors wrote the manuscript. My part was running tests, tightening the procedure, and automating the data reduction.</p>
-    </div>
-
-    <div class="case-item">
-      <div>
-        <h3>Making the test repeatable</h3>
-        <p>I inspected the test hardware before runs, wrote and updated the standardized procedures, and kept quality control records. That turned an unreliable benchtop setup into a repeatable test.</p>
-        <p>Each week I documented results, troubleshooting findings, and corrective actions in a technical report to the lab, which improved measurement accuracy and data validity over time.</p>
-        <h3 style="margin-top:22px">Where it started</h3>
-        <p>The work began as my first-year LSAMP project on non-Newtonian binder fluids under oscillatory forcing, which I presented at the 2022 Week of RSCA.</p>
-      </div>
-      <figure class="case-fig">
-          <a href="assets/img/rsca-poster-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rsca-poster-full.jpg" width="1200" height="900" loading="lazy" alt="Research poster on non-Newtonian fluids under oscillatory forcing"></a>
-          <figcaption>My 2022 Week of RSCA poster, the first-year project the paper grew from.</figcaption>
-        </figure>
-    </div>
 
     <div class="case-item case-item--full">
       <div>
         <h3>Automating the analysis in MATLAB <span class="key">Key decision</span></h3>
-        <p>Measuring frames by hand would have limited the study to a handful of tests. I automated the MATLAB analysis instead, so every video goes through the same steps and produces the same standardized plots and tables.</p>
+        <p>Measuring frames by hand would have limited the study to a handful of tests and made each result depend on who measured it. I automated the analysis so every video goes through the same steps and produces the same plots and tables.</p>
         <ul class="wins">
-          <li>Freefall analysis by circle detection to get initial droplet diameter D₀ and impact velocity U₀</li>
-          <li>Per-frame spreading: spread diameter, dynamic contact angle from a cubic edge fit, and contact-line velocity by finite differencing</li>
-          <li>Pixel-to-millimeter calibration and contact-line detection once per test, then automated cropping across the sequence</li>
-          <li>Results normalized to spread ratio D/D₀ against dimensionless time t* = t·U₀/D₀ and exported for the figures</li>
+          <li>Calibrate pixels to millimeters and mark the contact line once per test, then crop the whole sequence automatically</li>
+          <li>Freefall frames: circle detection gives the initial droplet diameter D₀ and impact velocity U₀</li>
+          <li>Spreading frames: spread diameter, dynamic contact angle from a cubic edge fit, and contact-line velocity by finite differencing</li>
+          <li>Normalize to spread ratio D/D₀ against dimensionless time t* = t·U₀/D₀ and export for the figures</li>
         </ul>
         <figure class="case-fig" style="margin-top:18px">
           <div style="background:#1b2129;border:1px solid var(--line);border-radius:12px;padding:16px">
@@ -185,22 +165,36 @@
         </figure>
       </div>
     </div>
+
+    <div class="case-item">
+      <div>
+        <h3>Making the test repeatable</h3>
+        <p>I inspected the test hardware before runs, wrote and updated the standardized procedures, and kept quality control records. Over time that turned an unreliable benchtop setup into a repeatable test.</p>
+        <p>Each week I documented results, troubleshooting findings, and corrective actions in a technical report to the lab.</p>
+        <h3 style="margin-top:22px">Who did what</h3>
+        <p>The paper has six authors. Four of us ran experiments and analyzed data, the PI was responsible for the concept, and three authors wrote the manuscript. My part was the testing, the procedure, and the data reduction.</p>
+      </div>
+      <figure class="case-fig">
+          <a href="assets/img/rsca-poster-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rsca-poster-full.jpg" width="1200" height="900" loading="lazy" alt="Research poster on non-Newtonian fluids under oscillatory forcing"></a>
+          <figcaption>Where the work started: my 2022 Week of RSCA poster on binder fluids under oscillatory forcing.</figcaption>
+        </figure>
+    </div>
   </div>
 </section>
 
-<section class="case-section">
+<section class="case-section" id="result">
   <div class="container">
     <h2>Result</h2>
     <ul class="result-list">
-      <li><span class="what">100+ high-speed videos reduced to time-resolved spreading measurements</span><span class="evidence-tag evidence-tag--measured">Measured</span><span class="src">MATLAB pipeline output, used for the paper's figures.</span></li>
-      <li><span class="what">Processing time per test video cut by about 50%</span><span class="evidence-tag evidence-tag--estimated">Estimated</span><span class="src">My estimate of the time to process one video, before and after automation.</span></li>
+      <li><span class="what">100+ high-speed videos reduced to time-resolved spreading measurements by one pipeline</span><span class="evidence-tag evidence-tag--measured">Measured</span><span class="src">MATLAB pipeline output, used for the paper's figures.</span></li>
+      <li><span class="what">Analysis time per test video cut by about 50%</span><span class="evidence-tag evidence-tag--estimated">Estimated</span><span class="src">My estimate of the time to process one video, before and after automation.</span></li>
       <li><span class="what">Team result, published: spreading scales with t<sup>1/2</sup> just after impact, and the branched polymer spreads up to 25% more by area than the linear one</span><span class="evidence-tag evidence-tag--measured">Measured</span><span class="src">npj Advanced Manufacturing (2024). The finding belongs to all six authors.</span></li>
     </ul>
     <p style="max-width:760px">The study was published as "Polybutadiene structural effects on dynamic wetting" by S. D. Raissi, M. A. Magaña, A. Contreras, S. Wei, B. Brettmann, and J. Kalman.</p>
   </div>
 </section>
 
-<section class="case-section">
+<section class="case-section" id="sources">
   <div class="container">
     <h2>Source documents</h2>
     <div class="doc-grid">

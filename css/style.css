@@ -507,3 +507,56 @@ img{height:auto}
   .work-card--wide .stat-row{grid-template-columns:repeat(2,minmax(0,1fr))}
   .work-card--wide .stat:nth-child(3){grid-column:1/-1}
 }
+
+/* ---------- Second review (Dec 2026): work first, shorter case openings ---------- */
+.hero--compact .lead b{color:var(--ink);font-weight:700}
+.hero--compact .hero-grid{grid-template-columns:minmax(0,1fr) 180px}
+.hero--compact .hero-visual img{max-width:180px}
+.work-grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.work-card img.contain{object-fit:contain;background:#fff}
+.work-grid--2 .work-card h3{font-size:1.35rem}
+@media(max-width:900px){.work-grid--2{grid-template-columns:1fr}}
+@media(max-width:820px){
+  .hero--compact{padding:18px 0 24px}
+  .hero--compact .hero-grid{grid-template-columns:minmax(0,1fr) 64px;gap:14px;align-items:start}
+  .hero--compact .hero-visual{order:0;justify-content:flex-end}
+  .hero--compact .hero-visual img{max-width:64px}
+  .hero--compact h1{font-size:1.75rem}
+  .hero--compact p.lead{font-size:1.02rem;margin-top:10px}
+  .hero--compact .hero-facts{font-size:.92rem;margin-top:10px}
+  .hero--compact .hero-cta{margin-top:14px;gap:10px}
+  .hero--compact .hero-cta .btn{padding:10px 16px;font-size:.95rem}
+  .section--tight-top{padding-top:22px}
+  .section--tight-top > .container > h2{font-size:1.4rem;margin-bottom:16px !important}
+}
+
+/* case study opening */
+.case-head{padding:36px 0 8px}
+.case-head h1{font-size:2.5rem;margin:4px 0 8px}
+.case-head .summary{font-size:1.12rem;margin-top:12px}
+.outcome{max-width:760px;margin-top:14px;padding:12px 16px;border-left:4px solid var(--accent);background:var(--bg-soft);border-radius:0 12px 12px 0;color:var(--ink)}
+.outcome b{display:block;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.case-meta{font-size:.9rem;color:var(--muted);margin:12px 0 22px}
+.case-head .case-hero{margin:0}
+.case-head .case-hero img{max-height:520px;object-fit:contain}
+.case-hero--plot{max-width:860px}
+.case-jump{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 10px}
+.case-jump a{font-weight:600;font-size:.95rem;color:var(--ink);padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.case-jump a:hover{background:var(--accent);color:#fff;border-color:var(--accent);text-decoration:none}
+.case-section{scroll-margin-top:84px;padding:36px 0}
+@media(max-width:760px){
+  .case-head{padding:20px 0 4px}
+  .case-head h1{font-size:1.6rem}
+  .role-line{font-size:.95rem}
+  .case-head .summary{font-size:1rem}
+  .outcome{font-size:.95rem}
+  .case-meta{font-size:.84rem;margin-bottom:16px}
+  .case-jump a{padding:9px 13px;font-size:.9rem}
+  .case-section{padding:26px 0}
+}
+@media(max-width:820px){
+  .hero--compact .hero-grid{display:block;position:relative}
+  .hero--compact .hero-visual{position:absolute;top:0;right:24px}
+  .hero--compact h1{padding-right:76px}
+}
+@media(max-width:900px){.case-head .case-hero-pair > figure:first-child{display:none}}

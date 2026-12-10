@@ -48,8 +48,8 @@ If it looks unchanged, hard-refresh your browser: **Ctrl+Shift+R**.
 ## Where things live
 
 ```
-index.html                  Home — hero, featured work, "Where I fit", education, contact
-experience.html             Work index — Projects, Research, Publications
+index.html                  Home — hero, four featured case studies, education, contact
+experience.html             Work index — Case studies, Other work, Publications
 detonation-chamber-rail.html  Case study — M.S. project (rail system)
 lunar-rover.html            Case study — lunar rover
 nsf-wetting-research.html   Case study — NSF research
@@ -94,9 +94,11 @@ The figures on `detonation-chamber-rail.html` were taken from the M.S. report (C
 
 Use the report's own CAD, drawing, and simulation figures. Leave out the figures the report labels as AI-generated illustrations.
 
-## Result strip, detail tables, and link preview
+## Case study opening, detail tables, and link preview
 
-- **Result strip:** the four boxes under each case study summary are the `<div class="result-strip">` block. Each box is `<div><b>number</b><span>what it measures</span></div>`. The line under it (`strip-note`) says where the numbers come from.
-- **Click-to-open tables:** secondary tables sit inside `<details class="more-detail">`. The text in `<summary>` is the label the reader clicks. Add `open` to the `<details>` tag to show one by default.
-- **Email:** the address appears in the hero and contact section of `index.html`, on `contact.html`, and in the footer and closing line of each page. Search all `.html` files for `mailto:` when it changes.
+- **Opening:** each case study starts with a short title, the role line, a one-paragraph summary, one `<p class="outcome">` box, a one-line `case-meta`, one lead figure, and the Problem / My Work / Result / Sources jump row. Keep it that short so the work starts within the first two phone screens.
+- **Technical details:** secondary tables sit inside `<details class="more-detail">`. The text in `<summary>` is the label the reader clicks. Add `open` to the `<details>` tag to show one by default.
+- **Project cards:** the same four cards appear on `index.html` and `experience.html`. Change both when a title or thumbnail changes.
+- **Rover decks:** the PDFs in `assets/files/lunar-rover-*.pdf` are the team's original decks. Do not edit them; describe your role on the page instead.
+- **Email:** the address appears in the contact section of `index.html`, on `contact.html`, and in the footer and closing line of each page. Search all `.html` files for `mailto:` when it changes.
 - **Link preview:** `assets/img/og-card.jpg` (1200 × 630) is the image LinkedIn and messaging apps show for the site, and `assets/favicon.svg` is the browser tab icon. Replace the files and keep the names.

@@ -34,24 +34,28 @@
 <section class="case-head">
   <div class="container">
     <p class="crumbs"><a href="experience.html">Work</a> / Nonequilibrium shock model</p>
-    <p class="eyebrow">Analysis and modeling · UC Irvine</p>
-    <h1>A two-temperature model of nitrogen relaxing behind a strong shock</h1>
-    <p class="role-line">Individual project · Dec 2025</p>
+    <h1>A two-temperature model of nitrogen behind a strong shock</h1>
+    <p class="role-line">Individual project · UC Irvine · Dec 2025</p>
     <p class="summary">Behind a strong shock, gas heats faster than its internal energy modes can follow. I derived and coded a 1-D model that tracks that lag and shows how far downstream the flow takes to settle.</p>
-    <div class="result-strip"><div><b>7 km/s</b><span>shock into nitrogen at 5 Pa and 200 K</span></div><div><b>23,118 K</b><span>translational temperature just behind the shock</span></div><div><b>6,530 K</b><span>temperature once the modes equilibrate</span></div><div><b>1.86 m</b><span>downstream distance to equilibrium</span></div></div>
-    <p class="strip-note">All values are model outputs. The model has not yet been compared with published data.</p>
-    <dl class="fact-strip"><div><dt>Team</dt><dd>Individual</dd></div><div><dt>Duration</dt><dd>Report dated Dec 12, 2025</dd></div><div><dt>Tools</dt><dd>Python (NumPy, SciPy)</dd></div><div><dt>Status</dt><dd>Complete. Not yet compared with published data</dd></div></dl>
+    <p class="outcome"><b>Outcome</b>Translational temperature jumps to 23,118 K at the shock, vibrational temperature catches up within about 2 mm, and both settle at 6,530 K, with equilibrium detected 1.86 m downstream. The model has not yet been compared with published data.</p>
+    <p class="case-meta">Individual · Python (NumPy, SciPy) · Report dated Dec 12, 2025</p>
+    <figure class="case-hero case-hero--plot">
+          <a href="assets/img/shock-temperatures.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-temperatures.jpg" width="1300" height="806" alt="Plot of translational and vibrational temperature against distance behind the shock. Translational temperature starts at 23,118 kelvin and falls, vibrational temperature rises from 200 kelvin, they meet near 14,000 kelvin about 2 millimeters downstream, and both settle at 6,530 kelvin"></a>
+          <figcaption>Translational and vibrational temperature against distance behind the shock, on a log scale. Re-plotted from the project code (<code>main.py</code>) with the report&rsquo;s inputs.</figcaption>
+        </figure>
+    <nav class="case-jump" aria-label="On this page"><a href="#problem">Problem</a><a href="#my-work">My Work</a><a href="#result">Result</a><a href="#sources">Sources</a></nav>
   </div>
 </section>
-<section class="case-section" style="border-top:0;padding-top:8px">
+<section class="case-section" id="problem">
   <div class="container">
     <h2>Problem</h2>
-    <div class="case-item">
+    <div class="case-item case-item--full">
       <div>
         <p>In hypersonic flow, a shock converts kinetic energy to heat almost instantly. Translational temperature responds at once, but vibrational excitation and dissociation take a finite distance. A single-temperature model cannot see that gap.</p>
-        <p>The task was to model the nonequilibrium region for nitrogen behind a strong normal shock and find where the flow reaches equilibrium.</p>
-      </div>
-      <div class="table-wrap">
+        <p>The task was to model the nonequilibrium region for nitrogen behind a 7 km/s normal shock and find where the flow reaches equilibrium.</p>
+        <details class="more-detail">
+          <summary>Technical details: upstream conditions and assumptions</summary>
+          <div class="table-wrap">
         <table class="req-table">
           <caption>Upstream conditions and assumptions (report sections 2 and 6, <code>main.py</code>).</caption>
           <thead><tr><th>Item</th><th>Value</th></tr></thead>
@@ -64,30 +68,35 @@
           </tbody>
         </table>
       </div>
+        </details>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="case-section">
+<section class="case-section" id="my-work">
   <div class="container">
     <h2>My Work</h2>
     <div class="case-item">
       <div>
         <h3>Jump conditions, then a coupled ODE system <span class="key">Key decision</span></h3>
-        <p>I split the problem into three regions. Rankine–Hugoniot relations give a frozen post-shock state where only translational energy has responded. From there I reduced the governing equations to a system of first-order ODEs in species mass fraction, velocity, translational temperature, and vibrational temperature.</p>
+        <p>I split the problem into three regions. Rankine–Hugoniot relations give a frozen post-shock state where only translational energy has responded. From there I reduced the governing equations to first-order ODEs in species mass fraction, velocity, translational temperature, and vibrational temperature.</p>
         <p>Momentum and energy couple the velocity and temperature gradients, so I solved that 2×2 system in closed form with Cramer's rule. That gives explicit derivatives the solver can march downstream.</p>
-        <h3 style="margin-top:22px">Checking the physics</h3>
-        <p>I post-processed the solution into engineering plots and into rotational, vibrational, and electronic population distributions, to confirm that each energy mode behaves as expected through the layer.</p>
+        <h3 style="margin-top:22px">Why the modes settle at different rates</h3>
+        <p>Translation and rotation equilibrate in a few collisions, so they respond across the shock itself. Vibration needs many more, which the model captures with Millikan–White relaxation times: vibrational temperature starts at 200 K and climbs for about 2 mm until it meets the falling translational temperature near 14,000 K.</p>
+        <p>Dissociation is slower still and absorbs energy as N<sub>2</sub> breaks into N. It follows Park&rsquo;s two-temperature rate, so both temperatures keep falling together over the next two meters.</p>
+        <h3 style="margin-top:22px">How equilibrium is identified, and what is assumed</h3>
+        <p>The code marks equilibrium at the first point where both temperatures and the N<sub>2</sub> mass fraction stay within 0.4% of their values at the end of the 2.5 m domain. The result depends on three assumptions: vibration and chemistry are frozen across the shock, the flow is steady, 1-D, and inviscid, and ionization is left out.</p>
       </div>
       <figure class="case-fig">
-          <a href="assets/img/shock-relaxation.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-relaxation.jpg" width="779" height="620" loading="lazy" alt="Four plots against distance behind the shock: pressure, density, translational and vibrational temperature, and species mass fractions"></a>
-          <figcaption>Pressure, density, temperatures, and species mass fractions over the first 0.1 m behind the shock (report Figure 2). The legend applies to the temperature panel.</figcaption>
+          <a href="assets/img/shock-energy-modes.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-energy-modes.jpg" width="1202" height="737" loading="lazy" alt="Rotational, vibrational, and electronic energy-mode population distributions"></a>
+          <figcaption>A check on the physics: rotational, vibrational, and electronic population distributions through the shock layer (report Figure 3).</figcaption>
         </figure>
     </div>
   </div>
 </section>
 
-<section class="case-section">
+<section class="case-section" id="result">
   <div class="container">
     <h2>Result</h2>
     <div class="case-item">
@@ -97,17 +106,17 @@
       <li><span class="what">Both temperatures converge to 6,530 K, with equilibrium detected about 1.86 m downstream</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Report Table 1.</span></li>
       <li><span class="what">N<sub>2</sub> mass fraction falls from 1.000 to 0.189 as the gas dissociates, and velocity drops from 7,000 to 543 m/s</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Report Table 1.</span></li>
     </ul>
-        <p>The model reproduces the expected behavior: an immediate translational jump followed by gradual vibrational and chemical relaxation. It has not been compared with published two-temperature results, which is the next step.</p>
+        <p>The model reproduces the expected behavior: an immediate translational jump followed by gradual vibrational and chemical relaxation. Comparing it with published two-temperature results is the next step.</p>
       </div>
       <figure class="case-fig">
-          <a href="assets/img/shock-energy-modes.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-energy-modes.jpg" width="1202" height="737" loading="lazy" alt="Rotational, vibrational, and electronic energy-mode population distributions"></a>
-          <figcaption>Energy-mode population distributions through the shock layer (report Figure 3).</figcaption>
+          <a href="assets/img/shock-relaxation.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-relaxation.jpg" width="779" height="620" loading="lazy" alt="Four plots against distance behind the shock: pressure, density, translational and vibrational temperature, and species mass fractions"></a>
+          <figcaption>Pressure, density, temperatures, and species mass fractions over the first 0.1 m behind the shock (report Figure 2).</figcaption>
         </figure>
     </div>
   </div>
 </section>
 
-<section class="case-section">
+<section class="case-section" id="sources">
   <div class="container">
     <h2>Source documents</h2>
     <div class="doc-grid">
