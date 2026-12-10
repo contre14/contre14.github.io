@@ -3,189 +3,185 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
 <title>Alexander Contreras — Aerospace Engineer</title>
-<meta name="description" content="Alexander Contreras — M.S. Aerospace Engineering (UC Irvine), fluid dynamics & propulsion. Hardware design, thermal-fluid modeling, and test. U.S. citizen seeking Fall 2026 propulsion internships.">
-<link rel="stylesheet" href="css/style.css?v=10">
+<meta name="description" content="Alexander Contreras, M.S. Aerospace Engineering (UC Irvine). Systems, test, mechanical design, and manufacturing engineering: requirements, SolidWorks design and FEA, test procedures, and data analysis.">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <nav class="nav">
+  <nav class="nav" aria-label="Main">
     <a href="index.html" class="brand">Alexander Contreras</a>
-    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
     <ul class="nav-links" id="navlinks">
-      <li><a href="index.html" class="active">Home</a></li>
-      <li><a href="index.html#about">About</a></li>
-      <li class="dropdown">
-        <a href="experience.html?v=20260805-2">Experience</a>
-        <div class="dropdown-menu">
-          <a href="experience.html?v=20260805-2#research">Research</a>
-          <a href="experience.html?v=20260805-2#projects">Projects</a>
-          <a href="experience.html?v=20260805-2#publications">Publications</a>
-        </div>
-      </li>
-      <li><a href="awards.html">Awards</a></li>
+      <li><a href="experience.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
+      <li><a class="nav-cta" href="assets/files/Alex_Contreras_Resume.pdf">Résumé (PDF)</a></li>
     </ul>
   </nav>
 </header>
 
+<main id="main">
 <section class="hero">
   <div class="container hero-grid">
     <div>
-    <p class="eyebrow">Aerospace Engineer · Propulsion · Thermal-Fluids · Test</p>
-    <h1>Alexander Contreras</h1>
-    <p class="lead">
-      Aerospace M.S. student at UC Irvine focused on fluid dynamics, propulsion, and thermal-fluids.
-      This portfolio highlights the projects that have shaped my engineering path, from thermal design
-      and flow modeling to hands-on testing and data analysis.
-    </p>
-    <div class="hero-cta">
-      <a class="btn" href="experience.html?v=20260805-2">See my work</a>
-      <a class="btn btn--ghost" href="assets/files/Alex_Contreras_Resume.pdf">Resume (PDF)</a>
-    </div>
-    <div style="margin-top:20px">
-      <a class="contact-pill" href="mailto:contre14@uci.edu">contre14@uci.edu</a>
-      <a class="contact-pill" href="tel:+19495403239">(949) 540-3239</a>
-      <a class="contact-pill" href="https://www.linkedin.com/in/alex-contreras-ac" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
+      <p class="eyebrow">Aerospace Engineer · Systems · Test · Mechanical Design · Manufacturing</p>
+      <h1>Alexander Contreras</h1>
+      <p class="lead">
+        Aerospace engineer completing an M.S. at UC Irvine. I define requirements, design and analyze
+        hardware in SolidWorks, and build repeatable tests with the data to back them. My work spans
+        systems engineering, test, mechanical design, and manufacturing.
+      </p>
+      <div class="hero-cta">
+        <a class="btn" href="#work">View projects</a>
+        <a class="btn btn--ghost" href="assets/files/Alex_Contreras_Resume.pdf">Résumé (PDF)</a>
+      </div>
+      <div style="margin-top:20px">
+        <a class="contact-pill" href="mailto:contre14@uci.edu">contre14@uci.edu</a>
+        <a class="contact-pill" href="tel:+19495403239">(949) 540-3239</a>
+        <a class="contact-pill" href="https://www.linkedin.com/in/alex-contreras-ac" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
     </div>
     <div class="hero-visual">
-      <img src="assets/headshot.png" alt="Alexander Contreras">
+      <img src="assets/headshot.jpg" width="880" height="1100" alt="Alexander Contreras">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="work" style="scroll-margin-top:96px">
+  <div class="container">
+    <h2 class="center">Featured work</h2>
+    <p class="center muted" style="margin-bottom:36px">Four projects, each with my role, the decisions I made, and the evidence behind the result.</p>
+
+    <a class="work-card work-card--wide" href="experience.html#masters-project">
+      <div class="wc-body">
+        <div class="meta">Systems · Mechanical design · Manufacturing</div>
+        <h3>Detonation chamber rail and support system</h3>
+        <div class="role">Responsible Engineer · UC Irvine master's project · Sep 2026 – Present</div>
+        <p>Designed a rail and support system in SolidWorks around existing lab interfaces, from requirements and structural FEA through GD&amp;T drawings, an itemized BOM, and an implementation plan.</p>
+        <div class="stat-row">
+          <div class="stat"><b>45%</b><span>more usable workspace</span></div>
+          <div class="stat"><b>50%</b><span>shorter setup time</span></div>
+          <div class="stat"><b>&gt;90%</b><span>lower projected cost</span></div>
+        </div>
+        <span class="more">Read the summary →</span>
+      </div>
+    </a>
+
+    <div class="work-grid">
+      <a class="work-card" href="lunar-rover.html">
+        <img src="assets/img/card-rover.jpg" width="770" height="513" alt="SolidWorks view of the lunar rover with labeled subsystems">
+        <div class="wc-body">
+          <div class="meta">Systems · Power · Team leadership</div>
+          <h3>Lunar rover power system</h3>
+          <div class="role">Project &amp; Power Lead · 7-person team · 2023 – 2024</div>
+          <p>Led the team through CDR and designed the wiring harness, electrical layout, and power distribution. Power budget shows a 20% margin under peak transient loads. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
+          <span class="more">Read case study →</span>
+        </div>
+      </a>
+      <a class="work-card" href="nsf-wetting-research.html">
+        <img src="assets/img/card-wetting.jpg" width="735" height="490" alt="High-speed image sequence of a droplet spreading on a surface">
+        <div class="wc-body">
+          <div class="meta">Test · Data analysis</div>
+          <h3>Droplet-impact testing and MATLAB automation</h3>
+          <div class="role">NSF Researcher · Space &amp; Combustion Lab · 2021 – 2024</div>
+          <p>Ran benchtop tests and automated the analysis of 100+ high-speed videos behind a peer-reviewed paper in npj Advanced Manufacturing. <span class="evidence-tag evidence-tag--measured">Measured</span></p>
+          <span class="more">Read case study →</span>
+        </div>
+      </a>
+      <a class="work-card" href="shock-modeling.html">
+        <img src="assets/img/shock-relaxation.jpg" width="779" height="620" style="object-position:bottom" alt="Plots of temperature and species mass fraction relaxing behind a shock">
+        <div class="wc-body">
+          <div class="meta">Analysis · Modeling</div>
+          <h3>Nonequilibrium shock model</h3>
+          <div class="role">Individual project · UC Irvine · Dec 2025</div>
+          <p>Derived and coded a 1-D two-temperature nitrogen model that resolves relaxation behind a 7 km/s shock. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
+          <span class="more">Read case study →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <h2 class="center">What I do</h2>
+    <p class="center muted" style="margin-bottom:28px">The kinds of work I'm looking for, and where I've already done them.</p>
+    <div class="role-list">
+      <div class="role-row">
+        <h3>Systems engineering</h3>
+        <p>Requirements decomposed from customer needs with measurable acceptance criteria, interface definition, trade studies, risk assessment, and V&amp;V planning.
+          <span class="proof"><a href="lunar-rover.html">Lunar rover</a> · <a href="experience.html#masters-project">Detonation chamber rail system</a></span></p>
+      </div>
+      <div class="role-row">
+        <h3>Test engineering</h3>
+        <p>Benchtop test procedures, hardware inspection, quality control records, troubleshooting, and MATLAB data reduction with weekly technical reporting.
+          <span class="proof"><a href="nsf-wetting-research.html">NSF droplet-impact research</a></span></p>
+      </div>
+      <div class="role-row">
+        <h3>Mechanical and product design</h3>
+        <p>SolidWorks design around existing interfaces and constraints, structural FEA, wiring harness and electrical layout, and iteration against load, clearance, and safety requirements.
+          <span class="proof"><a href="experience.html#masters-project">Detonation chamber rail system</a> · <a href="lunar-rover.html">Lunar rover</a></span></p>
+      </div>
+      <div class="role-row">
+        <h3>Manufacturing engineering</h3>
+        <p>Engineering drawings with GD&amp;T, itemized bills of materials, cost reduction by reusing existing hardware, and implementation plans for procurement, fabrication, and integration.
+          <span class="proof"><a href="experience.html#masters-project">Detonation chamber rail system</a></span></p>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <h2 class="center">Highlights</h2>
-    <p class="center muted" style="margin-bottom:36px">Real hardware, modeling, and test work — click through for the actual designs, code, and results.</p>
-    <div class="grid grid-3">
-      <a class="card" href="experience.html?v=20260805-2#projects" style="color:inherit">
-        <div class="meta">POWER · ELECTRICAL · PROJECT LEAD</div>
-        <h3>Lunar Rover — Project &amp; Power Lead</h3>
-        <p>Led a 7-person team through CDR and owned the rover's power system: SolidWorks wiring harness and electrical layout, avionics integration, power distribution, and a power budget with a modeled 20% margin under peak transient loads.</p>
-      </a>
-      <a class="card" href="experience.html?v=20260805-2#projects" style="color:inherit">
-        <div class="meta">MODELING · PYTHON/MATLAB</div>
-        <h3>Thermochemical Shock Modeling</h3>
-        <p>Built a 1-D nitrogen shock-layer model from first principles using jump conditions, two-temperature relaxation, and coupled ODE solvers.</p>
-      </a>
-      <a class="card" href="experience.html?v=20260805-2#publications" style="color:inherit">
-        <div class="meta">TESTING · DATA REDUCTION</div>
-        <h3>Solid Propulsion Binder Research</h3>
-        <p>Ran high-speed droplet/wetting tests for solid-rocket binder research and automated MATLAB data reduction for 100+ test videos. Co-author, npj Advanced Manufacturing.</p>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section class="section section--soft">
-  <div class="container">
-    <h2 class="center">How I fit a propulsion team</h2>
-    <p class="center muted" style="margin-bottom:36px">What these roles ask for — and where I've already done it.</p>
-    <div class="grid grid-2">
-      <div class="card">
-        <div class="meta">THERMAL &amp; FLUID SYSTEMS</div>
-        <p style="color:var(--ink);margin:0">Thermal-control design, radiator sizing, heat-transfer analysis, and high-temperature post-shock flow modeling.</p>
-      </div>
-      <div class="card">
-        <div class="meta">HARDWARE TESTING</div>
-        <p style="color:var(--ink);margin:0">Thermal-balance/vacuum test planning, standardized lab procedures, high-speed test data reduction, and engineering documentation.</p>
-      </div>
-      <div class="card">
-        <div class="meta">INTEGRATION &amp; TEAMWORK</div>
-        <p style="color:var(--ink);margin:0">Subsystem requirements, interface tracking, design reviews, V&amp;V planning, and 7-person team leadership from proposal through CDR.</p>
-      </div>
-      <div class="card">
-        <div class="meta">FIRST-PRINCIPLES MODELING</div>
-        <p style="color:var(--ink);margin:0">Rankine–Hugoniot jump conditions, two-temperature shock relaxation, coupled ODE solvers, and MATLAB/Python post-processing workflows.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="about" style="scroll-margin-top:96px">
-  <div class="container">
-    <h2 class="center">Skills &amp; tools</h2>
-    <p class="center muted" style="margin-bottom:24px">Software and engineering competencies I use day to day.</p>
-    <div style="max-width:760px;margin:0 auto">
-      <p style="font-weight:600;color:var(--ink);margin-bottom:6px">Software</p>
-      <div style="margin-bottom:18px">
-        <span class="tag">SolidWorks (CAD)</span>
-        <span class="tag">MATLAB</span>
-        <span class="tag">Python</span>
-        <span class="tag">Linux</span>
-        <span class="tag">Excel</span>
-      </div>
-      <p style="font-weight:600;color:var(--ink);margin-bottom:6px">Engineering</p>
-      <div>
-        <span class="tag">Mechanical Design</span>
-        <span class="tag">Heat Transfer</span>
-        <span class="tag">Fluid / Thermal Analysis</span>
-        <span class="tag">Integration &amp; Testing</span>
-        <span class="tag">Quality Control</span>
-        <span class="tag">System V&amp;V</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section--soft">
-  <div class="container">
     <h2 class="center">Education</h2>
     <div style="margin:24px auto 0;max-width:760px">
       <div class="entry">
-        <div class="when">Expected December 2026</div>
-        <h3>M.S., Aerospace Engineering — Fluid Dynamics &amp; Propulsion</h3>
+        <div class="when">2025 – 2026</div>
+        <h3>M.S., Aerospace Engineering</h3>
         <div class="where">University of California, Irvine</div>
-        <p>GPA 3.47. Graduate focus in fluid dynamics and propulsion.</p>
+        <p>GPA 3.60. Responsible Engineer for a detonation chamber rail and support system.</p>
       </div>
       <div class="entry">
-        <div class="when">May 2024</div>
+        <div class="when">2020 – 2024</div>
         <h3>B.S., Aerospace Engineering</h3>
         <div class="where">California State University, Long Beach</div>
-        <p>GPA 3.56. NSF LSAMP researcher, MATLAB Ambassador, and lunar-rover senior design project manager.</p>
+        <p>GPA 3.56. NSF LSAMP researcher, MATLAB Student Ambassador, and lunar rover senior design project lead.
+          Co-author, <a href="https://doi.org/10.1038/s44334-024-00007-8" target="_blank" rel="noopener">npj Advanced Manufacturing (2024)</a>.</p>
       </div>
     </div>
+    <p class="center" style="margin-top:24px"><a href="about.html">Skills, awards, and leadership →</a></p>
   </div>
 </section>
 
-<section class="section" id="contact" style="scroll-margin-top:96px">
+<section class="section section--soft" id="contact" style="scroll-margin-top:96px">
   <div class="container center">
     <h2>Get in touch</h2>
-    <p class="lead muted" style="margin:10px auto 0">
-      Open to Fall 2026 propulsion / thermal-fluids internships. U.S. citizen (ITAR-eligible).
-    </p>
+    <p class="lead muted" style="margin:10px auto 0">Open to systems, test, mechanical design, and manufacturing engineering roles. U.S. citizen (ITAR-eligible).</p>
     <div class="hero-cta" style="justify-content:center;margin-top:26px">
       <a class="btn" href="mailto:contre14@uci.edu">Email me</a>
-      <a class="btn btn--ghost" href="assets/files/Alex_Contreras_Resume.pdf">Download resume</a>
-    </div>
-    <div style="margin-top:24px">
-      <a class="contact-pill" href="mailto:contre14@uci.edu">contre14@uci.edu</a>
-      <a class="contact-pill" href="tel:+19495403239">(949) 540-3239</a>
-      <a class="contact-pill" href="https://www.linkedin.com/in/alex-contreras-ac" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn--ghost" href="assets/files/Alex_Contreras_Resume.pdf">Download résumé</a>
     </div>
   </div>
 </section>
+</main>
 
 <footer class="site-footer">
   <div class="container">
     <div>
       <a href="mailto:contre14@uci.edu">Email</a>·
       <a href="https://www.linkedin.com/in/alex-contreras-ac" target="_blank" rel="noopener">LinkedIn</a>·
-      <a href="assets/files/Alex_Contreras_Resume.pdf">Resume</a>
+      <a href="assets/files/Alex_Contreras_Resume.pdf">Résumé</a>
     </div>
     <p style="margin-top:10px">© <span id="yr"></span> Alexander Contreras · Irvine, CA</p>
   </div>
 </footer>
 <script>
   document.getElementById('yr').textContent=new Date().getFullYear();
-  function scrollToHash(){ if(location.hash){ var el=document.querySelector(location.hash); if(el) el.scrollIntoView(); } }
-  window.addEventListener('load', function(){ setTimeout(scrollToHash, 60); });
+  (function(){var b=document.querySelector('.nav-toggle'),l=document.getElementById('navlinks');
+    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});})();
 </script>
 </body>
 </html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nonequilibrium shock model — Alexander Contreras</title>
+<meta name="description" content="A 1-D two-temperature model of nitrogen relaxing behind a strong normal shock: Rankine-Hugoniot jump conditions, a coupled ODE system, report, and code.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a href="index.html" class="brand">Alexander Contreras</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="experience.html" class="active" aria-current="page">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="nav-cta" href="assets/files/Alex_Contreras_Resume.pdf">Résumé (PDF)</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<section class="case-head">
+  <div class="container">
+    <p class="crumbs"><a href="experience.html">Work</a> / Nonequilibrium shock model</p>
+    <p class="eyebrow">Analysis and modeling · UC Irvine</p>
+    <h1>A two-temperature model of nitrogen relaxing behind a strong shock</h1>
+    <p class="role-line">Individual project · Dec 2025</p>
+    <p class="summary">Behind a strong shock, gas heats faster than its internal energy modes can follow. I derived and coded a 1-D model that tracks that lag and shows how far downstream the flow takes to settle.</p>
+    <dl class="fact-strip"><div><dt>Team</dt><dd>Individual</dd></div><div><dt>Duration</dt><dd>Report dated Dec 12, 2025</dd></div><div><dt>Tools</dt><dd>MATLAB, Python (SciPy ODE solver)</dd></div><div><dt>Status</dt><dd>Complete. Not yet compared with published data</dd></div></dl>
+  </div>
+</section>
+<section class="case-section" style="border-top:0;padding-top:8px">
+  <div class="container">
+    <h2>Problem</h2>
+    <div class="case-item">
+      <div>
+        <p>In hypersonic flow, a shock converts kinetic energy to heat almost instantly. Translational temperature responds at once, but vibrational excitation and dissociation take a finite distance. A single-temperature model cannot see that gap.</p>
+        <p>The task was to model the nonequilibrium region for nitrogen behind a strong normal shock and find where the flow reaches equilibrium.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="req-table">
+          <caption>Upstream conditions and assumptions (report sections 2 and 6, <code>main.py</code>).</caption>
+          <thead><tr><th>Item</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr><td>Gas</td><td>Pure N<sub>2</sub> upstream, N<sub>2</sub>/N mixture downstream</td></tr>
+            <tr><td>Pressure</td><td>5 Pa</td></tr>
+            <tr><td>Temperature</td><td>200 K</td></tr>
+            <tr><td>Shock speed</td><td>7,000 m/s</td></tr>
+            <tr><td>Flow</td><td>Steady, 1-D, inviscid, shock as a discontinuity</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case-section">
+  <div class="container">
+    <h2>My Work</h2>
+    <div class="case-item">
+      <div>
+        <h3>Jump conditions, then a coupled ODE system <span class="key">Key decision</span></h3>
+        <p>I split the problem into three regions. Rankine–Hugoniot relations give a frozen post-shock state where only translational energy has responded. From there I reduced the governing equations to a system of first-order ODEs in species mass fraction, velocity, translational temperature, and vibrational temperature.</p>
+        <p>Momentum and energy couple the velocity and temperature gradients, so I solved that 2×2 system in closed form with Cramer's rule. That gives explicit derivatives the solver can march downstream.</p>
+        <h3 style="margin-top:22px">Checking the physics</h3>
+        <p>I post-processed the solution into engineering plots and into rotational, vibrational, and electronic population distributions, to confirm that each energy mode behaves as expected through the layer.</p>
+      </div>
+      <figure class="case-fig">
+          <a href="assets/img/shock-relaxation.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-relaxation.jpg" width="779" height="620" loading="lazy" alt="Four plots against distance behind the shock: pressure, density, translational and vibrational temperature, and species mass fractions"></a>
+          <figcaption>Pressure, density, temperatures, and species mass fractions over the first 0.1 m behind the shock (report Figure 2). The legend applies to the temperature panel.</figcaption>
+        </figure>
+    </div>
+  </div>
+</section>
+
+<section class="case-section">
+  <div class="container">
+    <h2>Result</h2>
+    <div class="case-item">
+      <div>
+        <ul class="result-list">
+      <li><span class="what">Translational temperature jumps from 200 K to 23,118 K across the shock while vibrational temperature stays at 200 K</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Report Table 1.</span></li>
+      <li><span class="what">Both temperatures converge to 6,530 K, with equilibrium detected about 1.86 m downstream</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Report Table 1.</span></li>
+      <li><span class="what">N<sub>2</sub> mass fraction falls from 1.000 to 0.189 as the gas dissociates, and velocity drops from 7,000 to 543 m/s</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Report Table 1.</span></li>
+    </ul>
+        <p>The model reproduces the expected behavior: an immediate translational jump followed by gradual vibrational and chemical relaxation. It has not been compared with published two-temperature results, which is the next step.</p>
+      </div>
+      <figure class="case-fig">
+          <a href="assets/img/shock-energy-modes.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-energy-modes.jpg" width="1202" height="737" loading="lazy" alt="Rotational, vibrational, and electronic energy-mode population distributions"></a>
+          <figcaption>Energy-mode population distributions through the shock layer (report Figure 3).</figcaption>
+        </figure>
+    </div>
+  </div>
+</section>
+
+<section class="case-section">
+  <div class="container">
+    <h2>Source documents</h2>
+    <div class="doc-grid">
+      <a class="doc-card" href="assets/files/shock-modeling-report.pdf" target="_blank" rel="noopener">
+        <span class="label">Report</span><strong>Thermochemical nonequilibrium modeling of an N₂/N shock layer</strong>
+        <span class="proves">Assumptions, derivation, results table, and discussion.</span><span class="size">PDF · 9 pages</span>
+      </a>
+      <a class="doc-card" href="https://github.com/contre14/contre14.github.io/blob/main/assets/files/shock-code/main.py" target="_blank" rel="noopener">
+        <span class="label">Code</span><strong>main.py</strong>
+        <span class="proves">Upstream conditions, solver call, and plotting.</span><span class="size">Python · 295 lines · GitHub</span>
+      </a>
+      <a class="doc-card" href="https://github.com/contre14/contre14.github.io/blob/main/assets/files/shock-code/simulate.py" target="_blank" rel="noopener">
+        <span class="label">Code</span><strong>simulate.py</strong>
+        <span class="proves">Right-hand side of the ODE system and mixture properties.</span><span class="size">Python · 296 lines · GitHub</span>
+      </a>
+      <a class="doc-card" href="https://github.com/contre14/contre14.github.io/blob/main/assets/files/shock-code/rh_jump.py" target="_blank" rel="noopener">
+        <span class="label">Code</span><strong>rh_jump.py</strong>
+        <span class="proves">Rankine–Hugoniot jump for the frozen post-shock state.</span><span class="size">Python · 85 lines · GitHub</span>
+      </a>
+    </div>
+    <div class="case-nav"><a href="nsf-wetting-research.html">← NSF droplet-impact research</a><a href="experience.html">All work →</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <a href="mailto:contre14@uci.edu">Email</a>·
+      <a href="https://www.linkedin.com/in/alex-contreras-ac" target="_blank" rel="noopener">LinkedIn</a>·
+      <a href="assets/files/Alex_Contreras_Resume.pdf">Résumé</a>
+    </div>
+    <p style="margin-top:10px">© <span id="yr"></span> Alexander Contreras · Irvine, CA</p>
+  </div>
+</footer>
+<script>
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  (function(){var b=document.querySelector('.nav-toggle'),l=document.getElementById('navlinks');
+    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});})();
+</script>
+</body>
+</html>

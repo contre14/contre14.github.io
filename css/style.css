@@ -284,3 +284,117 @@ p{color:var(--muted)}
 .evidence-note{margin-top:16px;padding:12px 14px;border-left:3px solid var(--accent);background:var(--bg-soft);border-radius:0 8px 8px 0;font-size:.92rem}
 .evidence-note b{color:var(--ink)}
 .pcard-hero,.figure img{height:auto}
+
+/* ============================================================
+   Redesign additions — case studies, work cards, accessibility
+   ============================================================ */
+.skip-link{position:absolute;left:-999px;top:8px;background:#fff;color:var(--accent);padding:10px 16px;border-radius:8px;border:2px solid var(--accent);z-index:100;font-weight:600}
+.skip-link:focus{left:8px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+img{height:auto}
+.nav-links .nav-cta{border:1px solid var(--accent);color:var(--accent);padding:8px 16px;border-radius:10px;font-weight:600}
+.nav-links .nav-cta::after{display:none}
+.nav-links .nav-cta:hover{background:var(--accent);color:#fff}
+
+/* evidence tags: measured / modeled / projected */
+.evidence-tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  padding:3px 9px;border-radius:999px;border:1px solid;vertical-align:middle;white-space:nowrap}
+.evidence-tag--measured{color:#166534;background:#f0fdf4;border-color:#86efac}
+.evidence-tag--modeled{color:#1e40af;background:#eff6ff;border-color:#93c5fd}
+.evidence-tag--projected{color:#92400e;background:#fffbeb;border-color:#fcd34d}
+
+/* homepage work cards */
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.work-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;color:inherit;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.work-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lift);border-color:rgba(37,99,235,.35);text-decoration:none;color:inherit}
+.work-card img{width:100%;aspect-ratio:3/2;object-fit:cover;border-bottom:1px solid var(--line);background:var(--bg-soft)}
+.work-card .wc-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.work-card .meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.work-card h3{font-size:1.3rem}
+.work-card .role{font-weight:600;color:var(--ink);font-size:.95rem}
+.work-card p{font-size:.98rem}
+.work-card .more{margin-top:auto;padding-top:8px;font-weight:600;color:var(--accent)}
+.work-card--wide{flex-direction:row;margin-bottom:24px}
+.work-card--wide .wc-body{padding:28px 30px}
+.work-card--wide h3{font-size:1.6rem}
+.stat-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.stat{border:1px solid var(--line);background:var(--bg-soft);border-radius:12px;padding:10px 14px;min-width:120px}
+.stat b{display:block;font-family:var(--font-head);font-size:1.5rem;color:var(--ink);line-height:1.1}
+.stat span{font-size:.82rem;color:var(--muted)}
+.work-card--row{flex-direction:row}
+.work-card--row img{width:38%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}
+.role-list{max-width:860px;margin:0 auto}
+.role-row{display:grid;grid-template-columns:230px 1fr;gap:24px;padding:20px 0;border-top:1px solid var(--line)}
+.role-row:first-child{border-top:0}
+.role-row h3{font-size:1.15rem}
+.role-row p{margin:0}
+.role-row .proof{display:block;margin-top:6px;font-weight:600;font-size:.95rem}
+
+/* case study pages */
+.case-head{padding:56px 0 28px}
+.crumbs{font-size:.9rem;color:var(--muted);margin-bottom:18px}
+.case-head .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:.85rem}
+.case-head h1{font-size:2.9rem;max-width:900px;margin:6px 0 10px}
+.role-line{color:var(--accent-dark);font-weight:700;font-size:1.08rem}
+.case-head .summary{font-size:1.2rem;max-width:760px;margin-top:14px;color:var(--ink)}
+.fact-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:14px;background:#fff;margin-top:26px;overflow:hidden}
+.fact-strip div{padding:14px 18px;border-left:1px solid var(--line)}
+.fact-strip div:first-child{border-left:0}
+.fact-strip dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700}
+.fact-strip dd{color:var(--ink);font-weight:600;font-size:.98rem;margin-top:2px}
+.case-hero{margin:0 0 8px}
+.case-hero img{width:100%;border:1px solid var(--line);border-radius:14px;background:#fff}
+.case-hero figcaption,.case-fig figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.case-section{padding:44px 0;border-top:1px solid var(--line)}
+.case-section > .container > h2{font-size:2rem;margin-bottom:18px}
+.case-item{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:start;margin-bottom:38px}
+.case-item:last-child{margin-bottom:0}
+.case-item--full{grid-template-columns:1fr}
+.case-item h3{font-size:1.3rem;margin-bottom:8px}
+.case-item p{max-width:680px;margin-bottom:12px;color:#3b424d}
+.case-item .key{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:var(--accent);border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:middle}
+.case-fig{margin:0}
+.case-fig img{width:100%;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:zoom-in}
+.table-wrap{overflow-x:auto}
+.req-table{width:100%;border-collapse:collapse;font-size:.9rem;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.req-table caption{caption-side:bottom;text-align:left;font-size:.84rem;color:var(--muted);padding-top:8px}
+.req-table th,.req-table td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.req-table th{background:var(--bg-soft);font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.req-table tr:last-child td{border-bottom:0}
+.req-table td:first-child{white-space:nowrap;font-weight:600;color:var(--ink)}
+.result-list{list-style:none;margin:0 0 20px;padding:0;border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.result-list li{display:grid;grid-template-columns:1fr auto;gap:8px 20px;padding:16px 20px;border-bottom:1px solid var(--line);align-items:center}
+.result-list li:last-child{border-bottom:0}
+.result-list .what{color:var(--ink);font-weight:600}
+.result-list .src{grid-column:1/-1;font-size:.86rem;color:var(--muted)}
+.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.doc-card{display:flex;flex-direction:column;gap:6px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:#fff;color:inherit}
+.doc-card:hover{border-color:var(--accent);text-decoration:none;color:inherit;box-shadow:var(--shadow)}
+.doc-card .label{font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.doc-card strong{color:var(--ink);font-size:1.05rem}
+.doc-card span.proves{font-size:.92rem;color:var(--muted)}
+.doc-card .size{margin-top:auto;padding-top:6px;font-size:.82rem;color:var(--muted)}
+.case-nav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:32px 0}
+.case-nav a{font-weight:600}
+
+@media(max-width:900px){
+  .work-grid{grid-template-columns:1fr}
+  .work-card--wide,.work-card--row{flex-direction:column}
+  .work-card--row img{width:100%;aspect-ratio:2/1;border-right:0;border-bottom:1px solid var(--line)}
+  .case-item{grid-template-columns:1fr;gap:16px}
+  .doc-grid{grid-template-columns:1fr}
+  .fact-strip{grid-template-columns:repeat(2,1fr)}
+  .fact-strip div:nth-child(3){border-left:0}
+  .fact-strip div:nth-child(n+3){border-top:1px solid var(--line)}
+  .role-row{grid-template-columns:1fr;gap:6px}
+}
+@media(max-width:760px){
+  h2{font-size:1.7rem}
+  .case-head{padding:36px 0 20px}
+  .case-head h1{font-size:1.9rem}
+  .case-section > .container > h2{font-size:1.6rem}
+  .pcard-head h2.big-title{font-size:1.7rem}
+  .section-title{font-size:1.9rem}
+  .nav-links .nav-cta{border:0;padding:10px 4px}
+}

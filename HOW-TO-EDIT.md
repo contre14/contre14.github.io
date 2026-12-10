@@ -48,24 +48,26 @@ If it looks unchanged, hard-refresh your browser: **Ctrl+Shift+R**.
 ## Where things live
 
 ```
-index.html         Home — hero pitch, highlights, "How I fit a propulsion team"
-about.html         Bio, education, skills (Software / Engineering)
-projects.html      Lunar Rover · Shock modeling  (case-study cards)
-research.html      UCI flow modeling · NSF combustion · UC Berkeley
-publications.html  npj paper + the MATLAB image-processing pipeline
-awards.html        NSF LSAMP · Aerospace Corp. Academy · leadership
-contact.html       Email, phone, LinkedIn
-css/style.css      All styling — colors are the variables at the very top
-assets/img/        The figures shown on the pages (SolidWorks renders, plots)
-assets/files/      Source PDFs, résumé, and Python code
+index.html                  Home — hero, featured work, "What I do", education, contact
+experience.html             Work index — Projects, Research, Publications
+lunar-rover.html            Case study — lunar rover
+nsf-wetting-research.html   Case study — NSF research
+shock-modeling.html         Case study — shock model
+about.html                  Bio, skills, education, awards, leadership
+contact.html                Email, phone, LinkedIn
+css/style.css               All styling — colors are the variables at the very top
+assets/img/                 The figures shown on the pages (SolidWorks renders, plots)
+assets/files/               Source PDFs, résumé, and Python code
 ```
+
+Every page repeats the same header and footer. If you change the navigation, change it on each page.
 
 ## Common edits
 
 - **Change wording:** open the `.html` file, find the text, edit it. Text sits right in the page.
 - **Change a color:** edit the `--accent` (and friends) variables at the top of `css/style.css`
   — recolors the whole site at once.
-- **Add a project/research item:** copy an existing `<div class="pcard"> … </div>` block and
+- **Add a project/research item:** copy an existing `<div class="case-item"> … </div>` block on a case study page (or a `work-card` on the home page) and
   edit its text, image (`assets/img/...`), and links.
 - **Swap a figure:** drop the new image in `assets/img/` and point the `<img src="...">` at it.
 

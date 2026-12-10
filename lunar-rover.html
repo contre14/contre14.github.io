@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lunar rover power system — Alexander Contreras</title>
+<meta name="description" content="Project and Power Lead for a seven-person lunar rover design team: SolidWorks wiring harness and electrical layout, power distribution, power budgeting, and design reviews through CDR.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a href="index.html" class="brand">Alexander Contreras</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="experience.html" class="active" aria-current="page">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="nav-cta" href="assets/files/Alex_Contreras_Resume.pdf">Résumé (PDF)</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<section class="case-head">
+  <div class="container">
+    <p class="crumbs"><a href="experience.html">Work</a> / Lunar rover</p>
+    <p class="eyebrow">Systems · Power · CSULB Senior Design (Team Auger)</p>
+    <h1>Lunar rover power system and team leadership</h1>
+    <p class="role-line">Project &amp; Power Lead · 7-person team · Aug 2023 – May 2024</p>
+    <p class="summary">A design study for a rover that finds and drills water ice in a permanently shadowed lunar crater. I led the team from proposal through CDR and owned the power subsystem, from requirements to the SolidWorks electrical layout.</p>
+    <dl class="fact-strip"><div><dt>Team</dt><dd>7 engineers, one per subsystem</dd></div><div><dt>Duration</dt><dd>10 months (MAE 478 / 479)</dd></div><div><dt>Tools</dt><dd>SolidWorks, trade studies, requirements and V&amp;V</dd></div><div><dt>Status</dt><dd>Design complete through CDR. Not built</dd></div></dl>
+  </div>
+</section>
+<section class="section" style="padding-top:8px;padding-bottom:40px">
+  <div class="container">
+    <figure class="case-hero">
+          <a href="assets/img/rover-power-box.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-box.jpg" width="1600" height="631" alt="SolidWorks model of the rover power box: the power control and distribution unit, switching units, DC-DC converter, and NCA battery pack cabled together, with a dimensioned top view of the 30 inch box"></a>
+          <figcaption>Power box electrical layout in SolidWorks: distribution unit, switching units, converter, and battery pack packaged and cabled inside a 30 in. box (CDR slide 65).</figcaption>
+        </figure>
+  </div>
+</section>
+
+<section class="case-section">
+  <div class="container">
+    <h2>Problem</h2>
+    <div class="case-item">
+      <div>
+        <p>The customer need was a self-guided rover that locates water ice in the Moon's permanently shadowed regions, collects samples, and stores them without letting them sublimate. The Level 1 requirements called for at least 20 samples of 100 g each, 50 days of operation, and 2 km of travel.</p>
+        <p>For power, a shadowed crater rules out solar arrays. A radioisotope generator gives steady power, but the drill and the drive motors draw several times that in bursts. Every power unit also had to fit in one bay and reach loads on two levels of the chassis.</p>
+        <figure class="case-fig">
+          <a href="assets/img/rover-external.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-external.jpg" width="1400" height="525" loading="lazy" alt="SolidWorks external view of the lunar rover with labeled subsystems"></a>
+          <figcaption>The full rover, a team design across seven subsystems (CDR slide 10).</figcaption>
+        </figure>
+      </div>
+      <div class="table-wrap">
+        <table class="req-table">
+          <caption>Power subsystem requirements. All six are verified by test in the plan (CDR slide 60).</caption>
+          <thead><tr><th>ID</th><th>The power system shall</th><th>Test</th></tr></thead>
+          <tbody>
+            <tr><td>R.2.5.1</td><td>Generate a minimum of 100 W ±10 W</td><td>PW-P.2</td></tr>
+            <tr><td>R.2.5.2</td><td>Charge two 450 W ±10 batteries</td><td>PW-P.3</td></tr>
+            <tr><td>R.2.5.3</td><td>Provide 100 W ±10 to the avionics system</td><td>PW-P.1</td></tr>
+            <tr><td>R.2.5.4</td><td>Provide 400 W ±10 to the ice-extraction system</td><td>PW-P.1</td></tr>
+            <tr><td>R.2.5.5</td><td>Provide 250 W ±10 to move the rover</td><td>PW-P.1</td></tr>
+            <tr><td>R.2.5.6</td><td>Protect instrumentation with an overload relay</td><td>PW-P.2</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case-section">
+  <div class="container">
+    <h2>My Work</h2>
+    <div class="case-item case-item--full">
+      <p>Seven of us each led one subsystem: avionics, GNC, structures, mechanical design, telecommunications, heat transfer, and power. I led power, and I led the project as a whole.</p>
+    </div>
+
+    <div class="case-item">
+      <div>
+        <h3>SolidWorks wiring harness and electrical layout <span class="key">Key decision</span></h3>
+        <p>The power units had to share one bay and still reach loads on both levels of the chassis. I modeled the power box and the wiring harness in SolidWorks, packaging the units in a 30 in. box and routing harness runs to the wheel motors, the drill motor, and up through the deck openings to the GNC, telecom, and avionics bays.</p>
+        <p>Putting every unit in one box kept the high-current runs short and gave the other subsystem leads a single interface to design against.</p>
+      </div>
+      <figure class="case-fig">
+          <a href="assets/img/rover-power-components.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-components.jpg" width="1600" height="567" loading="lazy" alt="The rover power box and SolidWorks models of its seven units: sequential switching unit, DC switching unit, battery charge and discharge unit, main bus switching unit, DC-DC converter unit, power control and distribution unit, and NCA batteries"></a>
+          <figcaption>The power box on the rover and the units inside it (CDR slide 64).</figcaption>
+        </figure>
+    </div>
+
+    <div class="case-item">
+      <div>
+        <h3>Power distribution</h3>
+        <p>I defined the chain from the generator to each load: the MMRTG feeds sequential and DC switching units, a battery charge and discharge unit manages the NCA battery pack, and a main bus switching unit and DC-DC converter feed one power control and distribution unit that fans out to every subsystem. An overload relay protects the instruments.</p>
+        <p>Two weighted trade studies set the hardware. An MMRTG scored 80% against two other radioisotope sources at 70% and 50%. NCA lithium-ion cells scored 85% against LCO at 75% and NMC at 73%, mainly on capacity. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
+      </div>
+      <figure class="case-fig">
+          <a href="assets/img/rover-power-distribution.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-distribution.jpg" width="1600" height="582" loading="lazy" alt="Block diagram of the rover power system: MMRTG feeding switching units, a battery charge and discharge unit with NCA batteries, a main bus switching unit, a DC-DC converter, and a power control and distribution unit, with wiring routes to GNC, telecom, avionics, the drill motor, and the wheel motors"></a>
+          <figcaption>Power distribution and wiring routes, from the MMRTG to each subsystem (PDR slide 61).</figcaption>
+        </figure>
+    </div>
+
+    <div class="case-item">
+      <div>
+        <h3>Avionics integration</h3>
+        <p>Avionics sits on the second level, above the power bay. I carried its power interface from requirement to layout: a 100 W allocation (R.2.5.3) and a harness route through the deck opening to the avionics bay.</p>
+        <h3 style="margin-top:22px">Power budgeting</h3>
+        <p>The generator's steady output is far below the peak demand, so the battery pack has to cover the difference. I developed power budgets for every load against the generator and battery pack. They show a <b>20% margin</b> under modeled peak transient loads. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
+        <p>The power risk register carried the same concern as risk T2: a sudden demand from the wheel motors on unexpected terrain.</p>
+      </div>
+      <figure class="case-fig">
+          <a href="assets/img/rover-internal-layout.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-internal-layout.jpg" width="1600" height="572" loading="lazy" alt="Internal layout of the rover showing the power control box, RTG, avionics component box, telecommunication component box, and mechanism component box, color-coded by subsystem"></a>
+          <figcaption>Internal layout by subsystem. Power is in red, avionics in blue (CDR slide 11).</figcaption>
+        </figure>
+    </div>
+
+    <div class="case-item case-item--full">
+      <div>
+        <h3>Leading the team</h3>
+        <p>I led the team in defining requirements and planning V&amp;V, and documented requirements traceability for the SRR, PDR, and CDR reviews. I ran weekly meetings with the subsystem leads to resolve interface issues and assign action items.</p>
+        <p>Between PDR and CDR the team closed three review-board recommendations: a new communication baseline, a redesigned wheel to shed lunar dust, and a redundant navigation algorithm (CDR slide 8). Cross-subsystem trade studies on cost, mass, and power cut the estimated project cost by 35%. <span class="evidence-tag evidence-tag--projected">Projected</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case-section">
+  <div class="container">
+    <h2>Result</h2>
+    <ul class="result-list">
+      <li><span class="what">Power budget holds a 20% margin under peak transient loads</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Power budget model. No hardware was built or tested.</span></li>
+      <li><span class="what">MMRTG and NCA battery pack selected by weighted trade study (80% and 85%)</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">CDR slides 66 and 67.</span></li>
+      <li><span class="what">Six power requirements, each tied to a test procedure (PW-P.1 to PW-P.3)</span><span class="evidence-tag evidence-tag--projected">Projected</span><span class="src">CDR slides 6 and 60. Tests are planned, not run.</span></li>
+      <li><span class="what">Estimated project cost reduced by 35% through cross-subsystem trade studies</span><span class="evidence-tag evidence-tag--projected">Projected</span><span class="src">Team cost estimate.</span></li>
+    </ul>
+    <p style="max-width:760px">This was a design-stage project. The team took the rover from proposal through a Critical Design Review on May 14, 2024, and every number here comes from analysis or planning. The next step for the power system would be the PW-P.1 supply-capacity test against the peak-load case.</p>
+  </div>
+</section>
+
+<section class="case-section">
+  <div class="container">
+    <h2>Source documents</h2>
+    <div class="doc-grid">
+      <a class="doc-card" href="assets/files/lunar-rover-CDR.pdf#page=61" target="_blank" rel="noopener">
+        <span class="label">Critical Design Review</span><strong>Full CDR deck</strong>
+        <span class="proves">Power requirements, design, trade studies, risks, and schedule are slides 60 to 72.</span><span class="size">PDF · 98 slides · 12 MB</span>
+      </a>
+      <a class="doc-card" href="assets/files/Alex_Contreras_LunarRover_CDR_Slides.pdf" target="_blank" rel="noopener">
+        <span class="label">My slides</span><strong>CDR excerpt</strong>
+        <span class="proves">Overview, Level 1 requirements, the power section, mission risk, and my team leader assessment.</span><span class="size">PDF · 32 slides · 13 MB</span>
+      </a>
+      <a class="doc-card" href="assets/files/lunar-rover-PDR.pdf#page=61" target="_blank" rel="noopener">
+        <span class="label">Preliminary Design Review</span><strong>PDR deck</strong>
+        <span class="proves">Power interfaces and wiring routes are on slide 61.</span><span class="size">PDF · 100 slides · 13 MB</span>
+      </a>
+      <a class="doc-card" href="assets/files/lunar-rover-IandT.pdf" target="_blank" rel="noopener">
+        <span class="label">Integration and test</span><strong>I&amp;T plan</strong>
+        <span class="proves">Test facilities, sequence, and schedule for the built rover.</span><span class="size">PDF · 24 slides · 5 MB</span>
+      </a>
+      <a class="doc-card" href="assets/files/lunar-rover-SRR.pdf" target="_blank" rel="noopener">
+        <span class="label">Requirements</span><strong>System Requirements Review</strong>
+        <span class="proves">Requirements and early trade studies for every subsystem.</span><span class="size">PDF · 53 slides · 4 MB</span>
+      </a>
+      <a class="doc-card" href="assets/files/lunar-rover-Proposal.pdf" target="_blank" rel="noopener">
+        <span class="label">Planning</span><strong>Proposal</strong>
+        <span class="proves">Mission concept and the team’s proposed approach.</span><span class="size">PDF · 19 slides · 3 MB</span>
+      </a>
+      <a class="doc-card" href="assets/files/lunar-rover-SOW.pdf" target="_blank" rel="noopener">
+        <span class="label">Planning</span><strong>Statement of Work</strong>
+        <span class="proves">Scope, deliverables, and schedule.</span><span class="size">PDF · 22 slides · 3 MB</span>
+      </a>
+    </div>
+    <div class="case-nav"><a href="experience.html">← All work</a><a href="nsf-wetting-research.html">Next: NSF droplet-impact research →</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <a href="mailto:contre14@uci.edu">Email</a>·
+      <a href="https://www.linkedin.com/in/alex-contreras-ac" target="_blank" rel="noopener">LinkedIn</a>·
+      <a href="assets/files/Alex_Contreras_Resume.pdf">Résumé</a>
+    </div>
+    <p style="margin-top:10px">© <span id="yr"></span> Alexander Contreras · Irvine, CA</p>
+  </div>
+</footer>
+<script>
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  (function(){var b=document.querySelector('.nav-toggle'),l=document.getElementById('navlinks');
+    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});})();
+</script>
+</body>
+</html>
