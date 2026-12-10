@@ -615,3 +615,14 @@ img{height:auto}
 @media(max-width:900px){.fig-grid--3{grid-template-columns:1fr}}
 @media(max-width:700px){.fig-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.pbs-grid,.pbs-grid--4{grid-template-columns:1fr}.trace-matrix{font-size:.78rem}.trace-matrix th,.trace-matrix td{padding:7px 2px}.trace-matrix thead th{font-size:.66rem}.trace-matrix th[scope=row]{padding-left:6px;padding-right:4px;font-size:.78rem}.trace-fig{padding:12px 10px 10px}}
+
+/* Phases (M.S. project page, chronological order) */
+.mywork-intro{max-width:680px;color:#3b424d;margin:-6px 0 14px}
+.phase-head{display:flex;gap:14px;align-items:center;margin:46px 0 24px;padding-top:26px;border-top:1px solid var(--line);scroll-margin-top:84px}
+.case-subjump + .phase-head{margin-top:6px;padding-top:0;border-top:0}
+.phase-head .ph-num{flex:none;width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:1.1rem;display:grid;place-items:center}
+.phase-head .ph-when{display:block;font-size:.76rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:2px}
+.phase-head h3{font-size:1.5rem;margin:0;line-height:1.2}
+.case-item > div > h4{font-size:1.2rem;margin-bottom:8px}
+.case-item > div > h4:not(:first-child){margin-top:18px}
+@media(max-width:600px){.phase-head{margin:34px 0 18px;padding-top:20px}.phase-head h3{font-size:1.25rem}.phase-head .ph-num{width:34px;height:34px;font-size:1rem}}
