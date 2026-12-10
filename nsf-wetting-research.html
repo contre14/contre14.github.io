@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NSF droplet-impact research — Alexander Contreras</title>
 <meta name="description" content="Benchtop droplet-impact testing, standardized procedures, and MATLAB data reduction for solid propellant binder research. Co-author, npj Advanced Manufacturing (2024).">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NSF droplet-impact research — Alexander Contreras">
+<meta property="og:description" content="Benchtop droplet-impact testing, standardized procedures, and MATLAB data reduction for solid propellant binder research. Co-author, npj Advanced Manufacturing (2024).">
+<meta property="og:url" content="https://contre14.github.io/nsf-wetting-research.html">
+<meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -28,9 +35,11 @@
   <div class="container">
     <p class="crumbs"><a href="experience.html">Work</a> / NSF droplet-impact research</p>
     <p class="eyebrow">Test engineering · CSULB Space &amp; Combustion Lab</p>
-    <h1>Droplet-impact testing and MATLAB data reduction for propellant binder research</h1>
+    <h1>Three years of benchtop testing that ended in a peer-reviewed paper</h1>
     <p class="role-line">NSF CSU-LSAMP Undergraduate Researcher · PI: Dr. Joseph Kalman · Jun 2021 – May 2024</p>
-    <p class="summary">Three years of benchtop testing that began as a first-year project and ended as a co-authored paper in npj Advanced Manufacturing. I ran tests, made the setup repeatable, and automated the analysis.</p>
+    <p class="summary">Droplet-impact testing for solid propellant binder research. I ran the tests, made the benchtop setup repeatable, and automated the MATLAB analysis behind a co-authored paper in npj Advanced Manufacturing.</p>
+    <div class="result-strip"><div><b>3 years</b><span>of benchtop droplet-impact testing</span></div><div><b>15,000 fps</b><span>high-speed imaging</span></div><div><b>100+</b><span>test videos reduced by my MATLAB pipeline</span></div><div><b>1 paper</b><span>co-author, npj Advanced Manufacturing (2024)</span></div></div>
+    <p class="strip-note">Measured work. The paper&rsquo;s findings are a team result.</p>
     <dl class="fact-strip"><div><dt>Team</dt><dd>Six authors. Four ran tests and analysis</dd></div><div><dt>Duration</dt><dd>3 years</dd></div><div><dt>Tools</dt><dd>MATLAB, high-speed imaging at 15,000 fps</dd></div><div><dt>Status</dt><dd>Published 2024</dd></div></dl>
   </div>
 </section>
@@ -184,8 +193,8 @@
     <h2>Result</h2>
     <ul class="result-list">
       <li><span class="what">100+ high-speed videos reduced to time-resolved spreading measurements</span><span class="evidence-tag evidence-tag--measured">Measured</span><span class="src">MATLAB pipeline output, used for the paper's figures.</span></li>
-      <li><span class="what">Processing time cut by 50%</span><span></span><span class="src">Time to process a test video, before and after automation.</span></li>
-      <li><span class="what">Spreading scales with t<sup>1/2</sup> just after impact, and the branched polymer spreads up to 25% more by area than the linear one</span><span class="evidence-tag evidence-tag--measured">Measured</span><span class="src">Team result, published in npj Advanced Manufacturing (2024).</span></li>
+      <li><span class="what">Processing time per test video cut by about 50%</span><span class="evidence-tag evidence-tag--estimated">Estimated</span><span class="src">My estimate of the time to process one video, before and after automation.</span></li>
+      <li><span class="what">Team result, published: spreading scales with t<sup>1/2</sup> just after impact, and the branched polymer spreads up to 25% more by area than the linear one</span><span class="evidence-tag evidence-tag--measured">Measured</span><span class="src">npj Advanced Manufacturing (2024). The finding belongs to all six authors.</span></li>
     </ul>
     <p style="max-width:760px">The study was published as "Polybutadiene structural effects on dynamic wetting" by S. D. Raissi, M. A. Magaña, A. Contreras, S. Wei, B. Brettmann, and J. Kalman.</p>
   </div>
@@ -212,6 +221,7 @@
         <span class="proves">The first-year project on oscillatory forcing.</span><span class="size">PDF · 1 page · 2 MB</span>
       </a>
     </div>
+    <p class="case-cta">Questions about this project? <a href="mailto:alex.contreras.mae@gmail.com">Email me</a> · <a href="assets/files/Alex_Contreras_Resume.pdf">Résumé (PDF)</a></p>
     <div class="case-nav"><a href="lunar-rover.html">← Lunar rover</a><a href="shock-modeling.html">Next: Nonequilibrium shock model →</a></div>
   </div>
 </section>
@@ -220,7 +230,7 @@
 <footer class="site-footer">
   <div class="container">
     <div>
-      <a href="mailto:contre14@uci.edu">Email</a>·
+      <a href="mailto:alex.contreras.mae@gmail.com">Email</a>·
       <a href="https://www.linkedin.com/in/alex-contreras-ac" target="_blank" rel="noopener">LinkedIn</a>·
       <a href="assets/files/Alex_Contreras_Resume.pdf">Résumé</a>
     </div>
@@ -230,7 +240,8 @@
 <script>
   document.getElementById('yr').textContent=new Date().getFullYear();
   (function(){var b=document.querySelector('.nav-toggle'),l=document.getElementById('navlinks');
-    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});})();
+    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();
 </script>
 </body>
 </html>

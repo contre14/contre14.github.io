@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nonequilibrium shock model — Alexander Contreras</title>
 <meta name="description" content="A 1-D two-temperature model of nitrogen relaxing behind a strong normal shock: Rankine-Hugoniot jump conditions, a coupled ODE system, report, and code.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nonequilibrium shock model — Alexander Contreras">
+<meta property="og:description" content="A 1-D two-temperature model of nitrogen relaxing behind a strong normal shock: Rankine-Hugoniot jump conditions, a coupled ODE system, report, and code.">
+<meta property="og:url" content="https://contre14.github.io/shock-modeling.html">
+<meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -31,7 +38,9 @@
     <h1>A two-temperature model of nitrogen relaxing behind a strong shock</h1>
     <p class="role-line">Individual project · Dec 2025</p>
     <p class="summary">Behind a strong shock, gas heats faster than its internal energy modes can follow. I derived and coded a 1-D model that tracks that lag and shows how far downstream the flow takes to settle.</p>
-    <dl class="fact-strip"><div><dt>Team</dt><dd>Individual</dd></div><div><dt>Duration</dt><dd>Report dated Dec 12, 2025</dd></div><div><dt>Tools</dt><dd>MATLAB, Python (SciPy ODE solver)</dd></div><div><dt>Status</dt><dd>Complete. Not yet compared with published data</dd></div></dl>
+    <div class="result-strip"><div><b>7 km/s</b><span>shock into nitrogen at 5 Pa and 200 K</span></div><div><b>23,118 K</b><span>translational temperature just behind the shock</span></div><div><b>6,530 K</b><span>temperature once the modes equilibrate</span></div><div><b>1.86 m</b><span>downstream distance to equilibrium</span></div></div>
+    <p class="strip-note">All values are model outputs. The model has not yet been compared with published data.</p>
+    <dl class="fact-strip"><div><dt>Team</dt><dd>Individual</dd></div><div><dt>Duration</dt><dd>Report dated Dec 12, 2025</dd></div><div><dt>Tools</dt><dd>Python (NumPy, SciPy)</dd></div><div><dt>Status</dt><dd>Complete. Not yet compared with published data</dd></div></dl>
   </div>
 </section>
 <section class="case-section" style="border-top:0;padding-top:8px">
@@ -119,6 +128,7 @@
         <span class="proves">Rankine–Hugoniot jump for the frozen post-shock state.</span><span class="size">Python · 85 lines · GitHub</span>
       </a>
     </div>
+    <p class="case-cta">Questions about this project? <a href="mailto:alex.contreras.mae@gmail.com">Email me</a> · <a href="assets/files/Alex_Contreras_Resume.pdf">Résumé (PDF)</a></p>
     <div class="case-nav"><a href="nsf-wetting-research.html">← NSF droplet-impact research</a><a href="experience.html">All work →</a></div>
   </div>
 </section>
@@ -127,7 +137,7 @@
 <footer class="site-footer">
   <div class="container">
     <div>
-      <a href="mailto:contre14@uci.edu">Email</a>·
+      <a href="mailto:alex.contreras.mae@gmail.com">Email</a>·
       <a href="https://www.linkedin.com/in/alex-contreras-ac" target="_blank" rel="noopener">LinkedIn</a>·
       <a href="assets/files/Alex_Contreras_Resume.pdf">Résumé</a>
     </div>
@@ -137,7 +147,8 @@
 <script>
   document.getElementById('yr').textContent=new Date().getFullYear();
   (function(){var b=document.querySelector('.nav-toggle'),l=document.getElementById('navlinks');
-    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});})();
+    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();
 </script>
 </body>
 </html>

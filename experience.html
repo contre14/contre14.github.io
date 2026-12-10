@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Work — Alexander Contreras</title>
 <meta name="description" content="Projects, research, and publications by Alexander Contreras: detonation chamber rail system, lunar rover power system, NSF droplet-impact research, and a nonequilibrium shock model.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Work — Alexander Contreras">
+<meta property="og:description" content="Projects, research, and publications by Alexander Contreras: detonation chamber rail system, lunar rover power system, NSF droplet-impact research, and a nonequilibrium shock model.">
+<meta property="og:url" content="https://contre14.github.io/experience.html">
+<meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -26,9 +33,8 @@
 <main id="main">
 <section class="section" style="padding-bottom:24px">
   <div class="container">
-    <p class="eyebrow" style="color:var(--accent);font-weight:600">WORK</p>
     <h1>Work</h1>
-    <p class="lead muted" style="margin-top:10px">Projects, research, and peer-reviewed work. Jump to a section:</p>
+    <p class="lead muted" style="margin-top:10px">Projects, research, and one peer-reviewed paper. Each card opens the full case study.</p>
   </div>
 </section>
 <nav class="jumpnav" aria-label="Sections">
@@ -44,50 +50,27 @@
     <h2 class="section-title">Projects</h2>
     <p class="muted" style="margin-bottom:28px">Design and analysis work, with my role and the evidence behind each result.</p>
 
-    <div class="pcard exp-section" id="masters-project" style="margin-bottom:24px">
-      <div class="pcard-head">
-        <div class="headmeta">Sep 2026 – Present · UC Irvine</div>
-        <h2 class="big-title">Detonation Chamber Rail and Support System</h2>
-        <div class="headline">Responsible Engineer · UCI master's project</div>
+    <a class="work-card work-card--row exp-section" id="masters-project" href="detonation-chamber-rail.html" style="margin-bottom:24px">
+      <img src="assets/img/card-detonation.jpg" width="770" height="513" loading="lazy" style="object-fit:cover;object-position:center" alt="SolidWorks model of the proposed narrow frame with a linear rail along the top">
+      <div class="wc-body">
+        <div class="meta">Mechanical design · Systems · Design for manufacturing</div>
+        <h3>Detonation chamber rail and support system</h3>
+        <div class="role">Responsible Engineer · UC Irvine M.S. project · Sep – Dec 2026</div>
+        <p>Designed a rail, saddle, and frame system so one researcher can slide each section of a 1,050 lb chamber along a common axis. The frame narrows from 24 in. to 10 in. Design, drawings, and a quoted bill of materials delivered; not yet built.</p>
+        <span class="more">Read case study →</span>
       </div>
-      <div class="pcard-body" style="border-top:1px solid var(--line)">
-        <div class="pcard-cols">
-          <div class="pcard-main">
-            <p>The lab's 1,050 lb detonation chamber took two people to lift apart for every cleaning or reconfiguration. I designed a rail, saddle, and frame system so one researcher can slide each section along a common axis. The design is delivered; it has not been built or tested yet.</p>
-            <ul class="wins">
-              <li><b>Design</b> — designed the system in SolidWorks around the existing lab interfaces. The main frame narrows from 24 in. to 10 in., which opens about <b>45%</b> more working room beside the chamber <span class="evidence-tag evidence-tag--modeled">Modeled</span></li>
-              <li><b>Requirements</b> — decomposed the sponsor's needs into five functions traced to requirements, with measurable targets for load capacity, positioning repeatability (±1 mm, ±1°), and operator effort</li>
-              <li><b>Analysis and drawings</b> — ran structural FEA on the frame (1,055 psi peak stress, 0.064 mm peak displacement) <span class="evidence-tag evidence-tag--modeled">Modeled</span>, produced engineering drawings with GD&amp;T across three saddle design iterations, and compiled an itemized BOM of <b>$10,776.95</b> from supplier quotes</li>
-              <li><b>Cost</b> — reusing the existing frame needs about $670 of new support hardware, more than <b>90%</b> below the $10,443.70 quoted for a custom steel table <span class="evidence-tag evidence-tag--projected">Projected</span></li>
-              <li><b>Risk and implementation</b> — assessed lifting, restraint, and equipment clearance risks and wrote a four-phase plan for procurement, fabrication, installation, and verification</li>
-            </ul>
-            <p style="margin-top:14px"><a class="btn-link" href="detonation-chamber-rail.html">Read the case study →</a></p>
-          </div>
-          <aside class="pcard-side">
-            <div class="tools-wrap">
-              <h4>Tools</h4>
-              <span class="tag">SolidWorks</span><span class="tag">FEA</span><span class="tag">GD&amp;T</span><span class="tag">Requirements</span><span class="tag">BOM</span>
-            </div>
-            <div class="links-col">
-              <h4>Supports</h4>
-              <span class="tag">Systems</span><span class="tag">Mechanical design</span><span class="tag">Manufacturing</span>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </div>
-
-    <a class="work-card work-card--row" href="lunar-rover.html" style="margin-bottom:24px">
+    </a>
+    <a class="work-card work-card--row exp-section" href="lunar-rover.html" style="margin-bottom:24px">
       <img src="assets/img/rover-power-box.jpg" width="1600" height="631" loading="lazy" style="object-fit:cover;object-position:right" alt="SolidWorks model of the rover power box with a dimensioned top view">
       <div class="wc-body">
         <div class="meta">Systems · Power · Team leadership</div>
         <h3>Lunar rover power system</h3>
         <div class="role">Project &amp; Power Lead · 7-person team · Aug 2023 – May 2024</div>
-        <p>Led the team from proposal through CDR and owned the power subsystem: SolidWorks wiring harness and electrical layout, avionics integration, power distribution, and power budgets showing a 20% margin under modeled peak transient loads.</p>
+        <p>Project lead for seven engineers and owner of the power subsystem: six power requirements with test procedures, two weighted trade studies, and the SolidWorks power box layout, reviewed at SRR, PDR, and CDR.</p>
         <span class="more">Read case study →</span>
       </div>
     </a>
-    <a class="work-card work-card--row" href="shock-modeling.html" style="margin-bottom:24px">
+    <a class="work-card work-card--row exp-section" href="shock-modeling.html" style="margin-bottom:24px">
       <img src="assets/img/shock-relaxation.jpg" width="779" height="620" loading="lazy" style="object-fit:cover;object-position:bottom" alt="Plots of temperature and species mass fraction relaxing behind a shock">
       <div class="wc-body">
         <div class="meta">Analysis · Modeling</div>
@@ -97,6 +80,15 @@
         <span class="more">Read case study →</span>
       </div>
     </a>
+
+    <div class="work-card work-card--plain">
+      <div class="wc-body">
+        <div class="meta">Hands-on build · Rocketry <span class="status-pill">In progress</span></div>
+        <h3>High-power rocket for Level 1 certification</h3>
+        <div class="role">Zotckets at UCI · Oct 2026 – Present</div>
+        <p>Developing a high-power rocket toward Level 1 (L1) certification, using SolidWorks for the design and OpenRocket for flight simulation.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -105,7 +97,7 @@
     <h2 class="section-title">Research</h2>
     <p class="muted" style="margin-bottom:28px">Experimental research in combustion and soft matter.</p>
 
-    <a class="work-card work-card--row" href="nsf-wetting-research.html" style="margin-bottom:24px">
+    <a class="work-card work-card--row exp-section" href="nsf-wetting-research.html" style="margin-bottom:24px">
       <img src="assets/img/wetting-highspeed.jpg" width="1400" height="490" loading="lazy" style="object-fit:cover;object-position:right" alt="High-speed image sequence of a droplet spreading on a surface">
       <div class="wc-body">
         <div class="meta">Test · Data analysis</div>
@@ -115,53 +107,16 @@
         <span class="more">Read case study →</span>
       </div>
     </a>
-
-    <!-- Berkeley -->
-    <div class="pcard">
-      <div class="pcard-head">
-        <div class="headmeta">Jun 2022 – Jul 2022 · UC Berkeley</div>
-        <h2 class="big-title">Inclusive Excellence Researcher — Structural Color</h2>
-        <div class="headline">Summer research fellow · self-assembling nanoparticles at fluid interfaces</div>
+    <a class="work-card work-card--row exp-section" href="assets/files/berkeley-presentation.pdf" target="_blank" rel="noopener" style="margin-bottom:24px">
+      <img src="assets/img/berkeley-color.jpg" width="1000" height="510" loading="lazy" style="object-fit:cover;object-position:center" alt="SEM images of colloidal particles and the resulting structural-color swatches">
+      <div class="wc-body">
+        <div class="meta">Research · Soft matter</div>
+        <h3>Structural color from self-assembling nanoparticles</h3>
+        <div class="role">Inclusive Excellence Researcher · UC Berkeley · Jun – Jul 2022</div>
+        <p>Built double-emulsion setups to self-assemble colloidal particles, measured droplet size and volume fraction in MATLAB, and prototyped microfluidic devices in SolidWorks. Presented to 50+ attendees at the Berkeley 2022 Summer Symposium.</p>
+        <span class="more">View presentation (PDF · 4 MB) →</span>
       </div>
-      <a href="assets/img/berkeley-color.jpg" target="_blank" rel="noopener">
-        <img class="pcard-hero clickable" src="assets/img/berkeley-color.jpg" alt="SEM images of colloidal particles and the resulting structural-color swatches" style="max-height:720px;object-fit:contain">
-      </a>
-      <div class="pcard-body">
-        <div class="pcard-cols">
-          <div class="pcard-main">
-            <p>
-              Structural color is color made by geometry instead of pigment — pack tiny particles at just the
-              right spacing and they reflect a specific wavelength. My summer project was learning to control
-              that spacing by tuning the volume fraction of colloidal droplets.
-            </p>
-            <p style="font-weight:600;color:var(--ink);margin-top:16px">What I did</p>
-            <ul class="wins">
-              <li>Built <b>double-emulsion</b> setups (DI-water / ETPTA / DI-water) to self-assemble the particles into droplets</li>
-              <li>Measured droplet size and volume fraction from microscopy in <b>MATLAB</b>, and prototyped microfluidic devices in <b>SolidWorks</b> for steadier, leak-resistant flow</li>
-              <li>Presented the results to <b>50+</b> attendees at the Berkeley 2022 Summer Symposium</li>
-            </ul>
-          </div>
-          <aside class="pcard-side">
-            <div class="tools-wrap">
-              <h4>Tools</h4>
-              <span class="tag">MATLAB</span><span class="tag">SolidWorks</span><span class="tag">Microfluidics</span>
-            </div>
-            <div class="links-col">
-              <h4>Links</h4>
-              <a class="btn-link" href="assets/files/berkeley-presentation.pdf" target="_blank" rel="noopener">View Presentation</a>
-            </div>
-          </aside>
-        </div>
-        <div class="support">
-          <figure class="figure">
-            <a href="assets/img/berkeley-emulsion.jpg" target="_blank" rel="noopener">
-              <img src="assets/img/berkeley-emulsion.jpg" alt="Labeled double-emulsion microfluidic setup with inner, middle, and continuous phases">
-            </a>
-            <figcaption>Double-emulsion setup — inner phase (DI water), middle phase (ETPTA), and continuous phase. Click to enlarge.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </div>
+    </a>
   </div>
 </section>
 
@@ -191,7 +146,7 @@
 <footer class="site-footer">
   <div class="container">
     <div>
-      <a href="mailto:contre14@uci.edu">Email</a>·
+      <a href="mailto:alex.contreras.mae@gmail.com">Email</a>·
       <a href="https://www.linkedin.com/in/alex-contreras-ac" target="_blank" rel="noopener">LinkedIn</a>·
       <a href="assets/files/Alex_Contreras_Resume.pdf">Résumé</a>
     </div>
@@ -201,7 +156,8 @@
 <script>
   document.getElementById('yr').textContent=new Date().getFullYear();
   (function(){var b=document.querySelector('.nav-toggle'),l=document.getElementById('navlinks');
-    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});})();
+    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();
 </script>
 </body>
 </html>

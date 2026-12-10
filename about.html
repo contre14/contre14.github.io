@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About — Alexander Contreras</title>
 <meta name="description" content="About Alexander Contreras: education, skills, awards, and leadership.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About — Alexander Contreras">
+<meta property="og:description" content="About Alexander Contreras: education, skills, awards, and leadership.">
+<meta property="og:url" content="https://contre14.github.io/about.html">
+<meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -32,7 +39,7 @@
       I'm an aerospace engineer completing an M.S. at UC Irvine, with a B.S. from CSU Long Beach. I like work where a
       requirement has to become hardware: defining what a system must do, designing and analyzing it, and proving it with a test.
     </p>
-    <p class="lead muted" style="margin-top:12px;max-width:760px">Open to systems, test, mechanical design, and manufacturing engineering roles. U.S. citizen (ITAR-eligible).</p>
+    <p class="lead muted" style="margin-top:12px;max-width:760px">Open to mechanical design, systems, test, and manufacturing engineering roles. U.S. citizen (ITAR-eligible).</p>
   </div>
 </section>
 
@@ -57,7 +64,7 @@
     <h2>Education</h2>
     <div style="margin-top:24px;max-width:760px">
       <div class="entry">
-        <div class="when">2025 – 2026</div>
+        <div class="when">2025 – Dec 2026 (expected)</div>
         <h3>M.S., Aerospace Engineering</h3>
         <div class="where">University of California, Irvine</div>
         <p>GPA 3.60.</p>
@@ -85,9 +92,6 @@
           <p>Twice selected for the NSF Louis Stokes Alliance for Minority Participation, funding my combustion research at CSU Long Beach. Featured with the CSULB LSAMP Fellows in the OURS Spring 2022 newsletter.</p>
           <div class="linkrow">
             <a class="btn-link" href="assets/files/lsamp-ours-newsletter-spring2022.pdf" target="_blank" rel="noopener">View Newsletter Feature</a>
-            <a class="btn-link" href="assets/files/LSAMP-2021-22-offer.pdf" target="_blank" rel="noopener">Offer: 2021–22</a>
-            <a class="btn-link" href="assets/files/LSAMP-2022-summer-offer.pdf" target="_blank" rel="noopener">Offer: 2022 Summer</a>
-            <a class="btn-link" href="assets/files/LSAMP-2022-23-offer.pdf" target="_blank" rel="noopener">Offer: 2022–23</a>
           </div>
         </div>
       </div>
@@ -101,7 +105,6 @@
           <div class="linkrow">
             <a class="btn-link" href="https://www.csulb.edu/hung-family-college-of-engineering/article/2022-coe-awards-banquet#:~:text=Alexander%20Contreras" target="_blank" rel="noopener">CSULB COE Announcement</a>
             <a class="btn-link" href="assets/files/aerospace-academy-info.pdf" target="_blank" rel="noopener">Program Info</a>
-            <a class="btn-link" href="assets/files/aerospace-academy-acceptance.pdf" target="_blank" rel="noopener">Acceptance Letter</a>
           </div>
         </div>
       </div>
@@ -141,7 +144,7 @@
 <footer class="site-footer">
   <div class="container">
     <div>
-      <a href="mailto:contre14@uci.edu">Email</a>·
+      <a href="mailto:alex.contreras.mae@gmail.com">Email</a>·
       <a href="https://www.linkedin.com/in/alex-contreras-ac" target="_blank" rel="noopener">LinkedIn</a>·
       <a href="assets/files/Alex_Contreras_Resume.pdf">Résumé</a>
     </div>
@@ -151,7 +154,8 @@
 <script>
   document.getElementById('yr').textContent=new Date().getFullYear();
   (function(){var b=document.querySelector('.nav-toggle'),l=document.getElementById('navlinks');
-    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});})();
+    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();
 </script>
 </body>
 </html>

@@ -10,7 +10,7 @@ design, and manufacturing engineering roles. Each featured project has its own c
 
 ## Pages
 ```
-index.html                  Home — hero, featured work, "What I do", education, contact
+index.html                  Home — hero, featured work, "Where I fit", education, contact
 experience.html             Work index — Projects, Research, Publications (short summaries)
 detonation-chamber-rail.html  Case study — M.S. project, detonation chamber rail and support system
 lunar-rover.html            Case study — lunar rover power system and team leadership

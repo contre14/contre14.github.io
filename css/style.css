@@ -403,3 +403,107 @@ img{height:auto}
 @media (max-width:900px){.case-hero-pair{grid-template-columns:1fr}}
 .case-item p + .case-fig{margin-top:20px}
 .case-item--full .case-fig{max-width:820px}
+
+/* ---------- Review fixes (Dec 2026) ---------- */
+/* compact hero: small headshot so the first project shows on the first screen */
+.hero--compact{padding:30px 0 30px}
+.hero--compact .hero-grid{grid-template-columns:minmax(0,1fr) 210px;gap:48px}
+.hero--compact .hero-visual img{max-width:210px;aspect-ratio:1/1;object-fit:cover;object-position:50% 18%;border-radius:50%}
+.hero--compact p.lead{max-width:640px}
+.hero-facts{margin-top:14px;color:var(--ink);font-size:1rem}
+.hero--compact .hero-cta{margin-top:20px}
+.section--tight-top{padding-top:34px}
+@media(max-width:820px){
+  .hero--compact{padding:24px 0 30px}
+  .hero--compact .hero-grid{grid-template-columns:1fr;gap:14px}
+  .hero--compact .hero-visual{order:-1;justify-content:flex-start}
+  .hero--compact .hero-visual img{max-width:84px;box-shadow:0 6px 18px rgba(22,35,59,.16)}
+  .hero--compact .hero-cta{margin-top:20px}
+}
+
+/* lead card: 3:2 image area, not a cropped column */
+.work-card--wide.work-card--row{align-items:center}
+.work-card--wide.work-card--row img{width:42%;aspect-ratio:3/2;object-fit:cover;border-right:0;border-radius:12px;margin:22px 0 22px 22px;border:1px solid var(--line)}
+.stat-note{font-size:.86rem;color:var(--muted);margin:2px 0 0}
+.stat b{white-space:nowrap}
+@media(max-width:900px){
+  .work-card--wide.work-card--row{align-items:stretch}
+  .work-card--wide.work-card--row img{width:100%;aspect-ratio:3/2;margin:0;border:0;border-bottom:1px solid var(--line);border-radius:0}
+  .work-card--wide .wc-body{padding:20px 20px 22px}
+  .work-card--wide h3{font-size:1.35rem}
+}
+
+/* text-only card (work in progress) */
+.work-card--plain{margin-bottom:24px}
+.work-card--plain:hover{transform:none;box-shadow:var(--shadow);border-color:var(--line)}
+.status-pill{display:inline-block;margin-left:8px;font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  color:#92400e;background:#fffbeb;border:1px solid #fcd34d;border-radius:999px;padding:2px 9px;vertical-align:middle}
+
+/* result strip under each case-study summary */
+.result-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.result-strip div{border:1px solid var(--line);border-left:4px solid var(--accent);background:#fff;border-radius:12px;padding:12px 16px}
+.result-strip b{display:block;font-family:var(--font-head);font-size:1.4rem;color:var(--ink);line-height:1.15;letter-spacing:-.01em}
+.result-strip span{display:block;font-size:.88rem;color:var(--muted);margin-top:3px}
+.strip-note{font-size:.88rem;color:var(--muted);margin-top:8px}
+@media(max-width:900px){.result-strip{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.result-strip b{font-size:1.12rem}.result-strip div{padding:10px 12px}}
+
+/* estimated results (no record behind the number) */
+.evidence-tag--estimated{color:#475569;background:#f8fafc;border-color:#cbd5e1}
+
+/* mine / team split on team projects */
+.own-box{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:0;border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;margin-bottom:38px}
+.own-box > div{padding:18px 22px}
+.own-box > div:first-child{border-left:4px solid var(--accent)}
+.own-box > div + div{background:var(--bg-soft);border-left:1px solid var(--line)}
+.own-box h3{font-size:1.05rem;margin-bottom:8px}
+.own-box ul{margin:0 0 0 18px;padding:0}
+.own-box li{margin-bottom:5px;color:#3b424d}
+.own-box p{font-size:.88rem;color:var(--muted);margin:10px 0 0}
+@media(max-width:760px){.own-box{grid-template-columns:1fr}.own-box > div + div{border-left:0;border-top:1px solid var(--line)}}
+
+/* click-to-open detail tables */
+.more-detail{margin-top:14px;border:1px solid var(--line);border-radius:12px;background:#fff;max-width:820px}
+.more-detail summary{cursor:pointer;padding:12px 16px;font-weight:600;color:var(--accent);font-size:.95rem;list-style-position:inside}
+.more-detail summary:hover{color:var(--accent-dark)}
+.more-detail[open] summary{border-bottom:1px solid var(--line)}
+.more-detail .table-wrap{padding:14px 16px 16px}
+
+/* closing contact line on case studies */
+.case-cta{margin-top:32px;padding:18px 22px;border:1px solid var(--line);border-radius:14px;background:var(--bg-soft);font-weight:600;color:var(--ink)}
+.case-cta a{display:inline-block;padding:6px 2px}
+.case-cta + .case-nav{padding-top:24px}
+
+/* small type up to 12.5px */
+.evidence-tag,.fact-strip dt,.case-item .key,.doc-card .label,.subhead-eyebrow{font-size:.78rem}
+.req-table th{font-size:.8rem}
+
+/* tap targets */
+.nav-toggle{min-width:44px;min-height:44px;line-height:1;padding:0;margin-right:-10px;border-radius:10px;color:var(--ink)}
+.site-footer a{padding:10px 8px}
+.crumbs a{display:inline-block;padding:8px 0}
+.crumbs{margin-bottom:10px}
+@media(max-width:900px){
+  .role-row .proof a{display:inline-block;padding:9px 0}
+  .case-nav a{display:inline-block;padding:8px 0}
+}
+
+/* three-column tables stack as cards on phones */
+@media(max-width:600px){
+  .req-table--stack{display:flex;flex-direction:column;border:0;background:none;border-radius:0;overflow:visible}
+  .req-table--stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .req-table--stack tbody{display:block;border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+  .req-table--stack caption{display:block;order:2}
+  .req-table--stack tr{display:block;padding:10px 14px;border-bottom:1px solid var(--line)}
+  .req-table--stack tr:last-child{border-bottom:0}
+  .req-table--stack td{display:block;padding:2px 0;border:0}
+  .req-table--stack td:first-child{white-space:normal}
+  .req-table--stack td:not(:first-child)::before{content:attr(data-label) ": ";font-weight:700;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+}
+.work-card--wide .stat-row{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:10px}
+.work-card--wide .stat{min-width:0}
+.work-card--wide .stat span{display:block;line-height:1.35;margin-top:3px}
+@media(max-width:900px){
+  .work-card--wide .stat-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .work-card--wide .stat:nth-child(3){grid-column:1/-1}
+}

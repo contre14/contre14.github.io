@@ -48,7 +48,7 @@ If it looks unchanged, hard-refresh your browser: **Ctrl+Shift+R**.
 ## Where things live
 
 ```
-index.html                  Home — hero, featured work, "What I do", education, contact
+index.html                  Home — hero, featured work, "Where I fit", education, contact
 experience.html             Work index — Projects, Research, Publications
 detonation-chamber-rail.html  Case study — M.S. project (rail system)
 lunar-rover.html            Case study — lunar rover
@@ -93,3 +93,10 @@ The figures on `detonation-chamber-rail.html` were taken from the M.S. report (C
 ```
 
 Use the report's own CAD, drawing, and simulation figures. Leave out the figures the report labels as AI-generated illustrations.
+
+## Result strip, detail tables, and link preview
+
+- **Result strip:** the four boxes under each case study summary are the `<div class="result-strip">` block. Each box is `<div><b>number</b><span>what it measures</span></div>`. The line under it (`strip-note`) says where the numbers come from.
+- **Click-to-open tables:** secondary tables sit inside `<details class="more-detail">`. The text in `<summary>` is the label the reader clicks. Add `open` to the `<details>` tag to show one by default.
+- **Email:** the address appears in the hero and contact section of `index.html`, on `contact.html`, and in the footer and closing line of each page. Search all `.html` files for `mailto:` when it changes.
+- **Link preview:** `assets/img/og-card.jpg` (1200 × 630) is the image LinkedIn and messaging apps show for the site, and `assets/favicon.svg` is the browser tab icon. Replace the files and keep the names.
