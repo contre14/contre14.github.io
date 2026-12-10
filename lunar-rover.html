@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210c">
+<link rel="stylesheet" href="css/style.css?v=20261210e">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -134,6 +134,7 @@
         <h3 style="margin-top:22px">System verification and risk</h3>
         <p>The Level 1 requirements are verified at assembly level by three procedures: subsystem performance analysis, mission parameter analysis, and data analysis with final inspection. The mission risk assessment rated unpredictable soil behavior under the wheels as its high-consequence risk, mitigated by driving the rover in a lunar test bed.</p>
       </div>
+      <div class="fig-stack">
       <figure class="case-fig req-flow">
           <div class="rf-tier"><span class="rf-label">Customer need</span>
             <p>Find and collect water ice in a permanently shadowed lunar crater.</p></div>
@@ -151,6 +152,11 @@
             <ul><li>ASSY-P.1 Subsystem performance</li><li>ASSY-P.2 Mission parameters</li><li>ASSY-P.3 Data and final inspection</li></ul></div>
           <figcaption>System-level flow from the customer need to assembly verification (CDR slides 4 to 14).</figcaption>
         </figure>
+      <figure class="case-fig">
+          <a href="assets/img/rover-mission-risk-matrix.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-mission-risk-matrix.jpg" width="1600" height="571" loading="lazy" alt="Overall mission risk matrix with three risks placed by consequence and likelihood, beside the rating definitions"></a>
+          <figcaption>Overall mission risk matrix (CDR slide 93). T1 is soil behavior under the wheels and T2 is lunar seismic activity.</figcaption>
+        </figure>
+      </div>
     </div>
 
     <div class="case-item">
@@ -163,10 +169,16 @@
         <h3 style="margin-top:22px">Electrical interfaces</h3>
         <p>I coordinated the electrical interfaces with the avionics lead and the other subsystem leads, so each one had a power allocation and a wiring route to design against.</p>
       </div>
+      <div class="fig-stack">
+      <figure class="case-fig">
+          <a href="assets/img/rover-power-location.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-location.jpg" width="1600" height="544" loading="lazy" alt="Three SolidWorks views of the rover with the power bays shaded red and dimensioned: a 30 inch box on the upper level and a 44 by 35 inch bay on the lower level"></a>
+          <figcaption>Where the power bays sit on the rover, with their envelope dimensions (CDR slide 61).</figcaption>
+        </figure>
       <figure class="case-fig">
           <a href="assets/img/rover-power-distribution.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-distribution.jpg" width="1600" height="582" loading="lazy" alt="Block diagram of the rover power system: a radioisotope generator feeding switching units, a battery charge and discharge unit with NCA batteries, a main bus switching unit, a DC-DC converter, and a power control and distribution unit, with wiring routes to GNC, telecom, avionics, the drill motor, and the wheel motors"></a>
           <figcaption>Power distribution and wiring routes, from the generator to each subsystem (PDR slide 61).</figcaption>
         </figure>
+      </div>
     </div>
 
     <div class="case-item">
@@ -205,10 +217,20 @@
       </div>
         </details>
       </div>
+      <div class="fig-stack">
       <figure class="case-fig">
           <a href="assets/img/rover-power-components.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-components.jpg" width="1600" height="567" loading="lazy" alt="The rover power box and SolidWorks models of its units: sequential switching unit, DC switching unit, battery charge and discharge unit, main bus switching unit, DC-DC converter unit, power control and distribution unit, and NCA batteries"></a>
           <figcaption>The power box on the rover and the units inside it (CDR slide 64).</figcaption>
         </figure>
+      <figure class="case-fig">
+          <a href="assets/img/rover-power-mmrtg.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-mmrtg.jpg" width="1600" height="670" loading="lazy" alt="SolidWorks views of the radioisotope generator container on the rover and the finned generator model"></a>
+          <figcaption>The radioisotope generator (MMRTG) and its container on the rover (CDR slide 62).</figcaption>
+        </figure>
+      <figure class="case-fig">
+          <a href="assets/img/rover-power-risk-matrix.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-risk-matrix.jpg" width="1600" height="523" loading="lazy" alt="Risk matrix for the power subsystem: T1 at high consequence and medium likelihood, T2 at medium and medium, P1 at low and low, beside the rating definitions"></a>
+          <figcaption>Power risk matrix with the three risks placed by consequence and likelihood (CDR slide 68).</figcaption>
+        </figure>
+      </div>
     </div>
 
     <div class="case-item">
@@ -233,10 +255,16 @@
         <h3 style="margin-top:22px">Risk and the test plan</h3>
         <p>The top thermal risk was that two radiators might not reject heat fast enough to hold the electronics in range (high consequence, medium likelihood). The plan answers it with thermal balance testing. Thermal vacuum testing covers the second risk, the ammonia freezing in the loop, and would show whether a different fluid is needed.</p>
       </div>
+      <div class="fig-stack">
       <figure class="case-fig">
           <a href="assets/img/fhpl-design.jpg" target="_blank" rel="noopener"><img src="assets/img/fhpl-design.jpg" width="1400" height="525" loading="lazy" alt="SolidWorks model of the flexible heat-pipe loop: evaporator, thermal switch, and a serpentine condenser on the radiator"></a>
           <figcaption>Flexible heat-pipe loop: evaporator at the electronics box, thermal switch, and condenser on the radiator (CDR slide 76).</figcaption>
         </figure>
+      <figure class="case-fig">
+          <a href="assets/img/rover-thermal-risk-matrix.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-thermal-risk-matrix.jpg" width="1600" height="557" loading="lazy" alt="Thermal risk matrix: T1 at high consequence and medium likelihood, and T2, T3, and T4 at high consequence and low likelihood, beside the rating definitions"></a>
+          <figcaption>Thermal risk matrix (CDR slide 79). T1 is the radiator dissipation rate.</figcaption>
+        </figure>
+      </div>
     </div>
 
     <div class="case-item">
