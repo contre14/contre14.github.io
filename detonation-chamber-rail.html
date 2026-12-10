@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210i">
+<link rel="stylesheet" href="css/style.css?v=20261210j">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -99,7 +99,7 @@
 <section class="case-section" id="my-work">
   <div class="container">
     <h2>My Work</h2>
-    <nav class="case-subjump" aria-label="Sections of My Work"><a href="#requirements">Requirements</a><a href="#baseline">Baseline</a><a href="#functions">Functions</a><a href="#architecture">Architecture</a><a href="#trades">Trade studies</a><a href="#saddles">Saddle design</a><a href="#analysis">Analysis</a><a href="#interfaces">Interfaces</a><a href="#verification">Verification</a></nav>
+    <nav class="case-subjump" aria-label="Sections of My Work"><a href="#requirements">Requirements</a><a href="#baseline">Baseline</a><a href="#functions">Functions</a><a href="#trades">Trade studies</a><a href="#saddles">Saddle design</a><a href="#analysis">Analysis</a><a href="#architecture">Final system</a><a href="#interfaces">Interfaces</a><a href="#verification">Verification</a></nav>
 
     <div class="case-item" id="requirements">
       <div>
@@ -136,8 +136,14 @@
           <div class="rf-tier"><span class="rf-label">5 functions</span>
             <ul><li>Support</li><li>Translate</li><li>Interface</li><li>Locate and lock</li><li>Integrate</li></ul></div>
           <div class="rf-arrow" aria-hidden="true">&darr;</div>
-          <div class="rf-tier"><span class="rf-label">6 hardware branches</span>
-            <ul><li>Support structure</li><li>Rail mounting</li><li>Linear guide</li><li>Saddles</li><li>Handling</li><li>Retention</li></ul></div>
+          <div class="rf-tier"><span class="rf-label">5 subsystems</span>
+            <ul><li>Structural support</li><li>Rail system</li><li>Cart and saddle</li><li>Alignment and locking</li><li>Chamber lifting</li></ul></div>
+          <div class="rf-arrow" aria-hidden="true">&darr;</div>
+          <div class="rf-tier"><span class="rf-label">Trade studies, design iterations, analysis</span>
+            <ul><li>Motion concept</li><li>Rail</li><li>Structure</li><li>Saddle V1 to V3</li><li>Frame study</li></ul></div>
+          <div class="rf-arrow" aria-hidden="true">&darr;</div>
+          <div class="rf-tier"><span class="rf-label">Final system and interfaces</span>
+            <ul><li>6 hardware branches</li><li>9 interfaces</li></ul></div>
           <div class="rf-arrow" aria-hidden="true">&darr;</div>
           <div class="rf-tier"><span class="rf-label">Verification plan</span>
             <ul><li>Design review</li><li>Procure and fabricate</li><li>Install</li><li>Verify and hand off</li></ul></div>
@@ -221,17 +227,17 @@
     <div class="case-item" id="functions">
       <div>
         <h3>Functional decomposition and traceability</h3>
-        <p>I broke the system into five functions and traced every requirement to the one function that owns it. Each function was then allocated to hardware, so each subsystem was designed against a short, known list of requirements.</p>
+        <p>I broke the system into five functions and traced every requirement to the one function that owns it. Each function was then assigned to a subsystem, so each subsystem was designed against a short, known list of requirements.</p>
         <div class="table-wrap">
         <table class="req-table req-table--stack">
-          <caption>Functions, the requirements they serve, and the hardware each was allocated to (report Tables 4.2 and 4.29).</caption>
-          <thead><tr><th>Function</th><th>What it must do</th><th>Requirements</th><th>Allocated to</th></tr></thead>
+          <caption>Functions, the requirements they serve, and the subsystem each was assigned to (report Table 4.2 and Section 4.1.3).</caption>
+          <thead><tr><th>Function</th><th>What it must do</th><th>Requirements</th><th>Subsystem</th></tr></thead>
           <tbody>
-            <tr><td data-label="Function">Support</td><td data-label="What it must do">Carry every chamber section</td><td data-label="Requirements">R01, R06, R07</td><td data-label="Allocated to">Reconfigured frame, mounting extrusion, floor anchors</td></tr>
-            <tr><td data-label="Function">Translate</td><td data-label="What it must do">Let one operator move a section along the axis</td><td data-label="Requirements">R03</td><td data-label="Allocated to">Linear guide: one rail, seven carriages</td></tr>
-            <tr><td data-label="Function">Interface</td><td data-label="What it must do">Hold blocks and tubes without loading sealing faces</td><td data-label="Requirements">R05, R09</td><td data-label="Allocated to">Universal and interchangeable saddles</td></tr>
-            <tr><td data-label="Function">Locate and lock</td><td data-label="What it must do">Return a section to position and keep it there</td><td data-label="Requirements">R02, R04</td><td data-label="Allocated to">Adjustment brackets and screws; locks and end stops</td></tr>
-            <tr><td data-label="Function">Integrate</td><td data-label="What it must do">Stay compatible with the lab and its equipment</td><td data-label="Requirements">R08</td><td data-label="Allocated to">Frame layout in the lab model; central storage; crane position</td></tr>
+            <tr><td data-label="Function">Support</td><td data-label="What it must do">Carry every chamber section</td><td data-label="Requirements">R01, R06, R07</td><td data-label="Subsystem">Structural support</td></tr>
+            <tr><td data-label="Function">Translate</td><td data-label="What it must do">Let one operator move a section along the axis</td><td data-label="Requirements">R03</td><td data-label="Subsystem">Rail system; chamber lifting</td></tr>
+            <tr><td data-label="Function">Interface</td><td data-label="What it must do">Hold blocks and tubes without loading sealing faces</td><td data-label="Requirements">R05, R09</td><td data-label="Subsystem">Cart and saddle</td></tr>
+            <tr><td data-label="Function">Locate and lock</td><td data-label="What it must do">Return a section to position and keep it there</td><td data-label="Requirements">R02, R04</td><td data-label="Subsystem">Alignment and locking</td></tr>
+            <tr><td data-label="Function">Integrate</td><td data-label="What it must do">Stay compatible with the lab and its equipment</td><td data-label="Requirements">R08</td><td data-label="Subsystem">Lab layout, across all subsystems</td></tr>
           </tbody>
         </table>
       </div>
@@ -243,30 +249,6 @@
           </table></div>
           <figcaption>Traceability matrix: each function against the requirements it serves. Every requirement is owned by exactly one function (report Table 4.2).</figcaption>
         </figure>
-    </div>
-
-    <div class="case-item case-item--full" id="architecture">
-      <div>
-        <h3>System architecture</h3>
-        <p>The final system has six branches. Reused, bought, and machined parts are kept separate, and the two branches that are not yet fully defined are marked as open.</p>
-        <figure class="case-fig pbs">
-          <div class="pbs-root">Chamber support and rail system</div>
-          <div class="pbs-grid">
-            <div class="pbs-node"><h4>Support structure</h4><ul><li>Existing 80/20 T-slot frame, reconfigured</li><li>169.49 in. long, 10 in. wide, 38.98 in. high</li><li>Five upright stations, six added cross members</li></ul><span class="st">Reused</span></div>
-            <div class="pbs-node"><h4>Rail mounting</h4><ul><li>One continuous 80 &times; 40 mm extrusion, laid flat</li><li>11 support points, 12 to 20 in. apart</li></ul><span class="st">Bought</span></div>
-            <div class="pbs-node"><h4>Linear guide</h4><ul><li>PBC Linear IVTAAQ</li><li>Two 2,160 mm rail sections</li><li>Seven carriages</li></ul><span class="st">Bought</span></div>
-            <div class="pbs-node"><h4>Saddles (V3)</h4><ul><li>7 universal plates</li><li>6 interchangeable plates</li><li>24 adjustment brackets</li><li>Driver stand and two side walls</li></ul><span class="st">Machined, 40 parts</span></div>
-            <div class="pbs-node"><h4>Handling</h4><ul><li>Telescoping jib crane (preferred)</li><li>Hoist attachment points</li></ul><span class="st">Preferred, to confirm</span></div>
-            <div class="pbs-node"><h4>Retention</h4><ul><li>Longitudinal locks</li><li>End stops</li><li>Floor anchors</li></ul><span class="st">To be specified</span></div>
-          </div>
-          <ol class="load-path" aria-label="Load path"><li class="lp-label">Load path</li><li>Chamber section</li><li class="arr" aria-hidden="true">&rarr;</li><li>Interchangeable saddle</li><li class="arr" aria-hidden="true">&rarr;</li><li>Universal saddle</li><li class="arr" aria-hidden="true">&rarr;</li><li>Carriage</li><li class="arr" aria-hidden="true">&rarr;</li><li>Rail</li><li class="arr" aria-hidden="true">&rarr;</li><li>Mounting extrusion</li><li class="arr" aria-hidden="true">&rarr;</li><li>Frame</li><li class="arr" aria-hidden="true">&rarr;</li><li>Floor anchors</li></ol>
-          <figcaption>Product breakdown of the final proposed system with the status of each branch, and the load path from a chamber section to the floor (report Table 4.29 and Section 4.5).</figcaption>
-        </figure>
-        <figure class="case-fig arch-fig">
-          <a href="assets/img/det-components.jpg" target="_blank" rel="noopener"><img src="assets/img/det-components.jpg" width="1404" height="639" loading="lazy" alt="Six parts of the proposed system: frame, guide rail and carriage, universal saddle, interchangeable saddle, adjuster bracket, and driver middle stand"></a>
-          <figcaption>The parts that make up the system (report Figure 4.31).</figcaption>
-        </figure>
-      </div>
     </div>
 
     <div class="case-item" id="trades">
@@ -511,6 +493,30 @@
       </div>
     </div>
 
+    <div class="case-item case-item--full" id="architecture">
+      <div>
+        <h3>Final system architecture</h3>
+        <p>The trade studies, the saddle iterations, and the analysis converge on this system. It has six branches. Reused, bought, and machined parts are kept separate, and the two branches that are not yet fully defined are marked as open.</p>
+        <figure class="case-fig pbs">
+          <div class="pbs-root">Chamber support and rail system</div>
+          <div class="pbs-grid">
+            <div class="pbs-node"><h4>Support structure</h4><ul><li>Existing 80/20 T-slot frame, reconfigured</li><li>169.49 in. long, 10 in. wide, 38.98 in. high</li><li>Five upright stations, six added cross members</li></ul><span class="st">Reused</span></div>
+            <div class="pbs-node"><h4>Rail mounting</h4><ul><li>One continuous 80 &times; 40 mm extrusion, laid flat</li><li>11 support points, 12 to 20 in. apart</li></ul><span class="st">Bought</span></div>
+            <div class="pbs-node"><h4>Linear guide</h4><ul><li>PBC Linear IVTAAQ</li><li>Two 2,160 mm rail sections</li><li>Seven carriages</li></ul><span class="st">Bought</span></div>
+            <div class="pbs-node"><h4>Saddles (V3)</h4><ul><li>7 universal plates</li><li>6 interchangeable plates</li><li>24 adjustment brackets</li><li>Driver stand and two side walls</li></ul><span class="st">Machined, 40 parts</span></div>
+            <div class="pbs-node"><h4>Handling</h4><ul><li>Telescoping jib crane (preferred)</li><li>Hoist attachment points</li></ul><span class="st">Preferred, to confirm</span></div>
+            <div class="pbs-node"><h4>Retention</h4><ul><li>Longitudinal locks</li><li>End stops</li><li>Floor anchors</li></ul><span class="st">To be specified</span></div>
+          </div>
+          <ol class="load-path" aria-label="Load path"><li class="lp-label">Load path</li><li>Chamber section</li><li class="arr" aria-hidden="true">&rarr;</li><li>Interchangeable saddle</li><li class="arr" aria-hidden="true">&rarr;</li><li>Universal saddle</li><li class="arr" aria-hidden="true">&rarr;</li><li>Carriage</li><li class="arr" aria-hidden="true">&rarr;</li><li>Rail</li><li class="arr" aria-hidden="true">&rarr;</li><li>Mounting extrusion</li><li class="arr" aria-hidden="true">&rarr;</li><li>Frame</li><li class="arr" aria-hidden="true">&rarr;</li><li>Floor anchors</li></ol>
+          <figcaption>Product breakdown of the final proposed system with the status of each branch, and the load path from a chamber section to the floor (report Table 4.29 and Section 4.5).</figcaption>
+        </figure>
+        <figure class="case-fig arch-fig">
+          <a href="assets/img/det-components.jpg" target="_blank" rel="noopener"><img src="assets/img/det-components.jpg" width="1404" height="639" loading="lazy" alt="Six parts of the proposed system: frame, guide rail and carriage, universal saddle, interchangeable saddle, adjuster bracket, and driver middle stand"></a>
+          <figcaption>The parts that make up the system (report Figure 4.31).</figcaption>
+        </figure>
+      </div>
+    </div>
+
     <div class="case-item case-item--full" id="interfaces">
       <div>
         <h3>Interfaces and integration</h3>
@@ -638,7 +644,7 @@
     <div class="case-item case-item--full">
       <div>
         <ul class="result-list">
-      <li><span class="what">Nine requirements traced to five functions and six hardware branches, each with a design status and a planned verification step</span><span></span><span class="src">Requirements, traceability, and verification tables above (report Tables 2.1, 4.2, 4.31, and 5.1).</span></li>
+      <li><span class="what">Nine requirements traced to five functions and five subsystems, each with a design status and a planned verification step</span><span></span><span class="src">Requirements, traceability, and verification tables above (report Tables 2.1, 4.2, 4.31, and 5.1).</span></li>
       <li><span class="what">Main frame width drops from 24 in. to 10 in.</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Base frame drawing BF-1. Local footings are 14 in. and 18 in. wide.</span></li>
       <li><span class="what">Working room beside the chamber grows from 15.00 and 15.69 in. to 22.35 in. per side</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Lab survey and floor plan, drawing BF-2.</span></li>
       <li><span class="what">A loaded carriage is predicted to need 1.76 to 3.30 lbf to keep moving, against a 25 lbf limit</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Rolling resistance estimate for one section on its carriage. Starting and running forces still have to be measured.</span></li>
