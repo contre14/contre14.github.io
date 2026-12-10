@@ -50,6 +50,7 @@ If it looks unchanged, hard-refresh your browser: **Ctrl+Shift+R**.
 ```
 index.html                  Home — hero, featured work, "What I do", education, contact
 experience.html             Work index — Projects, Research, Publications
+detonation-chamber-rail.html  Case study — M.S. project (rail system)
 lunar-rover.html            Case study — lunar rover
 nsf-wetting-research.html   Case study — NSF research
 shock-modeling.html         Case study — shock model
@@ -79,3 +80,18 @@ commit that you haven't pushed yet:
 git reset --soft HEAD~1
 ```
 Or ask Claude Code (in this project folder) to help — it can see the full history.
+
+## Adding figures to the master's project page
+
+`detonation-chamber-rail.html` was written from the text of the M.S. report, so it has tables and one drawn diagram but no CAD images yet. The places for figures are marked in the file with comments that start `<!-- FIGURE SLOT`. Each comment names the report figure that belongs there.
+
+To add one: save the image in `assets/img/`, then replace the comment with
+
+```html
+<figure class="case-fig">
+  <a href="assets/img/FILE.jpg" target="_blank" rel="noopener"><img src="assets/img/FILE.jpg" width="W" height="H" loading="lazy" alt="What the image shows"></a>
+  <figcaption>Caption, with the report figure number.</figcaption>
+</figure>
+```
+
+Use the report's own CAD, drawing, and simulation figures. Leave out the figures the report labels as AI-generated illustrations.

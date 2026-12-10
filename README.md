@@ -12,6 +12,7 @@ design, and manufacturing engineering roles. Each featured project has its own c
 ```
 index.html                  Home — hero, featured work, "What I do", education, contact
 experience.html             Work index — Projects, Research, Publications (short summaries)
+detonation-chamber-rail.html  Case study — M.S. project, detonation chamber rail and support system
 lunar-rover.html            Case study — lunar rover power system and team leadership
 nsf-wetting-research.html   Case study — NSF droplet-impact testing and MATLAB pipeline
 shock-modeling.html         Case study — two-temperature shock model
