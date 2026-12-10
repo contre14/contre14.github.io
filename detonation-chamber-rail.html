@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210h">
+<link rel="stylesheet" href="css/style.css?v=20261210i">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -36,7 +36,7 @@
     <p class="crumbs"><a href="experience.html">Work</a> / Detonation chamber retrofit</p>
     <h1>Systems engineering a detonation chamber retrofit</h1>
     <p class="role-line">Responsible Engineer · X Energy Laboratory, UC Irvine · Advisor: Dr. Xian Shi · Sep – Dec 2026</p>
-    <p class="summary">The lab&rsquo;s detonation chamber is a row of bolted aluminum sections weighing about 1,050 lb in total. Reaching one section meant two people lifting its neighbors off by hand. I ran the retrofit as a systems engineering project: nine sponsor requirements, a functional decomposition traced to them, a trade study for each subsystem, analysis against the targets, defined interfaces, and a verification plan.</p>
+    <p class="summary">The lab&rsquo;s detonation chamber is a row of bolted aluminum sections weighing about 1,050 lb in total. Reaching one section meant two people lifting its neighbors off by hand. I ran the retrofit as a systems engineering project: nine sponsor requirements, a functional decomposition traced to them, trade studies for the motion concept, the rail, and the structure, three saddle design iterations, analysis against the targets, defined interfaces, and a verification plan.</p>
     <p class="outcome"><b>Outcome</b>A delivered design package in which eight of the nine requirements have a design response and all nine have a named verification step. The frame narrows from 24 in. to 10 in., which opens access on each side from about 15 in. to 22 in. It has not been built or tested yet.</p>
     <p class="case-meta">Individual, with weekly reviews by the PI and two graduate mentors · 10 weeks, Fall 2026 · SolidWorks, SolidWorks Simulation, hand calculations</p>
     <div class="case-hero-pair">
@@ -99,7 +99,7 @@
 <section class="case-section" id="my-work">
   <div class="container">
     <h2>My Work</h2>
-    <nav class="case-subjump" aria-label="Sections of My Work"><a href="#requirements">Requirements</a><a href="#baseline">Baseline</a><a href="#functions">Functions</a><a href="#architecture">Architecture</a><a href="#trades">Trade studies</a><a href="#analysis">Analysis</a><a href="#interfaces">Interfaces</a><a href="#verification">Verification</a></nav>
+    <nav class="case-subjump" aria-label="Sections of My Work"><a href="#requirements">Requirements</a><a href="#baseline">Baseline</a><a href="#functions">Functions</a><a href="#architecture">Architecture</a><a href="#trades">Trade studies</a><a href="#saddles">Saddle design</a><a href="#analysis">Analysis</a><a href="#interfaces">Interfaces</a><a href="#verification">Verification</a></nav>
 
     <div class="case-item" id="requirements">
       <div>
@@ -136,7 +136,7 @@
           <div class="rf-tier"><span class="rf-label">5 functions</span>
             <ul><li>Support</li><li>Translate</li><li>Interface</li><li>Locate and lock</li><li>Integrate</li></ul></div>
           <div class="rf-arrow" aria-hidden="true">&darr;</div>
-          <div class="rf-tier"><span class="rf-label">Subsystems, each with a trade study</span>
+          <div class="rf-tier"><span class="rf-label">6 hardware branches</span>
             <ul><li>Support structure</li><li>Rail mounting</li><li>Linear guide</li><li>Saddles</li><li>Handling</li><li>Retention</li></ul></div>
           <div class="rf-arrow" aria-hidden="true">&darr;</div>
           <div class="rf-tier"><span class="rf-label">Verification plan</span>
@@ -262,22 +262,10 @@
           <ol class="load-path" aria-label="Load path"><li class="lp-label">Load path</li><li>Chamber section</li><li class="arr" aria-hidden="true">&rarr;</li><li>Interchangeable saddle</li><li class="arr" aria-hidden="true">&rarr;</li><li>Universal saddle</li><li class="arr" aria-hidden="true">&rarr;</li><li>Carriage</li><li class="arr" aria-hidden="true">&rarr;</li><li>Rail</li><li class="arr" aria-hidden="true">&rarr;</li><li>Mounting extrusion</li><li class="arr" aria-hidden="true">&rarr;</li><li>Frame</li><li class="arr" aria-hidden="true">&rarr;</li><li>Floor anchors</li></ol>
           <figcaption>Product breakdown of the final proposed system with the status of each branch, and the load path from a chamber section to the floor (report Table 4.29 and Section 4.5).</figcaption>
         </figure>
-        <div class="fig-grid">
-        <div class="fig-stack">
-        <figure class="case-fig">
+        <figure class="case-fig arch-fig">
           <a href="assets/img/det-components.jpg" target="_blank" rel="noopener"><img src="assets/img/det-components.jpg" width="1404" height="639" loading="lazy" alt="Six parts of the proposed system: frame, guide rail and carriage, universal saddle, interchangeable saddle, adjuster bracket, and driver middle stand"></a>
           <figcaption>The parts that make up the system (report Figure 4.31).</figcaption>
         </figure>
-        <figure class="case-fig">
-          <a href="assets/img/det-saddle-v3.jpg" target="_blank" rel="noopener"><img src="assets/img/det-saddle-v3.jpg" width="1548" height="374" loading="lazy" alt="Three final saddle assemblies made from flat plates with bolt-on L-brackets, for the block, the window, and the thin driver"></a>
-          <figcaption>The three saddle assemblies: block, window, and thin driver (report Figure 4.26).</figcaption>
-        </figure>
-        </div>
-        <figure class="case-fig">
-          <a href="assets/img/det-drawing-v3-assy.jpg" target="_blank" rel="noopener"><img src="assets/img/det-drawing-v3-assy.jpg" width="1600" height="1140" loading="lazy" alt="Assembly drawing of the V3 block saddle: two stacked flat plates on a carriage with four L-brackets and adjustment screws, in top, isometric, and two side views"></a>
-          <figcaption>V3 block saddle assembly drawing: two flat plates on the carriage with four bolt-on adjustment brackets (report Appendix D).</figcaption>
-        </figure>
-        </div>
       </div>
     </div>
 
@@ -403,10 +391,10 @@
       </div>
     </div>
 
-    <div class="case-item">
+    <div class="case-item" id="saddles">
       <div>
-        <h3>Trade study 4: three saddle designs, each simpler to machine <span class="key">Key decision</span></h3>
-        <p>The saddle is the Interface function. Each chamber section rides on a universal saddle bolted to the carriage and an interchangeable saddle that stays with the section, so a section can be lifted off without disturbing the carriages.</p>
+        <h3>Saddle design: three iterations, each simpler to machine <span class="key">Key decision</span></h3>
+        <p>The saddle carries out the Interface function. This was a design iteration, not a trade study: each version fixed a problem found in the one before. Each chamber section rides on a universal saddle bolted to the carriage and an interchangeable saddle that stays with the section, so a section can be lifted off without disturbing the carriages.</p>
         <p><b>V1</b> nested one saddle inside the other. It needed six unique parts and two large faces machined to sit flat against each other.</p>
         <p><b>V2</b> cut material away to save cost, but the tabs and corners that remained needed tight tolerances, so the parts became harder to machine, not cheaper.</p>
         <p><b>V3</b> is two flat plates with bolt-on L-brackets that carry 5/8-18 adjustment screws and jam nuts. A 0.2 in. gap on each side lets the operator shift a section sideways or correct its yaw. Off-the-shelf brackets had one fastener and could rotate under load, so I designed a bracket with two mounting holes.</p>
@@ -438,8 +426,8 @@
           <figcaption>V1 (left) nests one saddle in the other. V2 (right) removes material but keeps machined tabs and corners (report Figure 4.23).</figcaption>
         </figure>
       <figure class="case-fig">
-          <a href="assets/img/det-drawing-v3-1.jpg" target="_blank" rel="noopener"><img src="assets/img/det-drawing-v3-1.jpg" width="1600" height="1196" loading="lazy" alt="Engineering drawing of the V3 universal saddle plate with a hole table, tolerances, and machining notes"></a>
-          <figcaption>V3, the final design. Drawing sheet V3-1, the universal saddle: hole table, tolerances, and machining notes for a 0.625 in. 6061-T6 plate.</figcaption>
+          <a href="assets/img/det-saddle-v3.jpg" target="_blank" rel="noopener"><img src="assets/img/det-saddle-v3.jpg" width="1548" height="374" loading="lazy" alt="Three final saddle assemblies made from flat plates with bolt-on L-brackets, for the block, the window, and the thin driver"></a>
+          <figcaption>V3, the final design: flat plates with bolt-on adjustment brackets for the block, window, and thin driver (report Figure 4.26).</figcaption>
         </figure>
       </div>
     </div>
@@ -544,7 +532,7 @@
           </tbody>
         </table>
       </div>
-        <div class="fig-grid fig-grid--3">
+        <div class="fig-grid">
         <figure class="case-fig">
           <a href="assets/img/det-integration-plan.jpg" target="_blank" rel="noopener"><img src="assets/img/det-integration-plan.jpg" width="1600" height="1118" loading="lazy" alt="Dimensioned floor plan of the lab with the chamber line between a larger and a smaller table, a jib crane angled at one end, and clearances marked"></a>
           <figcaption>Lab integration study, floor plan: chamber line, both tables, door access, and the crane position. Drawn on the steel beam model (report Appendix E).</figcaption>
@@ -554,8 +542,12 @@
           <figcaption>Lab integration study, side view: crane reach over the chamber line (report Appendix E).</figcaption>
         </figure>
         <figure class="case-fig">
-          <a href="assets/img/det-floor-plan.jpg" target="_blank" rel="noopener"><img src="assets/img/det-floor-plan.jpg" width="1264" height="915" loading="lazy" alt="Floor plan of the final structure in the lab, showing 22.35 inches of clearance on each side of the narrow frame between the two optical tables"></a>
-          <figcaption>The final structure in the bay, drawing BF-2: 22.35 in. clear on each side of the frame.</figcaption>
+          <a href="assets/img/det-drawing-v3-assy.jpg" target="_blank" rel="noopener"><img src="assets/img/det-drawing-v3-assy.jpg" width="1600" height="1140" loading="lazy" alt="Assembly drawing of the V3 block saddle: two stacked flat plates on a carriage with four L-brackets and adjustment screws, in top, isometric, and two side views"></a>
+          <figcaption>V3 block saddle assembly drawing: two flat plates on the carriage with four bolt-on adjustment brackets (report Appendix D).</figcaption>
+        </figure>
+        <figure class="case-fig">
+          <a href="assets/img/det-drawing-v3-1.jpg" target="_blank" rel="noopener"><img src="assets/img/det-drawing-v3-1.jpg" width="1600" height="1196" loading="lazy" alt="Engineering drawing of the V3 universal saddle plate with a hole table, tolerances, and machining notes"></a>
+          <figcaption>Drawing sheet V3-1, the universal saddle: hole table, tolerances, and machining notes for a 0.625 in. 6061-T6 plate.</figcaption>
         </figure>
         </div>
       </div>
@@ -654,6 +646,10 @@
       <li><span class="what">Full priced scope of $10,776.95 for rail, carriages, mounting hardware, and 40 machined saddle parts</span><span class="evidence-tag evidence-tag--projected">Projected</span><span class="src">Bill of materials revision 2. A budget estimate, not a purchase order.</span></li>
       <li><span class="what">Delivered to the lab: models, fabrication drawings, the bill of materials, and a four-phase verification plan</span><span></span><span class="src">M.S. project report (MAE 294, Fall 2026).</span></li>
     </ul>
+        <figure class="case-fig">
+          <a href="assets/img/det-floor-plan.jpg" target="_blank" rel="noopener"><img src="assets/img/det-floor-plan.jpg" width="1264" height="915" loading="lazy" alt="Floor plan of the final structure in the lab, showing 22.35 inches of clearance on each side of the narrow frame between the two optical tables"></a>
+          <figcaption>The final structure in the bay, drawing BF-2: 22.35 in. clear on each side of the frame.</figcaption>
+        </figure>
         <p style="margin-top:18px">Open at handoff: shock loading has not been evaluated, longitudinal locks, end stops, and floor anchors are not specified, and the cylindrical tube adapters are future work. Each of these is an entry in the verification plan above.</p>
       </div>
     </div>

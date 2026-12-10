@@ -585,6 +585,7 @@ img{height:auto}
 .fig-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px;align-items:start}
 .case-item--full .fig-grid .case-fig,.case-item--full .case-fig.pbs{max-width:none}
 .case-item--full .pbs{margin-top:18px}
+.case-item--full .case-fig.arch-fig{max-width:820px;margin:22px auto 0}
 .trace-fig{border:1px solid var(--line);border-radius:14px;background:#fff;padding:16px 16px 12px}
 .trace-matrix{border-collapse:collapse;width:100%;font-size:.85rem;background:#fff}
 .trace-matrix th,.trace-matrix td{border:1px solid var(--line);padding:8px 3px;text-align:center}
