@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210p">
+<link rel="stylesheet" href="css/style.css?v=20261210q">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -40,8 +40,8 @@
     <p class="outcome"><b>Outcome</b>A complete rover design presented at three reviews, with six power and four thermal requirements each tied to a planned test. This was a design study: nothing was built or tested.</p>
     <div class="decisions"><h2>Decisions I made, and why they mattered</h2><ol><li><b>Budgeted every load against a steady 100 W generator plus batteries.</b> The drill needs 400 W and the drive motors 250 W, so the battery pack has to cover the difference.</li><li><b>Packaged the power electronics in one 30 in. box with wiring routes to both levels of the chassis.</b> Every subsystem lead got a power allocation and a wiring route to design against.</li><li><b>Chose radioisotope heater units and an ammonia heat-pipe loop with a thermal switch.</b> The crater has no sunlight, so the rover needs steady heat for 50 days, and the switch keeps the electronics from overcooling in the cold case.</li></ol></div>
     <p class="case-meta">7 engineers, one lead per subsystem · 10 months (MAE 478 / 479) · SolidWorks, trade studies, requirements and V&amp;V</p>
-    <figure class="case-hero">
-          <a href="assets/img/rover-power-box.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-box.jpg" width="1600" height="631" alt="SolidWorks model of the rover power box: the distribution unit, switching units, converter, and battery pack cabled together, with a dimensioned top view of the 30 inch box"></a>
+    <figure class="case-hero fig--wide">
+          <a href="assets/img/rover-power-box-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-box.jpg" width="2000" height="788" alt="SolidWorks model of the rover power box: the distribution unit, switching units, converter, and battery pack cabled together, with a dimensioned top view of the 30 inch box"></a>
           <figcaption>Power box layout in SolidWorks: distribution unit, switching units, converter, and battery pack packaged and cabled inside a 30 in. box (CDR slide 65).</figcaption>
         </figure>
     
@@ -56,8 +56,8 @@
         <p>The customer need was a self-guided rover that locates water ice in the Moon&rsquo;s permanently shadowed regions, collects at least 20 samples of 100 g, operates for 50 days, and travels 2 km.</p>
         <p>A permanently shadowed crater has no sunlight. That rules out solar arrays, so power comes from a radioisotope generator with a steady 100 W output, while the drill needs 400 W and the drive motors 250 W. It also flips the thermal problem from collecting heat to managing it: outside, the rover sees &minus;205 &deg;C to 55 &deg;C, while the electronics have to stay between &minus;40 &deg;C and 40 &deg;C.</p>
       </div>
-      <figure class="case-fig">
-          <a href="assets/img/rover-overall.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-overall.jpg" width="1514" height="778" loading="lazy" alt="Two SolidWorks views of the full rover with overall dimensions"></a>
+      <figure class="case-fig fig--std">
+          <a href="assets/img/rover-overall-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-overall.jpg" width="2000" height="1026" loading="lazy" alt="Two SolidWorks views of the full rover with overall dimensions"></a>
           <figcaption>The full rover, a team design across seven subsystems (CDR slide 9).</figcaption>
         </figure>
     </div>
@@ -111,8 +111,11 @@
         <span class="se-kind se-kind--req">Verification &middot; Risk</span>
         <h3 id="system-risk">System verification and risk</h3>
         <p>The Level 1 requirements are verified at assembly level by three procedures: subsystem performance analysis, mission parameter analysis, and data analysis with final inspection. The mission risk assessment rated unpredictable soil behavior under the wheels as its high-consequence risk, mitigated by driving the rover in a lunar test bed.</p>
+        <figure class="case-fig fig--wide">
+          <a href="assets/img/rover-mission-risk-matrix-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-mission-risk-matrix.jpg" width="2000" height="714" loading="lazy" alt="Overall mission risk matrix with three risks placed by consequence and likelihood, beside the rating definitions"></a>
+          <figcaption>Overall mission risk matrix (CDR slide 93). T1 is soil behavior under the wheels and T2 is lunar seismic activity.</figcaption>
+        </figure>
       </div>
-      <div class="fig-stack">
       <figure class="case-fig req-flow" id="rover-flow">
           <div class="rf-tier"><span class="rf-label">Customer need</span>
             <p>Find and collect water ice in a permanently shadowed lunar crater.</p></div>
@@ -130,11 +133,6 @@
             <ul><li>ASSY-P.1 Subsystem performance</li><li>ASSY-P.2 Mission parameters</li><li>ASSY-P.3 Data and final inspection</li></ul></div>
           <figcaption>System-level flow from the customer need to assembly verification (CDR slides 4 to 14).</figcaption>
         </figure>
-      <figure class="case-fig">
-          <a href="assets/img/rover-mission-risk-matrix.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-mission-risk-matrix.jpg" width="1600" height="571" loading="lazy" alt="Overall mission risk matrix with three risks placed by consequence and likelihood, beside the rating definitions"></a>
-          <figcaption>Overall mission risk matrix (CDR slide 93). T1 is soil behavior under the wheels and T2 is lunar seismic activity.</figcaption>
-        </figure>
-      </div>
     </div>
 
     <div class="phase-head" id="part-power"><span class="ph-num" aria-hidden="true">2</span><div class="ph-main"><span class="ph-when">Part 2 &middot; CDR slides 60 to 72</span><h3>Power subsystem</h3></div>
@@ -168,12 +166,12 @@
         <p>I coordinated the electrical interfaces with the avionics lead and the other subsystem leads, so each one had a power allocation and a wiring route to design against.</p>
       </div>
       <div class="fig-stack">
-      <figure class="case-fig">
-          <a href="assets/img/rover-power-location.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-location.jpg" width="1600" height="544" loading="lazy" alt="Three SolidWorks views of the rover with the power bays shaded red and dimensioned: a 30 inch box on the upper level and a 44 by 35 inch bay on the lower level"></a>
+      <figure class="case-fig fig--wide">
+          <a href="assets/img/rover-power-location-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-location.jpg" width="2000" height="680" loading="lazy" alt="Three SolidWorks views of the rover with the power bays shaded red and dimensioned: a 30 inch box on the upper level and a 44 by 35 inch bay on the lower level"></a>
           <figcaption>Where the power bays sit on the rover, with their envelope dimensions (CDR slide 61).</figcaption>
         </figure>
-      <figure class="case-fig">
-          <a href="assets/img/rover-power-distribution.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-distribution.jpg" width="1600" height="582" loading="lazy" alt="Block diagram of the rover power system: a radioisotope generator feeding switching units, a battery charge and discharge unit with NCA batteries, a main bus switching unit, a DC-DC converter, and a power control and distribution unit, with wiring routes to GNC, telecom, avionics, the drill motor, and the wheel motors"></a>
+      <figure class="case-fig fig--wide">
+          <a href="assets/img/rover-power-distribution-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-distribution.jpg" width="2000" height="728" loading="lazy" alt="Block diagram of the rover power system: a radioisotope generator feeding switching units, a battery charge and discharge unit with NCA batteries, a main bus switching unit, a DC-DC converter, and a power control and distribution unit, with wiring routes to GNC, telecom, avionics, the drill motor, and the wheel motors"></a>
           <figcaption>Power distribution and wiring routes, from the generator to each subsystem (PDR slide 61).</figcaption>
         </figure>
       </div>
@@ -218,16 +216,16 @@
         </details>
       </div>
       <div class="fig-stack">
-      <figure class="case-fig">
-          <a href="assets/img/rover-power-components.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-components.jpg" width="1600" height="567" loading="lazy" alt="The rover power box and SolidWorks models of its units: sequential switching unit, DC switching unit, battery charge and discharge unit, main bus switching unit, DC-DC converter unit, power control and distribution unit, and NCA batteries"></a>
+      <figure class="case-fig fig--wide">
+          <a href="assets/img/rover-power-components-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-components.jpg" width="2000" height="708" loading="lazy" alt="The rover power box and SolidWorks models of its units: sequential switching unit, DC switching unit, battery charge and discharge unit, main bus switching unit, DC-DC converter unit, power control and distribution unit, and NCA batteries"></a>
           <figcaption>The power box on the rover and the units inside it (CDR slide 64).</figcaption>
         </figure>
-      <figure class="case-fig">
-          <a href="assets/img/rover-power-mmrtg.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-mmrtg.jpg" width="1600" height="670" loading="lazy" alt="SolidWorks views of the radioisotope generator container on the rover and the finned generator model"></a>
+      <figure class="case-fig fig--wide">
+          <a href="assets/img/rover-power-mmrtg-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-mmrtg.jpg" width="2000" height="837" loading="lazy" alt="SolidWorks views of the radioisotope generator container on the rover and the finned generator model"></a>
           <figcaption>The radioisotope generator (MMRTG) and its container on the rover (CDR slide 62).</figcaption>
         </figure>
-      <figure class="case-fig">
-          <a href="assets/img/rover-power-risk-matrix.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-risk-matrix.jpg" width="1600" height="523" loading="lazy" alt="Risk matrix for the power subsystem: T1 at high consequence and medium likelihood, T2 at medium and medium, P1 at low and low, beside the rating definitions"></a>
+      <figure class="case-fig fig--wide">
+          <a href="assets/img/rover-power-risk-matrix-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-risk-matrix.jpg" width="2000" height="654" loading="lazy" alt="Risk matrix for the power subsystem: T1 at high consequence and medium likelihood, T2 at medium and medium, P1 at low and low, beside the rating definitions"></a>
           <figcaption>Power risk matrix with the three risks placed by consequence and likelihood (CDR slide 68).</figcaption>
         </figure>
       </div>
@@ -261,8 +259,8 @@
         <h3 id="radiators">Radiators</h3>
         <p>I designed two radiator panels in SolidWorks: a 3 &times; 3 ft back panel and a 4 &times; 4 ft main panel with a cutout for the mast, about 22 ft&sup2; in total.</p>
       </div>
-      <figure class="case-fig">
-          <a href="assets/img/radiator-design.jpg" target="_blank" rel="noopener"><img src="assets/img/radiator-design.jpg" width="1400" height="525" loading="lazy" alt="SolidWorks models of the back radiator, 3 by 3 feet, and the main radiator, 4 by 4 feet with a cutout"></a>
+      <figure class="case-fig fig--wide">
+          <a href="assets/img/radiator-design-full.jpg" target="_blank" rel="noopener"><img src="assets/img/radiator-design.jpg" width="2000" height="749" loading="lazy" alt="SolidWorks models of the back radiator, 3 by 3 feet, and the main radiator, 4 by 4 feet with a cutout"></a>
           <figcaption>Back and main radiator panels (CDR slide 75).</figcaption>
         </figure>
     </div>
@@ -278,12 +276,12 @@
         <p>The top thermal risk was that two radiators might not reject heat fast enough to hold the electronics in range (high consequence, medium likelihood). The plan answers it with thermal balance testing. Thermal vacuum testing covers the second risk, the ammonia freezing in the loop, and would show whether a different fluid is needed.</p>
       </div>
       <div class="fig-stack">
-      <figure class="case-fig">
-          <a href="assets/img/fhpl-design.jpg" target="_blank" rel="noopener"><img src="assets/img/fhpl-design.jpg" width="1400" height="525" loading="lazy" alt="SolidWorks model of the flexible heat-pipe loop: evaporator, thermal switch, and a serpentine condenser on the radiator"></a>
+      <figure class="case-fig fig--wide">
+          <a href="assets/img/fhpl-design-full.jpg" target="_blank" rel="noopener"><img src="assets/img/fhpl-design.jpg" width="2000" height="749" loading="lazy" alt="SolidWorks model of the flexible heat-pipe loop: evaporator, thermal switch, and a serpentine condenser on the radiator"></a>
           <figcaption>Flexible heat-pipe loop: evaporator at the electronics box, thermal switch, and condenser on the radiator (CDR slide 76).</figcaption>
         </figure>
-      <figure class="case-fig">
-          <a href="assets/img/rover-thermal-risk-matrix.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-thermal-risk-matrix.jpg" width="1600" height="557" loading="lazy" alt="Thermal risk matrix: T1 at high consequence and medium likelihood, and T2, T3, and T4 at high consequence and low likelihood, beside the rating definitions"></a>
+      <figure class="case-fig fig--wide">
+          <a href="assets/img/rover-thermal-risk-matrix-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-thermal-risk-matrix.jpg" width="2000" height="696" loading="lazy" alt="Thermal risk matrix: T1 at high consequence and medium likelihood, and T2, T3, and T4 at high consequence and low likelihood, beside the rating definitions"></a>
           <figcaption>Thermal risk matrix (CDR slide 79). T1 is the radiator dissipation rate.</figcaption>
         </figure>
       </div>
@@ -313,8 +311,8 @@
       </div>
         </details>
       </div>
-      <figure class="case-fig">
-          <a href="assets/img/rover-internal-layout.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-internal-layout.jpg" width="1600" height="572" loading="lazy" alt="Internal layout of the rover with component boxes color-coded by subsystem"></a>
+      <figure class="case-fig fig--wide">
+          <a href="assets/img/rover-internal-layout-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-internal-layout.jpg" width="2000" height="715" loading="lazy" alt="Internal layout of the rover with component boxes color-coded by subsystem"></a>
           <figcaption>Internal layout by subsystem, a team slide (CDR slide 11).</figcaption>
         </figure>
     </div>
@@ -410,6 +408,29 @@ window.addEventListener('load',upd);upd();})();
   (function(){var b=document.querySelector('.nav-toggle'),l=document.getElementById('navlinks');
     b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();
+</script>
+<script>
+(function(){var links=document.querySelectorAll('figure a[href$=".jpg"],figure a[href$=".png"]');if(!links.length)return;
+var ov=document.createElement('div');ov.className='lb';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label','Image viewer');ov.hidden=true;
+ov.innerHTML='<div class="lb-bar"><span class="lb-cap"></span><span class="lb-btns"><button type="button" class="lb-zoom">Zoom in</button><a class="lb-open" target="_blank" rel="noopener">Open file</a><button type="button" class="lb-close">Close</button></span></div><div class="lb-stage"><img alt=""></div>';
+document.body.appendChild(ov);
+var img=ov.querySelector('img'),stage=ov.querySelector('.lb-stage'),cap=ov.querySelector('.lb-cap'),zb=ov.querySelector('.lb-zoom'),op=ov.querySelector('.lb-open'),cb=ov.querySelector('.lb-close'),last=null,zoomed=false;
+function zoom(z,rx,ry){zoomed=z;ov.classList.toggle('lb--zoom',z);zb.textContent=z?'Fit to screen':'Zoom in';
+if(z){var sw=stage.clientWidth,W=Math.round(Math.min(Math.max(img.naturalWidth||0,sw*2),Math.max(sw*2.5,1400)));img.style.width=W+'px';
+var cx=(rx==null?.5:rx),cy=(ry==null?.5:ry);requestAnimationFrame(function(){stage.scrollLeft=img.offsetWidth*cx-stage.clientWidth/2;stage.scrollTop=img.offsetHeight*cy-stage.clientHeight/2;});}
+else{img.style.width='';}}
+function open(a){last=a;var f=a.closest('figure'),c=f&&f.querySelector('figcaption'),t=a.querySelector('img');cap.textContent=c?c.textContent:'';img.alt=t?t.alt:'';img.src=a.href;op.href=a.href;ov.hidden=false;document.documentElement.classList.add('lb-on');zoom(false);cb.focus();}
+function close(){ov.hidden=true;zoom(false);img.removeAttribute('src');document.documentElement.classList.remove('lb-on');if(last)last.focus();}
+[].forEach.call(links,function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();open(a);});});
+zb.addEventListener('click',function(){zoom(!zoomed);});cb.addEventListener('click',close);
+img.addEventListener('click',function(e){if(zoomed){zoom(false);return;}
+var cw=img.clientWidth,ch=img.clientHeight,nw=img.naturalWidth||cw,nh=img.naturalHeight||ch,k=Math.min(cw/nw,ch/nh),w=nw*k,h=nh*k;
+var rx=Math.min(1,Math.max(0,(e.offsetX-(cw-w)/2)/w)),ry=Math.min(1,Math.max(0,(e.offsetY-(ch-h)/2)/h));zoom(true,rx,ry);});
+stage.addEventListener('click',function(e){if(e.target===stage)close();});
+document.addEventListener('keydown',function(e){if(ov.hidden)return;
+if(e.key==='Escape'){e.stopPropagation();close();}
+else if(e.key==='Tab'){var f=[zb,op,cb],i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus();}});
+})();
 </script>
 </body>
 </html>

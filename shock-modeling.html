@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210p">
+<link rel="stylesheet" href="css/style.css?v=20261210q">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -40,7 +40,7 @@
     <p class="outcome"><b>Outcome</b>Translational temperature jumps to 23,118 K at the shock, vibrational temperature catches up within about 2 mm, and both settle at 6,530 K, with equilibrium detected 1.86 m downstream. The model has not yet been compared with published data.</p>
     <div class="decisions"><h2>Decisions I made, and why they mattered</h2><ol><li><b>Treated the shock as a frozen jump, then marched the relaxation zone downstream.</b> Rankine&ndash;Hugoniot relations give the state where only translational energy has responded, which is the starting point for the ODE system.</li><li><b>Solved the coupled momentum and energy equations in closed form with Cramer&rsquo;s rule.</b> That gives explicit derivatives the solver can march downstream.</li><li><b>Defined equilibrium as the first point where both temperatures and the N<sub>2</sub> mass fraction stay within 0.4% of their end values.</b> That puts a number on where the flow settles: 1.86 m downstream.</li></ol></div>
     <p class="case-meta">Individual · Python (NumPy, SciPy) · Report dated Dec 12, 2025</p>
-    <figure class="case-hero case-hero--plot">
+    <figure class="case-hero case-hero--plot fig--std">
           <a href="assets/img/shock-temperatures.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-temperatures.jpg" width="1300" height="806" alt="Plot of translational and vibrational temperature against distance behind the shock. Translational temperature starts at 23,118 kelvin and falls, vibrational temperature rises from 200 kelvin, they meet near 14,000 kelvin about 2 millimeters downstream, and both settle at 6,530 kelvin"></a>
           <figcaption>Translational and vibrational temperature against distance behind the shock, on a log scale. Re-plotted from the project code (<code>main.py</code>) with the report&rsquo;s inputs.</figcaption>
         </figure>
@@ -95,7 +95,7 @@
         <p>Translation and rotation equilibrate in a few collisions, so they respond across the shock itself. Vibration needs many more, which the model captures with Millikan–White relaxation times: vibrational temperature starts at 200 K and climbs for about 2 mm until it meets the falling translational temperature near 14,000 K.</p>
         <p>Dissociation is slower still and absorbs energy as N<sub>2</sub> breaks into N. It follows Park&rsquo;s two-temperature rate, so both temperatures keep falling together over the next two meters.</p>
       </div>
-      <figure class="case-fig">
+      <figure class="case-fig fig--std">
           <a href="assets/img/shock-energy-modes.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-energy-modes.jpg" width="1202" height="737" loading="lazy" alt="Rotational, vibrational, and electronic energy-mode population distributions"></a>
           <figcaption>A check on the physics: rotational, vibrational, and electronic population distributions through the shock layer (report Figure 3).</figcaption>
         </figure>
@@ -123,7 +123,7 @@
     </ul>
         <p>The model reproduces the expected behavior: an immediate translational jump followed by gradual vibrational and chemical relaxation. Comparing it with published two-temperature results is the next step.</p>
       </div>
-      <figure class="case-fig">
+      <figure class="case-fig fig--std">
           <a href="assets/img/shock-relaxation.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-relaxation.jpg" width="779" height="620" loading="lazy" alt="Four plots against distance behind the shock: pressure, density, translational and vibrational temperature, and species mass fractions"></a>
           <figcaption>Pressure, density, temperatures, and species mass fractions over the first 0.1 m behind the shock (report Figure 2).</figcaption>
         </figure>
@@ -189,6 +189,29 @@ window.addEventListener('load',upd);upd();})();
   (function(){var b=document.querySelector('.nav-toggle'),l=document.getElementById('navlinks');
     b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();
+</script>
+<script>
+(function(){var links=document.querySelectorAll('figure a[href$=".jpg"],figure a[href$=".png"]');if(!links.length)return;
+var ov=document.createElement('div');ov.className='lb';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label','Image viewer');ov.hidden=true;
+ov.innerHTML='<div class="lb-bar"><span class="lb-cap"></span><span class="lb-btns"><button type="button" class="lb-zoom">Zoom in</button><a class="lb-open" target="_blank" rel="noopener">Open file</a><button type="button" class="lb-close">Close</button></span></div><div class="lb-stage"><img alt=""></div>';
+document.body.appendChild(ov);
+var img=ov.querySelector('img'),stage=ov.querySelector('.lb-stage'),cap=ov.querySelector('.lb-cap'),zb=ov.querySelector('.lb-zoom'),op=ov.querySelector('.lb-open'),cb=ov.querySelector('.lb-close'),last=null,zoomed=false;
+function zoom(z,rx,ry){zoomed=z;ov.classList.toggle('lb--zoom',z);zb.textContent=z?'Fit to screen':'Zoom in';
+if(z){var sw=stage.clientWidth,W=Math.round(Math.min(Math.max(img.naturalWidth||0,sw*2),Math.max(sw*2.5,1400)));img.style.width=W+'px';
+var cx=(rx==null?.5:rx),cy=(ry==null?.5:ry);requestAnimationFrame(function(){stage.scrollLeft=img.offsetWidth*cx-stage.clientWidth/2;stage.scrollTop=img.offsetHeight*cy-stage.clientHeight/2;});}
+else{img.style.width='';}}
+function open(a){last=a;var f=a.closest('figure'),c=f&&f.querySelector('figcaption'),t=a.querySelector('img');cap.textContent=c?c.textContent:'';img.alt=t?t.alt:'';img.src=a.href;op.href=a.href;ov.hidden=false;document.documentElement.classList.add('lb-on');zoom(false);cb.focus();}
+function close(){ov.hidden=true;zoom(false);img.removeAttribute('src');document.documentElement.classList.remove('lb-on');if(last)last.focus();}
+[].forEach.call(links,function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();open(a);});});
+zb.addEventListener('click',function(){zoom(!zoomed);});cb.addEventListener('click',close);
+img.addEventListener('click',function(e){if(zoomed){zoom(false);return;}
+var cw=img.clientWidth,ch=img.clientHeight,nw=img.naturalWidth||cw,nh=img.naturalHeight||ch,k=Math.min(cw/nw,ch/nh),w=nw*k,h=nh*k;
+var rx=Math.min(1,Math.max(0,(e.offsetX-(cw-w)/2)/w)),ry=Math.min(1,Math.max(0,(e.offsetY-(ch-h)/2)/h));zoom(true,rx,ry);});
+stage.addEventListener('click',function(e){if(e.target===stage)close();});
+document.addEventListener('keydown',function(e){if(ov.hidden)return;
+if(e.key==='Escape'){e.stopPropagation();close();}
+else if(e.key==='Tab'){var f=[zb,op,cb],i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus();}});
+})();
 </script>
 </body>
 </html>

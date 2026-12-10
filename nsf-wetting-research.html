@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210p">
+<link rel="stylesheet" href="css/style.css?v=20261210q">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -40,8 +40,8 @@
     <p class="outcome"><b>Outcome</b>One pipeline reduced 100+ test videos to the same three measurements and cut my analysis time per video by an estimated 50%. The data fed a peer-reviewed paper, which is a team result.</p>
     <div class="decisions"><h2>Decisions I made, and why they mattered</h2><ol><li><b>Automated the frame-by-frame measurements in MATLAB instead of measuring by hand.</b> Hand measurement would have limited the study to a handful of tests and made each result depend on who measured it. One pipeline handled 100+ videos.</li><li><b>Standardized the test procedure and inspected the hardware before every run.</b> Over time that turned an unreliable benchtop setup into a repeatable test.</li></ol></div>
     <p class="case-meta">Six authors, four on tests and analysis · 3 years · MATLAB, high-speed imaging at 15,000 fps</p>
-    <figure class="case-hero">
-          <a href="assets/img/wetting-highspeed.jpg" target="_blank" rel="noopener"><img src="assets/img/wetting-highspeed.jpg" width="1400" height="490" alt="Droplet-impact test rig and a high-speed image sequence of a droplet spreading"></a>
+    <figure class="case-hero fig--wide">
+          <a href="assets/img/wetting-highspeed.jpg" target="_blank" rel="noopener"><img src="assets/img/wetting-highspeed.jpg" width="1750" height="613" alt="Droplet-impact test rig and a high-speed image sequence of a droplet spreading"></a>
           <figcaption>The droplet-impact rig and one spreading sequence. From every frame the pipeline extracts spread diameter, contact angle, and contact-line velocity. Figure from the published paper (CC BY-NC-ND 4.0).</figcaption>
         </figure>
     
@@ -184,8 +184,8 @@
         <h3 style="margin-top:22px">Who did what</h3>
         <p>The paper has six authors. Four of us ran experiments and analyzed data, the PI was responsible for the concept, and three authors wrote the manuscript. My part was the testing, the procedure, and the data reduction.</p>
       </div>
-      <figure class="case-fig">
-          <a href="assets/img/rsca-poster-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rsca-poster-full.jpg" width="1200" height="900" loading="lazy" alt="Research poster on non-Newtonian fluids under oscillatory forcing"></a>
+      <figure class="case-fig fig--std">
+          <a href="assets/img/rsca-poster-full-full.jpg" target="_blank" rel="noopener"><img src="assets/img/rsca-poster-full.jpg" width="2000" height="1500" loading="lazy" alt="Research poster on non-Newtonian fluids under oscillatory forcing"></a>
           <figcaption>Where the work started: my 2022 Week of RSCA poster on binder fluids under oscillatory forcing.</figcaption>
         </figure>
     </div>
@@ -262,6 +262,29 @@ window.addEventListener('load',upd);upd();})();
   (function(){var b=document.querySelector('.nav-toggle'),l=document.getElementById('navlinks');
     b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();
+</script>
+<script>
+(function(){var links=document.querySelectorAll('figure a[href$=".jpg"],figure a[href$=".png"]');if(!links.length)return;
+var ov=document.createElement('div');ov.className='lb';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label','Image viewer');ov.hidden=true;
+ov.innerHTML='<div class="lb-bar"><span class="lb-cap"></span><span class="lb-btns"><button type="button" class="lb-zoom">Zoom in</button><a class="lb-open" target="_blank" rel="noopener">Open file</a><button type="button" class="lb-close">Close</button></span></div><div class="lb-stage"><img alt=""></div>';
+document.body.appendChild(ov);
+var img=ov.querySelector('img'),stage=ov.querySelector('.lb-stage'),cap=ov.querySelector('.lb-cap'),zb=ov.querySelector('.lb-zoom'),op=ov.querySelector('.lb-open'),cb=ov.querySelector('.lb-close'),last=null,zoomed=false;
+function zoom(z,rx,ry){zoomed=z;ov.classList.toggle('lb--zoom',z);zb.textContent=z?'Fit to screen':'Zoom in';
+if(z){var sw=stage.clientWidth,W=Math.round(Math.min(Math.max(img.naturalWidth||0,sw*2),Math.max(sw*2.5,1400)));img.style.width=W+'px';
+var cx=(rx==null?.5:rx),cy=(ry==null?.5:ry);requestAnimationFrame(function(){stage.scrollLeft=img.offsetWidth*cx-stage.clientWidth/2;stage.scrollTop=img.offsetHeight*cy-stage.clientHeight/2;});}
+else{img.style.width='';}}
+function open(a){last=a;var f=a.closest('figure'),c=f&&f.querySelector('figcaption'),t=a.querySelector('img');cap.textContent=c?c.textContent:'';img.alt=t?t.alt:'';img.src=a.href;op.href=a.href;ov.hidden=false;document.documentElement.classList.add('lb-on');zoom(false);cb.focus();}
+function close(){ov.hidden=true;zoom(false);img.removeAttribute('src');document.documentElement.classList.remove('lb-on');if(last)last.focus();}
+[].forEach.call(links,function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();open(a);});});
+zb.addEventListener('click',function(){zoom(!zoomed);});cb.addEventListener('click',close);
+img.addEventListener('click',function(e){if(zoomed){zoom(false);return;}
+var cw=img.clientWidth,ch=img.clientHeight,nw=img.naturalWidth||cw,nh=img.naturalHeight||ch,k=Math.min(cw/nw,ch/nh),w=nw*k,h=nh*k;
+var rx=Math.min(1,Math.max(0,(e.offsetX-(cw-w)/2)/w)),ry=Math.min(1,Math.max(0,(e.offsetY-(ch-h)/2)/h));zoom(true,rx,ry);});
+stage.addEventListener('click',function(e){if(e.target===stage)close();});
+document.addEventListener('keydown',function(e){if(ov.hidden)return;
+if(e.key==='Escape'){e.stopPropagation();close();}
+else if(e.key==='Tab'){var f=[zb,op,cb],i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus();}});
+})();
 </script>
 </body>
 </html>
