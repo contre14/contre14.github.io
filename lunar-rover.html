@@ -367,7 +367,7 @@ setH();window.addEventListener('resize',setH);
 var links=[].slice.call(list.querySelectorAll('a'));
 var targets=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
 var cur=-1;
-function upd(){var y=hdr.offsetHeight+nav.offsetHeight+28,k=-1,i;
+function upd(){var y=hdr.offsetHeight+nav.offsetHeight+90,k=-1,i;
 for(i=0;i<targets.length;i++){if(targets[i]&&targets[i].getBoundingClientRect().top<=y)k=i;}
 if(k!==cur){if(cur>=0)links[cur].removeAttribute('aria-current');
 if(k>=0){var a=links[k];a.setAttribute('aria-current','location');list.scrollLeft=a.offsetLeft-(list.clientWidth-a.offsetWidth)/2;}
