@@ -1,5 +1,5 @@
 /* ============================================================
-   Portfolio — clean corporate theme
+   Portfolio — Dusk theme (slate navy, light text)
    Edit the variables below to recolor the whole site at once.
    ============================================================ */
 /* self-hosted fonts — Inter (variable 400-700) + Space Grotesk 700, latin subset */
@@ -9,32 +9,33 @@
   src:url('../assets/fonts/spacegrotesk-latin.woff2') format('woff2')}
 
 :root{
-  --accent:#2563eb;        /* primary accent (links, buttons)        */
-  --accent-dark:#1e40af;   /* hover state                            */
-  --ink:#1a1a1a;           /* main text                              */
-  --muted:#5c6470;         /* secondary text                         */
-  --line:#e5e7eb;          /* borders / dividers                     */
-  --bg:#ffffff;            /* page background                        */
-  --bg-soft:#fafafb;       /* alternating section background         */
+  --accent:#a3c5ff;        /* primary accent (links, buttons)        */
+  --accent-dark:#d3e3ff;   /* hover state                            */
+  --ink:#f2f5fa;           /* main text                              */
+  --muted:#c0cbdb;         /* secondary text                         */
+  --line:#3d5177;          /* borders / dividers                     */
+  --bg:#1b2942;            /* page background                        */
+  --bg-soft:#213151;       /* alternating section background         */
   --max:1120px;            /* content max width                      */
   --radius:16px;
-  --shadow:0 1px 2px rgba(16,42,90,.06), 0 12px 34px rgba(16,42,90,.09);
-  --shadow-lift:0 18px 44px rgba(16,42,90,.16);
+  --shadow:0 1px 2px rgba(0,0,0,.22), 0 10px 26px rgba(0,0,0,.20);
+  --shadow-lift:0 18px 44px rgba(0,0,0,.4);
   --font:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --font-head:"Space Grotesk","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   /* theme tokens (defaults reproduce the original light theme) */
-  --accent-solid:var(--accent); --accent-solid-dark:var(--accent-dark);
-  --surface:#fff; --on-accent:#fff; --ink-2:#3b424d; --footer-ink:#8a94a8;
-  --accent-line:#c7d7fe; --accent-chip:#dbeafe; --accent-soft:#eff4ff; --accent-ring:rgba(37,99,235,.35);
-  --header-bg:rgba(255,255,255,.9); --nav-bg:rgba(255,255,255,.95);
-  --hero-a:#f7f9fc; --hero-b:#eef2f8; --hero-glow-1:rgba(37,99,235,.10); --hero-glow-2:rgba(37,99,235,.06);
-  --btn-glow:rgba(37,99,235,.3);
-  --ok-bg:#f0fdf4; --ok-line:#86efac; --ok-ink:#166534;
-  --info-bg:#eff6ff; --info-line:#93c5fd; --info-ink:#1e40af;
-  --neutral-bg:#f8fafc; --neutral-line:#cbd5e1; --neutral-ink:#475569;
-  --warn-bg:#fffbeb; --warn-line:#fcd34d; --warn-ink:#92400e;
-  --ph-bg:#fff7ed; --ph-line:#fb923c; --ph-ink:#9a3412;
-  --sel-bg:#ecfdf5; --kind-bg:#f1f5f9; --kind-req:#1e3a8a; --kind-trade:#0f766e; --kind-trade-ink:#0f766e;
+  --accent-solid:#2f6bf0; --accent-solid-dark:#1d4ed8;
+  --surface:#283b5e; --on-accent:#fff; --ink-2:#dfe5ef; --footer-ink:#aab7cb;
+  --accent-line:#5674ad; --accent-chip:#365287; --accent-soft:#253c66; --accent-ring:rgba(163,197,255,.5);
+  --header-bg:rgba(21,33,55,.95); --nav-bg:rgba(27,41,66,.97);
+  --hero-a:#17243c; --hero-b:#213a69; --hero-glow-1:rgba(88,144,255,.32); --hero-glow-2:rgba(88,144,255,.14);
+  --btn-glow:rgba(0,0,0,.35);
+  --ok-bg:#1a3a2e; --ok-line:#3a9a6a; --ok-ink:#a3f3c6;
+  --info-bg:#253c66; --info-line:#5a80c8; --info-ink:#cfe0ff;
+  --neutral-bg:#2a3a57; --neutral-line:#566a8c; --neutral-ink:#dbe3ee;
+  --warn-bg:#3d3013; --warn-line:#b98a22; --warn-ink:#fde08f;
+  --ph-bg:#3d2915; --ph-line:#d07a2c; --ph-ink:#fed2a8;
+  --sel-bg:#1c4039; --kind-bg:#34476b; --kind-req:#2f5cc9; --kind-trade:#0f766e; --kind-trade-ink:#93ecdf;
+  color-scheme:dark;
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
@@ -765,199 +766,18 @@ html.lb-on{overflow:hidden}
 }
 @media(min-width:901px) and (min-height:760px){.case-section .case-item.case-item--side > .fig-stack{position:sticky;top:calc(var(--hdr,73px) + 62px)}}
 
-/* ============================================================
-   Preview themes. Only apply when <html data-theme="…"> is set.
-   Colour and surface styling only: no layout or content changes.
-   ============================================================ */
+/* ---------- Dusk theme details ---------- */
+.hero{border-bottom:1px solid var(--line)}
+.site-footer{background:#152137}
+.case-fig img,.case-hero img,.figure img,
+.work-card img,.work-card img.contain,.index-row img,
+.card-img,.award-card img,.lb--zoom .lb-stage img{background:#fff}
+.hero .hero-visual img{box-shadow:0 0 0 3px rgba(255,255,255,.85),0 14px 34px rgba(0,0,0,.4)}
+.nav-toggle{color:var(--ink)}
 
-/* ---------- A. Blueprint: navy bands, cool tinted page, white cards ---------- */
-html[data-theme=blueprint]{
-  --bg:#edf1f7; --bg-soft:#e2e9f3; --surface:#ffffff;
-  --ink:#0f1b2d; --ink-2:#27364b; --muted:#46566c; --line:#cfd9e6; --footer-ink:#b9c6da;
-  --accent:#1d4ed8; --accent-dark:#1e3a8a;
-  --accent-line:#b7c9f3; --accent-chip:#d6e2fb; --accent-soft:#e3ebfb; --accent-ring:rgba(29,78,216,.35);
-  --header-bg:rgba(11,26,48,.97); --nav-bg:rgba(237,241,247,.96);
-  --kind-bg:#e2e9f3; --neutral-bg:#eef2f7;
-  --shadow:0 1px 2px rgba(11,26,48,.07), 0 10px 28px rgba(11,26,48,.09);
-  --shadow-lift:0 18px 44px rgba(11,26,48,.18);
+/* print on white paper with dark ink */
+@media print{
+  :root{color-scheme:light;--bg:#ffffff; --bg-soft:#fafafb; --surface:#fff; --ink:#1a1a1a; --ink-2:#3b424d; --muted:#5c6470; --line:#e5e7eb; --footer-ink:#8a94a8; --accent:#2563eb; --accent-dark:#1e40af; --accent-solid:var(--accent); --accent-solid-dark:var(--accent-dark); --accent-line:#c7d7fe; --accent-chip:#dbeafe; --accent-soft:#eff4ff; --accent-ring:rgba(37,99,235,.35); --header-bg:rgba(255,255,255,.9); --nav-bg:rgba(255,255,255,.95); --hero-a:#f7f9fc; --hero-b:#eef2f8; --hero-glow-1:rgba(37,99,235,.10); --hero-glow-2:rgba(37,99,235,.06); --btn-glow:rgba(37,99,235,.3); --ok-bg:#f0fdf4; --ok-line:#86efac; --ok-ink:#166534; --info-bg:#eff6ff; --info-line:#93c5fd; --info-ink:#1e40af; --neutral-bg:#f8fafc; --neutral-line:#cbd5e1; --neutral-ink:#475569; --warn-bg:#fffbeb; --warn-line:#fcd34d; --warn-ink:#92400e; --ph-bg:#fff7ed; --ph-line:#fb923c; --ph-ink:#9a3412; --sel-bg:#ecfdf5; --kind-bg:#f1f5f9; --kind-req:#1e3a8a; --kind-trade:#0f766e; --kind-trade-ink:#0f766e; --shadow:0 1px 2px rgba(16,42,90,.06), 0 12px 34px rgba(16,42,90,.09); --shadow-lift:0 18px 44px rgba(16,42,90,.16);}
+  .site-footer{background:var(--bg-soft)}
+  .page-nav,.nav-toggle{display:none}
 }
-html[data-theme=blueprint] .site-header,
-html[data-theme=blueprint] .hero,
-html[data-theme=blueprint] .site-footer{
-  --ink:#ffffff; --muted:#c9d5e8; --line:rgba(255,255,255,.16); --surface:#0b1a30;
-  --accent:#9dc0ff; --accent-dark:#c9dcff; --accent-solid:#2f6bf0; --accent-solid-dark:#1d4ed8;
-  --bg-soft:rgba(255,255,255,.08); --btn-glow:rgba(0,0,0,.35);
-}
-html[data-theme=blueprint] .hero{
-  background:
-    linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/32px 32px,
-    linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/32px 32px,
-    radial-gradient(720px 420px at 85% -10%,rgba(64,124,255,.32),transparent 62%),
-    linear-gradient(180deg,#0b1a30,#10294d);
-  border-bottom:3px solid #2f6bf0;
-}
-html[data-theme=blueprint] .site-header,html[data-theme=blueprint] .hero,html[data-theme=blueprint] .site-footer{color:var(--ink)}
-html[data-theme=blueprint] .hero .hero-facts{color:#c9d5e8}
-html[data-theme=blueprint] .hero-visual img{box-shadow:0 0 0 3px rgba(255,255,255,.85),0 14px 34px rgba(0,0,0,.45)}
-html[data-theme=blueprint] .site-footer{background:#0b1a30;border-top:3px solid #2f6bf0}
-html[data-theme=blueprint] .case-head{
-  background:
-    linear-gradient(rgba(29,78,216,.055) 1px,transparent 1px) 0 0/32px 32px,
-    linear-gradient(90deg,rgba(29,78,216,.055) 1px,transparent 1px) 0 0/32px 32px,
-    linear-gradient(180deg,#e3ebf7,#edf1f7);
-}
-html[data-theme=blueprint] .case-head .outcome{background:var(--surface)}
-
-/* ---------- B. Sandstone: warm paper page, teal accent, charcoal footer ---------- */
-html[data-theme=sandstone]{
-  --bg:#f5f1e8; --bg-soft:#ebe5d7; --surface:#fffdf8;
-  --ink:#211f1a; --ink-2:#37342c; --muted:#565145; --line:#dcd4c2; --footer-ink:#c9c3b4;
-  --accent:#0b625d; --accent-dark:#084440;
-  --accent-line:#a7cfc8; --accent-chip:#cfe7e2; --accent-soft:#e1efea; --accent-ring:rgba(11,98,93,.38);
-  --header-bg:rgba(255,253,248,.94); --nav-bg:rgba(245,241,232,.96);
-  --hero-a:#f1ebdc; --hero-b:#e8e0cd; --hero-glow-1:rgba(11,98,93,.16); --hero-glow-2:rgba(180,120,40,.12);
-  --btn-glow:rgba(11,98,93,.28);
-  --info-bg:#e1efea; --info-line:#7dbdb3; --info-ink:#084440;
-  --neutral-bg:#f0ebdf; --neutral-line:#c9c0ab; --neutral-ink:#4a463b;
-  --kind-bg:#ebe5d7; --kind-req:#084440; --kind-trade:#8a4b0f; --kind-trade-ink:#8a4b0f; --sel-bg:#e6f1e4;
-  --shadow:0 1px 2px rgba(60,45,20,.07), 0 10px 28px rgba(60,45,20,.09);
-  --shadow-lift:0 18px 44px rgba(60,45,20,.17);
-}
-html[data-theme=sandstone] .site-header{border-top:4px solid #0b625d}
-html[data-theme=sandstone] .hero{border-bottom:1px solid var(--line)}
-html[data-theme=sandstone] .site-footer{
-  --muted:#e6e1d5; --line:transparent; --accent:#8fd6cc; --accent-dark:#bfe9e2;
-  background:#26241f;border-top:4px solid #0b625d;
-}
-html[data-theme=sandstone] .case-head{background:linear-gradient(180deg,#efe9da,#f5f1e8)}
-html[data-theme=sandstone] .case-head .outcome{background:var(--surface)}
-
-/* ---------- C. Midnight: dark navy, light text, figures on white panels ---------- */
-html[data-theme=midnight]{
-  color-scheme:dark;
-  --bg:#0c1423; --bg-soft:#111b2e; --surface:#16223a;
-  --ink:#edf1f7; --ink-2:#d5dce8; --muted:#b0bccd; --line:#2b3b58; --footer-ink:#94a3ba;
-  --accent:#8fb8ff; --accent-dark:#c3d9ff; --accent-solid:#2f6bf0; --accent-solid-dark:#1d4ed8;
-  --accent-line:#35518a; --accent-chip:#203763; --accent-soft:#16284b; --accent-ring:rgba(143,184,255,.45);
-  --header-bg:rgba(12,20,35,.94); --nav-bg:rgba(12,20,35,.96);
-  --hero-a:#0c1423; --hero-b:#122444; --hero-glow-1:rgba(64,124,255,.30); --hero-glow-2:rgba(64,124,255,.14);
-  --btn-glow:rgba(0,0,0,.4);
-  --ok-bg:#0f2a1f; --ok-line:#2c8a5a; --ok-ink:#8ff0b8;
-  --info-bg:#14264a; --info-line:#3f66b3; --info-ink:#b6d0ff;
-  --neutral-bg:#1a2438; --neutral-line:#42526d; --neutral-ink:#c5cfdd;
-  --warn-bg:#2e230b; --warn-line:#a97a17; --warn-ink:#fcd675;
-  --ph-bg:#2e1d0d; --ph-line:#c2671c; --ph-ink:#fdc594;
-  --sel-bg:#10302a; --kind-bg:#22304a; --kind-req:#2a4fb3; --kind-trade:#0f766e; --kind-trade-ink:#7fe3d6;
-  --shadow:0 1px 2px rgba(0,0,0,.3), 0 10px 28px rgba(0,0,0,.28);
-  --shadow-lift:0 18px 44px rgba(0,0,0,.5);
-}
-html[data-theme=midnight] .hero{border-bottom:1px solid var(--line)}
-/* pictures and drawings keep a white panel so dark linework stays readable */
-html[data-theme=midnight] .case-fig img,
-html[data-theme=midnight] .case-hero img,
-html[data-theme=midnight] .figure img,
-html[data-theme=midnight] .work-card img,
-html[data-theme=midnight] .work-card img.contain,
-html[data-theme=midnight] .index-row img,
-html[data-theme=midnight] .card-img,
-html[data-theme=midnight] .award-card img,
-html[data-theme=midnight] .lb--zoom .lb-stage img{background:#fff}
-html[data-theme=midnight] .hero-visual img{box-shadow:0 0 0 3px rgba(255,255,255,.8),0 14px 34px rgba(0,0,0,.5)}
-html[data-theme=midnight] .nav-toggle{color:var(--ink)}
-
-/* ---------- D. Deep Blueprint: Blueprint with navy title bands and phase headers ---------- */
-html[data-theme=deep]{
-  --bg:#edf1f7; --bg-soft:#e2e9f3; --surface:#ffffff;
-  --ink:#0f1b2d; --ink-2:#27364b; --muted:#46566c; --line:#cfd9e6; --footer-ink:#b9c6da;
-  --accent:#1d4ed8; --accent-dark:#1e3a8a;
-  --accent-line:#b7c9f3; --accent-chip:#d6e2fb; --accent-soft:#e3ebfb; --accent-ring:rgba(29,78,216,.35);
-  --header-bg:rgba(11,26,48,.97); --nav-bg:rgba(237,241,247,.96);
-  --kind-bg:#e2e9f3; --neutral-bg:#eef2f7;
-  --shadow:0 1px 2px rgba(11,26,48,.07), 0 10px 28px rgba(11,26,48,.09);
-  --shadow-lift:0 18px 44px rgba(11,26,48,.18);
-}
-html[data-theme=deep] .site-header,
-html[data-theme=deep] .hero,
-html[data-theme=deep] .site-footer{
-  --ink:#ffffff; --muted:#c9d5e8; --line:rgba(255,255,255,.16); --surface:#0b1a30;
-  --accent:#9dc0ff; --accent-dark:#c9dcff; --accent-solid:#2f6bf0; --accent-solid-dark:#1d4ed8;
-  --bg-soft:rgba(255,255,255,.08); --btn-glow:rgba(0,0,0,.35);
-}
-html[data-theme=deep] .hero{
-  background:
-    linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/32px 32px,
-    linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/32px 32px,
-    radial-gradient(720px 420px at 85% -10%,rgba(64,124,255,.32),transparent 62%),
-    linear-gradient(180deg,#0b1a30,#10294d);
-  border-bottom:3px solid #2f6bf0;
-}
-html[data-theme=deep] .site-header,html[data-theme=deep] .hero,html[data-theme=deep] .site-footer{color:var(--ink)}
-html[data-theme=deep] .hero .hero-facts{color:#c9d5e8}
-html[data-theme=deep] .hero-visual img{box-shadow:0 0 0 3px rgba(255,255,255,.85),0 14px 34px rgba(0,0,0,.45)}
-html[data-theme=deep] .site-footer{background:#0b1a30;border-top:3px solid #2f6bf0}
-html[data-theme=deep] .case-head{
-  background:
-    linear-gradient(rgba(29,78,216,.055) 1px,transparent 1px) 0 0/32px 32px,
-    linear-gradient(90deg,rgba(29,78,216,.055) 1px,transparent 1px) 0 0/32px 32px,
-    linear-gradient(180deg,#e3ebf7,#edf1f7);
-}
-html[data-theme=deep] .case-head .outcome{background:var(--surface)}
-
-html[data-theme=deep]{--bg:#e7edf6; --bg-soft:#dbe4f0}
-html[data-theme=deep] .case-head,
-html[data-theme=deep] .section--soft,
-html[data-theme=deep] .phase-head{
-  --ink:#ffffff; --ink-2:#e3eaf5; --muted:#c9d5e8; --line:rgba(255,255,255,.18); --surface:#12274a;
-  --accent:#9dc0ff; --accent-dark:#c9dcff; --accent-solid:#2f6bf0; --accent-solid-dark:#1d4ed8;
-  --bg-soft:rgba(255,255,255,.08); --accent-line:rgba(157,192,255,.45); --accent-chip:rgba(157,192,255,.22);
-  --accent-soft:rgba(255,255,255,.10); --kind-bg:rgba(255,255,255,.14); --btn-glow:rgba(0,0,0,.35);
-  --neutral-bg:rgba(255,255,255,.10); --neutral-line:rgba(255,255,255,.35); --neutral-ink:#e3eaf5;
-  color:var(--ink);
-}
-html[data-theme=deep] .case-head{
-  background:
-    linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/32px 32px,
-    linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/32px 32px,
-    radial-gradient(720px 420px at 85% -10%,rgba(64,124,255,.30),transparent 62%),
-    linear-gradient(180deg,#0b1a30,#10294d);
-  padding-bottom:36px;border-bottom:3px solid #2f6bf0;
-}
-html[data-theme=deep] .case-head .outcome{background:rgba(255,255,255,.08)}
-html[data-theme=deep] .section--soft{background:linear-gradient(180deg,#0e2140,#10294d)}
-html[data-theme=deep] .phase-head{background:linear-gradient(90deg,#0d1f3c,#143463);border-color:#2f6bf0}
-
-/* ---------- E. Dusk: a lighter, slate-navy version of Midnight ---------- */
-html[data-theme=dusk]{
-  color-scheme:dark;
-  --bg:#1b2942; --bg-soft:#213151; --surface:#283b5e;
-  --ink:#f2f5fa; --ink-2:#dfe5ef; --muted:#c0cbdb; --line:#3d5177; --footer-ink:#aab7cb;
-  --accent:#a3c5ff; --accent-dark:#d3e3ff; --accent-solid:#2f6bf0; --accent-solid-dark:#1d4ed8;
-  --accent-line:#5674ad; --accent-chip:#365287; --accent-soft:#253c66; --accent-ring:rgba(163,197,255,.5);
-  --header-bg:rgba(21,33,55,.95); --nav-bg:rgba(27,41,66,.97);
-  --hero-a:#17243c; --hero-b:#213a69; --hero-glow-1:rgba(88,144,255,.32); --hero-glow-2:rgba(88,144,255,.14);
-  --btn-glow:rgba(0,0,0,.35);
-  --ok-bg:#1a3a2e; --ok-line:#3a9a6a; --ok-ink:#a3f3c6;
-  --info-bg:#253c66; --info-line:#5a80c8; --info-ink:#cfe0ff;
-  --neutral-bg:#2a3a57; --neutral-line:#566a8c; --neutral-ink:#dbe3ee;
-  --warn-bg:#3d3013; --warn-line:#b98a22; --warn-ink:#fde08f;
-  --ph-bg:#3d2915; --ph-line:#d07a2c; --ph-ink:#fed2a8;
-  --sel-bg:#1c4039; --kind-bg:#34476b; --kind-req:#2f5cc9; --kind-trade:#0f766e; --kind-trade-ink:#93ecdf;
-  --shadow:0 1px 2px rgba(0,0,0,.22), 0 10px 26px rgba(0,0,0,.20);
-  --shadow-lift:0 18px 44px rgba(0,0,0,.4);
-}
-html[data-theme=dusk] .hero{border-bottom:1px solid var(--line)}
-html[data-theme=dusk] .site-footer{background:#152137}
-html[data-theme=dusk] .case-fig img,html[data-theme=dusk] .case-hero img,html[data-theme=dusk] .figure img,
-html[data-theme=dusk] .work-card img,html[data-theme=dusk] .work-card img.contain,html[data-theme=dusk] .index-row img,
-html[data-theme=dusk] .card-img,html[data-theme=dusk] .award-card img,html[data-theme=dusk] .lb--zoom .lb-stage img{background:#fff}
-html[data-theme=dusk] .hero-visual img{box-shadow:0 0 0 3px rgba(255,255,255,.85),0 14px 34px rgba(0,0,0,.4)}
-html[data-theme=dusk] .nav-toggle{color:var(--ink)}
-
-/* preview switcher (only exists after a ?theme= preview link was opened) */
-.pv-bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:150;display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center;
-  max-width:calc(100vw - 20px);padding:8px 10px;border-radius:14px;background:rgba(13,17,23,.94);color:#fff;font-size:.82rem;font-weight:600;box-shadow:0 8px 28px rgba(0,0,0,.35)}
-.pv-bar span{padding:0 6px;color:#c9d5e8}
-.pv-bar button{font:inherit;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:9px;padding:6px 11px;cursor:pointer}
-.pv-bar button:hover{background:rgba(255,255,255,.24)}
-.pv-bar button[aria-pressed=true]{background:#fff;color:#0d1117;border-color:#fff}
-@media print{.pv-bar{display:none}}
