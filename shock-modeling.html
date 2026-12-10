@@ -41,7 +41,7 @@
     <div class="decisions"><h2>Decisions I made, and why they mattered</h2><ol><li><b>Treated the shock as a frozen jump, then marched the relaxation zone downstream.</b> Rankine&ndash;Hugoniot relations give the state where only translational energy has responded, which is the starting point for the ODE system.</li><li><b>Solved the coupled momentum and energy equations in closed form with Cramer&rsquo;s rule.</b> That gives explicit derivatives the solver can march downstream.</li><li><b>Defined equilibrium as the first point where both temperatures and the N<sub>2</sub> mass fraction stay within 0.4% of their end values.</b> That puts a number on where the flow settles: 1.86 m downstream.</li></ol></div>
     <p class="case-meta">Individual · Python (NumPy, SciPy) · Report dated Dec 12, 2025</p>
     <figure class="case-hero case-hero--plot fig--std">
-          <a href="assets/img/shock-temperatures.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-temperatures.jpg" width="1300" height="806" alt="Plot of translational and vibrational temperature against distance behind the shock. Translational temperature starts at 23,118 kelvin and falls, vibrational temperature rises from 200 kelvin, they meet near 14,000 kelvin about 2 millimeters downstream, and both settle at 6,530 kelvin"></a>
+          <a href="assets/img/shock-temperatures-full.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-temperatures.jpg" width="2000" height="1240" alt="Plot of translational and vibrational temperature against distance behind the shock. Translational temperature starts at 23,118 kelvin and falls, vibrational temperature rises from 200 kelvin, they meet near 14,000 kelvin about 2 millimeters downstream, and both settle at 6,530 kelvin"></a>
           <figcaption>Translational and vibrational temperature against distance behind the shock, on a log scale. Re-plotted from the project code (<code>main.py</code>) with the report&rsquo;s inputs.</figcaption>
         </figure>
     
@@ -96,7 +96,7 @@
         <p>Dissociation is slower still and absorbs energy as N<sub>2</sub> breaks into N. It follows Park&rsquo;s two-temperature rate, so both temperatures keep falling together over the next two meters.</p>
       </div>
       <figure class="case-fig fig--std">
-          <a href="assets/img/shock-energy-modes.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-energy-modes.jpg" width="1202" height="737" loading="lazy" alt="Rotational, vibrational, and electronic energy-mode population distributions"></a>
+          <a href="assets/img/shock-energy-modes-full.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-energy-modes.jpg" width="2000" height="1226" loading="lazy" alt="Rotational, vibrational, and electronic energy-mode population distributions"></a>
           <figcaption>A check on the physics: rotational, vibrational, and electronic population distributions through the shock layer (report Figure 3).</figcaption>
         </figure>
     </div>
@@ -124,7 +124,7 @@
         <p>The model reproduces the expected behavior: an immediate translational jump followed by gradual vibrational and chemical relaxation. Comparing it with published two-temperature results is the next step.</p>
       </div>
       <figure class="case-fig fig--std">
-          <a href="assets/img/shock-relaxation.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-relaxation.jpg" width="779" height="620" loading="lazy" alt="Four plots against distance behind the shock: pressure, density, translational and vibrational temperature, and species mass fractions"></a>
+          <a href="assets/img/shock-relaxation-full.jpg" target="_blank" rel="noopener"><img src="assets/img/shock-relaxation.jpg" width="2000" height="1592" loading="lazy" alt="Four plots against distance behind the shock: pressure, density, translational and vibrational temperature, and species mass fractions"></a>
           <figcaption>Pressure, density, temperatures, and species mass fractions over the first 0.1 m behind the shock (report Figure 2).</figcaption>
         </figure>
     </div>
