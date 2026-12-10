@@ -12,8 +12,8 @@
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210s">
-<script>(function(){try{var m=location.search.match(/[?&]theme=(blueprint|sandstone|midnight|current)(&|$)/),t=m?m[1]:sessionStorage.getItem("pv-theme");if(m)sessionStorage.setItem("pv-theme",t);if(t&&t!=="current")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+<link rel="stylesheet" href="css/style.css?v=20261210t">
+<script>(function(){try{var m=location.search.match(/[?&]theme=(blueprint|deep|dusk|sandstone|midnight|current)(&|$)/),t=m?m[1]:sessionStorage.getItem("pv-theme");if(m)sessionStorage.setItem("pv-theme",t);if(t&&t!=="current")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -883,6 +883,6 @@ if(e.key==='Escape'){e.stopPropagation();close();}
 else if(e.key==='Tab'){var f=[zb,op,cb],i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus();}});
 })();
 </script>
-<script>(function(){try{var cur=sessionStorage.getItem("pv-theme");if(!cur)return;var names={current:"Current",blueprint:"Blueprint",sandstone:"Sandstone",midnight:"Midnight"};var b=document.createElement("div");b.className="pv-bar";b.setAttribute("role","group");b.setAttribute("aria-label","Design preview");var l=document.createElement("span");l.textContent="Design preview";b.appendChild(l);Object.keys(names).forEach(function(k){var x=document.createElement("button");x.type="button";x.textContent=names[k];if(k===cur)x.setAttribute("aria-pressed","true");x.onclick=function(){sessionStorage.setItem("pv-theme",k);if(k==="current")document.documentElement.removeAttribute("data-theme");else document.documentElement.setAttribute("data-theme",k);b.querySelectorAll("button").forEach(function(y){y.removeAttribute("aria-pressed")});x.setAttribute("aria-pressed","true")};b.appendChild(x)});var c=document.createElement("button");c.type="button";c.textContent="×";c.setAttribute("aria-label","Close preview");c.onclick=function(){sessionStorage.removeItem("pv-theme");document.documentElement.removeAttribute("data-theme");b.remove()};b.appendChild(c);document.body.appendChild(b)}catch(e){}})();</script>
+<script>(function(){try{var cur=sessionStorage.getItem("pv-theme");if(!cur)return;var names={current:"Current",blueprint:"Blueprint",deep:"Deep Blueprint",dusk:"Dusk",midnight:"Midnight",sandstone:"Sandstone"};var b=document.createElement("div");b.className="pv-bar";b.setAttribute("role","group");b.setAttribute("aria-label","Design preview");var l=document.createElement("span");l.textContent="Design preview";b.appendChild(l);Object.keys(names).forEach(function(k){var x=document.createElement("button");x.type="button";x.textContent=names[k];if(k===cur)x.setAttribute("aria-pressed","true");x.onclick=function(){sessionStorage.setItem("pv-theme",k);if(k==="current")document.documentElement.removeAttribute("data-theme");else document.documentElement.setAttribute("data-theme",k);b.querySelectorAll("button").forEach(function(y){y.removeAttribute("aria-pressed")});x.setAttribute("aria-pressed","true")};b.appendChild(x)});var c=document.createElement("button");c.type="button";c.textContent="×";c.setAttribute("aria-label","Close preview");c.onclick=function(){sessionStorage.removeItem("pv-theme");document.documentElement.removeAttribute("data-theme");b.remove()};b.appendChild(c);document.body.appendChild(b)}catch(e){}})();</script>
 </body>
 </html>
