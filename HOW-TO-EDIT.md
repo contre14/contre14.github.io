@@ -81,11 +81,9 @@ git reset --soft HEAD~1
 ```
 Or ask Claude Code (in this project folder) to help — it can see the full history.
 
-## Adding figures to the master's project page
+## Adding a figure to a case study page
 
-`detonation-chamber-rail.html` was written from the text of the M.S. report, so it has tables and one drawn diagram but no CAD images yet. The places for figures are marked in the file with comments that start `<!-- FIGURE SLOT`. Each comment names the report figure that belongs there.
-
-To add one: save the image in `assets/img/`, then replace the comment with
+The figures on `detonation-chamber-rail.html` were taken from the M.S. report (CAD views, drawings, the simulation plots, one lab photo). To add another figure to any case study: save the image in `assets/img/`, then paste this where it should appear
 
 ```html
 <figure class="case-fig">
