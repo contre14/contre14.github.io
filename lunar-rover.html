@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210m">
+<link rel="stylesheet" href="css/style.css?v=20261210n">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -44,9 +44,10 @@
           <a href="assets/img/rover-power-box.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-box.jpg" width="1600" height="631" alt="SolidWorks model of the rover power box: the distribution unit, switching units, converter, and battery pack cabled together, with a dimensioned top view of the 30 inch box"></a>
           <figcaption>Power box layout in SolidWorks: distribution unit, switching units, converter, and battery pack packaged and cabled inside a 30 in. box (CDR slide 65).</figcaption>
         </figure>
-    <nav class="case-jump" aria-label="On this page"><a href="#problem">Problem</a><a href="#my-work">My Work</a><a href="#result">Result</a><a href="#sources">Sources</a></nav>
+    
   </div>
 </section>
+<nav class="page-nav" aria-label="On this page"><div class="container"><span class="pn-label">On this page</span><div class="pn-list"><a href="#problem">Problem</a><a href="#system">System</a><a href="#power-budget">Power budget</a><a href="#power-trades">Power trades</a><a href="#thermal">Thermal control</a><a href="#heat-pipe">Heat-pipe loop</a><a href="#team">Team</a><a href="#result">Result</a><a href="#sources">Sources</a></div></div></nav>
 <section class="case-section" id="problem">
   <div class="container">
     <h2>Problem</h2>
@@ -99,8 +100,9 @@
   <div class="container">
     <h2>My Work</h2>
 
-    <div class="case-item">
+    <div class="case-item" id="system">
       <div>
+        <span class="se-kind se-kind--req">Requirements &middot; Decomposition</span>
         <h3>System requirements and decomposition</h3>
         <p>As team lead I led the team in turning the customer need into five Level 1 system requirements. Each one carries a verification method, an assembly-level test procedure, and a validation statement, so the system can be checked against the mission as a whole.</p>
         <div class="table-wrap">
@@ -160,8 +162,9 @@
       </div>
     </div>
 
-    <div class="case-item">
+    <div class="case-item" id="power-budget">
       <div>
+        <span class="se-kind se-kind--req">Requirements &middot; Power budget</span>
         <h3>Power requirements and budget</h3>
         <p>I wrote the six power requirements and tied each one to a test procedure. The generator&rsquo;s steady output is well below what the drill and the drive motors draw, so the battery pack has to cover the difference. I budgeted each load against the generator and the batteries: 100 W for avionics, 400 W for ice extraction, and 250 W for mobility.</p>
         <h3 style="margin-top:22px">Power box and wiring layout in SolidWorks <span class="key">Key decision</span></h3>
@@ -182,8 +185,9 @@
       </div>
     </div>
 
-    <div class="case-item">
+    <div class="case-item" id="power-trades">
       <div>
+        <span class="se-kind se-kind--trade">Trade study &middot; Risk assessment</span>
         <h3>Power trade studies <span class="key">Key decision</span></h3>
         <p>Two weighted trade studies set the power hardware. For the source, a multi-mission radioisotope generator (MMRTG) scored 80%, against 70% for a GPHS-RTG and 50% for SNAP-27, on power output, heat generation, mass, and cost.</p>
         <p>For storage, NCA lithium-ion cells scored 85%, against 75% for LCO and 73% for NMC. NCA won on capacity, the heaviest-weighted criterion at 40%. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
@@ -234,8 +238,9 @@
       </div>
     </div>
 
-    <div class="case-item">
+    <div class="case-item" id="thermal">
       <div>
+        <span class="se-kind se-kind--trade">Trade study</span>
         <h3>Thermal control: a radioisotope heat source <span class="key">Key decision</span></h3>
         <p>With no sun, the rover needs a heat source that runs steadily for the whole mission. I compared three heater types in a weighted trade study on temperature control, sustainability, energy efficiency, mass, and temperature uniformity.</p>
         <p>Radioisotope heater units scored 94%, against 82% for electrical heaters and 77% for patch heaters. The design then became a matter of moving that steady heat to where it is needed and rejecting the excess. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
@@ -248,8 +253,9 @@
         </figure>
     </div>
 
-    <div class="case-item">
+    <div class="case-item" id="heat-pipe">
       <div>
+        <span class="se-kind">Design</span>
         <h3>Heat-pipe loop with a thermal switch <span class="key">Key decision</span></h3>
         <p>A flexible heat-pipe loop carries waste heat from the electronics box (the evaporator) to the radiator (the condenser). A thermal switch in the loop moves heat only when the box needs it, so the electronics do not overcool in the cold case.</p>
         <p>For the working fluid, ammonia scored 90% in a second trade study, against 67% for propylene and 60% for water, mainly on thermal conductivity and operating range. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
@@ -268,8 +274,9 @@
       </div>
     </div>
 
-    <div class="case-item">
+    <div class="case-item" id="team">
       <div>
+        <span class="se-kind">Leadership</span>
         <h3>Leading the team</h3>
         <p>Seven of us each led one subsystem. I ran weekly meetings with the subsystem leads to resolve interface issues and assign action items, and led the team through the SRR, PDR, and CDR reviews.</p>
         <p>Between PDR and CDR the team closed all three review-board recommendations: a new communication baseline, a wire-mesh wheel that sheds lunar dust, and a redundant navigation algorithm. In my team lead assessment at CDR, I named sublimation during drilling as the main open concern and set testing of the drill mechanism as the mitigation.</p>
@@ -352,6 +359,22 @@
     <div class="case-nav"><a href="detonation-chamber-rail.html">← Detonation chamber retrofit</a><a href="nsf-wetting-research.html">Next: NSF droplet-impact research →</a></div>
   </div>
 </section>
+<script>
+(function(){var nav=document.querySelector('.page-nav');if(!nav)return;
+var hdr=document.querySelector('.site-header'),list=nav.querySelector('.pn-list');
+function setH(){document.documentElement.style.setProperty('--hdr',hdr.offsetHeight+'px');}
+setH();window.addEventListener('resize',setH);
+var links=[].slice.call(list.querySelectorAll('a'));
+var targets=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+var cur=-1;
+function upd(){var y=hdr.offsetHeight+nav.offsetHeight+28,k=-1,i;
+for(i=0;i<targets.length;i++){if(targets[i]&&targets[i].getBoundingClientRect().top<=y)k=i;}
+if(k!==cur){if(cur>=0)links[cur].removeAttribute('aria-current');
+if(k>=0){var a=links[k];a.setAttribute('aria-current','location');list.scrollLeft=a.offsetLeft-(list.clientWidth-a.offsetWidth)/2;}
+cur=k;}}
+var t=false;window.addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(function(){t=false;upd();});}},{passive:true});
+window.addEventListener('load',upd);upd();})();
+</script>
 </main>
 
 <footer class="site-footer">

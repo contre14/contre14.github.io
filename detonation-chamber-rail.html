@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210m">
+<link rel="stylesheet" href="css/style.css?v=20261210n">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -69,9 +69,10 @@
         <figcaption>Cross-section of the bay, looking along the chamber. Gray blocks are the fixed optical tables. Widths are to scale from the lab survey and the final floor plan (drawing BF-2); heights are schematic.</figcaption>
       </figure>
     </div>
-    <nav class="case-jump" aria-label="On this page"><a href="#problem">Problem</a><a href="#my-work">My Work</a><a href="#result">Result</a><a href="#sources">Sources</a></nav>
+    
   </div>
 </section>
+<nav class="page-nav" aria-label="On this page"><div class="container"><span class="pn-label">On this page</span><div class="pn-list"><a href="#problem">Problem</a><a href="#p1">1 Define</a><a href="#p2">2 Method</a><a href="#p3">3 Concept</a><a href="#p4">4 Selection</a><a href="#p5">5 Detailed design</a><a href="#p6">6 Final system</a><a href="#p7">7 Verification</a><a href="#result">Result</a><a href="#sources">Sources</a></div></div></nav>
 <section class="case-section" id="problem">
   <div class="container">
     <h2>Problem</h2>
@@ -100,13 +101,15 @@
 <section class="case-section" id="my-work">
   <div class="container">
     <h2>My Work</h2>
-    <p class="mywork-intro">The work is shown in the order it was done, phase by phase, following the report.</p>
-    <nav class="case-subjump" aria-label="Phases of the work"><a href="#p1">1 Define</a><a href="#p2">2 Method</a><a href="#p3">3 Conceptual design</a><a href="#p4">4 Commercial selection</a><a href="#p5">5 Detailed design</a><a href="#p6">6 Final system</a><a href="#p7">7 Verification</a></nav>
+    <p class="mywork-intro">Seven phases, in the order the work was done and the report is written. Each phase lists what went in and what came out.</p>
+    <ol class="se-map"><li><a href="#p1"><span class="n" aria-hidden="true">1</span><b>Define</b><span class="d">Requirements R01&ndash;R09, project plan, baseline</span></a></li><li><a href="#p2"><span class="n" aria-hidden="true">2</span><b>Method</b><span class="d">Systems engineering approach, prior art</span></a></li><li><a href="#p3"><span class="n" aria-hidden="true">3</span><b>Conceptual design</b><span class="d">Functions, traceability, trade study 1</span></a></li><li><a href="#p4"><span class="n" aria-hidden="true">4</span><b>Commercial selection</b><span class="d">Trade study 2, pricing</span></a></li><li><a href="#p5"><span class="n" aria-hidden="true">5</span><b>Detailed design</b><span class="d">Saddle iterations, trade study 3, frame analysis</span></a></li><li><a href="#p6"><span class="n" aria-hidden="true">6</span><b>Final system</b><span class="d">Architecture, interfaces, cost</span></a></li><li><a href="#p7"><span class="n" aria-hidden="true">7</span><b>Verification</b><span class="d">Requirement status, verification plan</span></a></li></ol><div class="se-index"><span class="se-index-label">Go straight to</span><a href="#requirements">Requirements table</a><a href="#flowdown">Requirements flow-down</a><a href="#baseline">Mass budget and lab constraints</a><a href="#functions">Functional decomposition</a><a href="#trace">Traceability matrix</a><a href="#trades">Trade study 1: motion</a><a href="#rail">Trade study 2: rail</a><a href="#structure-concepts">Trade study 3: structure</a><a href="#saddles">Saddle design iterations</a><a href="#analysis">Frame analysis</a><a href="#architecture">Product breakdown</a><a href="#interfaces">Interface list</a><a href="#cost">Bill of materials</a><a href="#verification">Verification plan</a></div>
 
-    <div class="phase-head" id="p1"><span class="ph-num" aria-hidden="true">1</span><div><span class="ph-when">Phase 1 &middot; Week 1 &middot; report Chapter 2</span><h3>Define: requirements, plan, and baseline</h3></div></div>
+    <div class="phase-head" id="p1"><span class="ph-num" aria-hidden="true">1</span><div class="ph-main"><span class="ph-when">Phase 1 &middot; Week 1 &middot; report Chapter 2</span><h3>Define: requirements, plan, and baseline</h3></div>
+      <dl class="ph-io"><div><dt>Inputs</dt><dd>Sponsor project description, the lab&rsquo;s CAD models, a survey of the bay</dd></div><div><dt>Outputs</dt><dd>Requirements R01&ndash;R09, project plan, mass budget, lab constraints</dd></div></dl></div>
 
-    <div class="case-item" id="requirements">
+    <div class="case-item se-core" id="requirements">
       <div>
+        <span class="se-kind se-kind--req">Requirements</span>
         <h4>System requirements</h4>
         <p>The sponsor&rsquo;s project description set nine starting requirements. I numbered them R01 to R09 and used them as the baseline for every later decision, so each trade study and each analysis answers a numbered requirement.</p>
         <div class="table-wrap">
@@ -114,20 +117,20 @@
           <caption>The nine system requirements (report Table 2.1), shortened.</caption>
           <thead><tr><th>ID</th><th>Requirement</th><th>Starting target</th></tr></thead>
           <tbody>
-            <tr><td data-label="ID">R01</td><td data-label="Requirement">Load capacity</td><td data-label="Starting target">Heaviest chamber assembly plus fixtures, with a safety factor of 3 on yield for custom parts</td></tr>
-            <tr><td data-label="ID">R02</td><td data-label="Requirement">Repeatability</td><td data-label="Starting target">&plusmn;1 mm and &plusmn;1&deg; at chamber interfaces when a section returns to position</td></tr>
-            <tr><td data-label="ID">R03</td><td data-label="Requirement">Operator effort</td><td data-label="Starting target">Under 50 lb to start motion and under 25 lb to sustain it, one person, no lifting above the waist</td></tr>
-            <tr><td data-label="ID">R04</td><td data-label="Requirement">Locking</td><td data-label="Starting target">Held by the rail geometry (one degree of freedom) or by a controllable mechanical lock</td></tr>
-            <tr><td data-label="ID">R05</td><td data-label="Requirement">Seal integrity</td><td data-label="Starting target">No rail or cart loads through sealing faces, bolts, or window mounts</td></tr>
-            <tr><td data-label="ID">R06</td><td data-label="Requirement">Shock and vibration</td><td data-label="Starting target">Supports survive repeated detonation impulse loads without drift</td></tr>
-            <tr><td data-label="ID">R07</td><td data-label="Requirement">Stability</td><td data-label="Starting target">Meets free-standing structure rules (OSHA 1910.212(b)); secured or fastened</td></tr>
-            <tr><td data-label="ID">R08</td><td data-label="Requirement">Footprint</td><td data-label="Starting target">Inside the current bay, clear of shutoff valves and e-stops, 3 ft from the breaker box</td></tr>
-            <tr><td data-label="ID">R09</td><td data-label="Requirement">Chamber interchange</td><td data-label="Starting target">Common mounting interface or adapters for both blocks and tubes</td></tr>
+            <tr><td data-label="ID"><span class="rid">R01</span></td><td data-label="Requirement">Load capacity</td><td data-label="Starting target">Heaviest chamber assembly plus fixtures, with a safety factor of 3 on yield for custom parts</td></tr>
+            <tr><td data-label="ID"><span class="rid">R02</span></td><td data-label="Requirement">Repeatability</td><td data-label="Starting target">&plusmn;1 mm and &plusmn;1&deg; at chamber interfaces when a section returns to position</td></tr>
+            <tr><td data-label="ID"><span class="rid">R03</span></td><td data-label="Requirement">Operator effort</td><td data-label="Starting target">Under 50 lb to start motion and under 25 lb to sustain it, one person, no lifting above the waist</td></tr>
+            <tr><td data-label="ID"><span class="rid">R04</span></td><td data-label="Requirement">Locking</td><td data-label="Starting target">Held by the rail geometry (one degree of freedom) or by a controllable mechanical lock</td></tr>
+            <tr><td data-label="ID"><span class="rid">R05</span></td><td data-label="Requirement">Seal integrity</td><td data-label="Starting target">No rail or cart loads through sealing faces, bolts, or window mounts</td></tr>
+            <tr><td data-label="ID"><span class="rid">R06</span></td><td data-label="Requirement">Shock and vibration</td><td data-label="Starting target">Supports survive repeated detonation impulse loads without drift</td></tr>
+            <tr><td data-label="ID"><span class="rid">R07</span></td><td data-label="Requirement">Stability</td><td data-label="Starting target">Meets free-standing structure rules (OSHA 1910.212(b)); secured or fastened</td></tr>
+            <tr><td data-label="ID"><span class="rid">R08</span></td><td data-label="Requirement">Footprint</td><td data-label="Starting target">Inside the current bay, clear of shutoff valves and e-stops, 3 ft from the breaker box</td></tr>
+            <tr><td data-label="ID"><span class="rid">R09</span></td><td data-label="Requirement">Chamber interchange</td><td data-label="Starting target">Common mounting interface or adapters for both blocks and tubes</td></tr>
           </tbody>
         </table>
       </div>
       </div>
-      <figure class="case-fig req-flow">
+      <figure class="case-fig req-flow" id="flowdown">
           <div class="rf-tier"><span class="rf-label">Sponsor need</span>
             <p>One researcher can open, move, realign, and secure any chamber section without lifting it by hand.</p></div>
           <div class="rf-arrow" aria-hidden="true">&darr;</div>
@@ -157,6 +160,7 @@
 
     <div class="case-item case-item--full" id="plan">
       <div>
+        <span class="se-kind">Planning</span>
         <h4>Project plan</h4>
         <p>The sponsor set a four-phase schedule and eight deliverables, each with acceptance criteria. I reported against them in a weekly review.</p>
         <div class="table-wrap">
@@ -195,6 +199,7 @@
 
     <div class="case-item" id="baseline">
       <div>
+        <span class="se-kind">Baseline</span>
         <h4>Baseline: mass budget and lab constraints</h4>
         <p>Before any concept work I measured what the system has to carry and where it has to fit.</p>
         <p><b>Mass budget.</b> I built an inventory from the lab&rsquo;s CAD models: 20 unique components, 282 parts, and 1,050.84 lb for the rectangular chamber, with the center of gravity of each section. The heaviest single section is a 186.99 lb modular block. These are calculated masses, not weighed ones.</p>
@@ -252,10 +257,12 @@
       </div>
     </div>
 
-    <div class="phase-head" id="p2"><span class="ph-num" aria-hidden="true">2</span><div><span class="ph-when">Phase 2 &middot; report Chapter 3</span><h3>Method and prior art</h3></div></div>
+    <div class="phase-head" id="p2"><span class="ph-num" aria-hidden="true">2</span><div class="ph-main"><span class="ph-when">Phase 2 &middot; report Chapter 3</span><h3>Method and prior art</h3></div>
+      <dl class="ph-io"><div><dt>Inputs</dt><dd>Requirements and lab constraints</dd></div><div><dt>Outputs</dt><dd>A subsystem-by-function approach and three lessons from published rigs</dd></div></dl></div>
 
-    <div class="case-item case-item--full">
+    <div class="case-item case-item--full" id="method">
       <div>
+        <span class="se-kind">Method</span>
         <h4>Systems engineering approach</h4>
         <p>With the requirements and constraints fixed, I decomposed the system into subsystems by function, developed and compared concepts for each subsystem, and only then integrated them. Concepts were compared on structural performance, function, lab compatibility, commercial availability, manufacturability, and cost, and reviewed every week with the PI and two graduate mentors.</p>
         <p>I first studied how three published rigs support and move their sections.</p>
@@ -273,10 +280,12 @@
       </div>
     </div>
 
-    <div class="phase-head" id="p3"><span class="ph-num" aria-hidden="true">3</span><div><span class="ph-when">Phase 3 &middot; Weeks 2 to 3 &middot; report Section 4.1</span><h3>Conceptual design</h3></div></div>
+    <div class="phase-head" id="p3"><span class="ph-num" aria-hidden="true">3</span><div class="ph-main"><span class="ph-when">Phase 3 &middot; Weeks 2 to 3 &middot; report Section 4.1</span><h3>Conceptual design</h3></div>
+      <dl class="ph-io"><div><dt>Inputs</dt><dd>R01&ndash;R09, mass budget, lab constraints</dd></div><div><dt>Outputs</dt><dd>Five functions traced to requirements, a linear rail selected, structural criteria, concepts for rail, saddle, and lifting</dd></div></dl></div>
 
-    <div class="case-item" id="functions">
+    <div class="case-item se-core" id="functions">
       <div>
+        <span class="se-kind se-kind--req">Functional decomposition &middot; Traceability</span>
         <h4>Functional decomposition and traceability</h4>
         <p>I broke the system into five functions and traced every requirement to the one function that owns it. Each function was then assigned to a subsystem, so each subsystem was designed against a short, known list of requirements.</p>
         <div class="table-wrap">
@@ -284,16 +293,16 @@
           <caption>Functions, the requirements they serve, and the subsystem each was assigned to (report Table 4.2 and Section 4.1.3).</caption>
           <thead><tr><th>Function</th><th>What it must do</th><th>Requirements</th><th>Subsystem</th></tr></thead>
           <tbody>
-            <tr><td data-label="Function">Support</td><td data-label="What it must do">Carry every chamber section</td><td data-label="Requirements">R01, R06, R07</td><td data-label="Subsystem">Structural support</td></tr>
-            <tr><td data-label="Function">Translate</td><td data-label="What it must do">Let one operator move a section along the axis</td><td data-label="Requirements">R03</td><td data-label="Subsystem">Rail system; chamber lifting</td></tr>
-            <tr><td data-label="Function">Interface</td><td data-label="What it must do">Hold blocks and tubes without loading sealing faces</td><td data-label="Requirements">R05, R09</td><td data-label="Subsystem">Cart and saddle</td></tr>
-            <tr><td data-label="Function">Locate and lock</td><td data-label="What it must do">Return a section to position and keep it there</td><td data-label="Requirements">R02, R04</td><td data-label="Subsystem">Alignment and locking</td></tr>
-            <tr><td data-label="Function">Integrate</td><td data-label="What it must do">Stay compatible with the lab and its equipment</td><td data-label="Requirements">R08</td><td data-label="Subsystem">Lab layout, across all subsystems</td></tr>
+            <tr><td data-label="Function">Support</td><td data-label="What it must do">Carry every chamber section</td><td data-label="Requirements"><span class="rid">R01</span> <span class="rid">R06</span> <span class="rid">R07</span></td><td data-label="Subsystem">Structural support</td></tr>
+            <tr><td data-label="Function">Translate</td><td data-label="What it must do">Let one operator move a section along the axis</td><td data-label="Requirements"><span class="rid">R03</span></td><td data-label="Subsystem">Rail system; chamber lifting</td></tr>
+            <tr><td data-label="Function">Interface</td><td data-label="What it must do">Hold blocks and tubes without loading sealing faces</td><td data-label="Requirements"><span class="rid">R05</span> <span class="rid">R09</span></td><td data-label="Subsystem">Cart and saddle</td></tr>
+            <tr><td data-label="Function">Locate and lock</td><td data-label="What it must do">Return a section to position and keep it there</td><td data-label="Requirements"><span class="rid">R02</span> <span class="rid">R04</span></td><td data-label="Subsystem">Alignment and locking</td></tr>
+            <tr><td data-label="Function">Integrate</td><td data-label="What it must do">Stay compatible with the lab and its equipment</td><td data-label="Requirements"><span class="rid">R08</span></td><td data-label="Subsystem">Lab layout, across all subsystems</td></tr>
           </tbody>
         </table>
       </div>
       </div>
-      <figure class="case-fig trace-fig">
+      <figure class="case-fig trace-fig" id="trace">
           <div class="table-wrap"><table class="trace-matrix">
             <thead><tr><th scope="col">Function</th><th scope="col">R01</th><th scope="col">R02</th><th scope="col">R03</th><th scope="col">R04</th><th scope="col">R05</th><th scope="col">R06</th><th scope="col">R07</th><th scope="col">R08</th><th scope="col">R09</th></tr></thead>
             <tbody><tr><th scope="row">Support</th><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td></td><td></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td></td></tr><tr><th scope="row">Translate</th><td></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Interface</th><td></td><td></td><td></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td></tr><tr><th scope="row">Locate and lock</th><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Integrate</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td></tr></tbody>
@@ -302,8 +311,9 @@
         </figure>
     </div>
 
-    <div class="case-item" id="trades">
+    <div class="case-item se-core" id="trades">
       <div>
+        <span class="se-kind se-kind--trade">Trade study</span>
         <h4>Trade study 1: how the sections move</h4>
         <p>I compared three concepts for moving and aligning the sections.</p>
         <div class="table-wrap">
@@ -311,7 +321,7 @@
           <caption>Support and handling concepts (report Table 4.3).</caption>
           <thead><tr><th>Concept</th><th>For</th><th>Against</th><th>Outcome</th></tr></thead>
           <tbody>
-            <tr><td data-label="Concept">Linear rail</td><td data-label="For">Common axis for motion and alignment; commercial parts</td><td data-label="Against">Rail must be installed straight; higher part cost</td><td data-label="Outcome">Selected</td></tr>
+            <tr class="sel"><td data-label="Concept">Linear rail</td><td data-label="For">Common axis for motion and alignment; commercial parts</td><td data-label="Against">Rail must be installed straight; higher part cost</td><td data-label="Outcome">Selected</td></tr>
             <tr><td data-label="Concept">Overhead gantry</td><td data-label="For">Lifts heavy sections; vertical motion</td><td data-label="Against">Limited overhead clearance; still needs locating and locking</td><td data-label="Outcome">Not selected for moving sections</td></tr>
             <tr><td data-label="Concept">Rolling cradle</td><td data-label="For">Sections move independently; simple and cheap</td><td data-label="Against">Lower positioning accuracy; needs a separate locating device</td><td data-label="Outcome">Not selected</td></tr>
           </tbody>
@@ -326,8 +336,9 @@
         </figure>
     </div>
 
-    <div class="case-item">
+    <div class="case-item" id="structure-concepts">
       <div>
+        <span class="se-kind se-kind--trade">Trade study 3 &middot; Structure &middot; concepts</span>
         <h4>Structure concepts and derived criteria</h4>
         <p>From the inventory and the survey I derived the targets a structure had to meet, then screened three structure concepts against them. A fourth, a plate sandwich, was not pursued.</p>
         <div class="table-wrap">
@@ -359,8 +370,9 @@
       </div>
     </div>
 
-    <div class="case-item case-item--full">
+    <div class="case-item case-item--full" id="concepts">
       <div>
+        <span class="se-kind">Subsystem concepts</span>
         <h4>Rail layout, saddle, and lifting concepts</h4>
         <p>The remaining subsystems each got a set of options to carry into the commercial research. Sections need room to separate, so the rail length and the handling of the thin driver had to be decided together. For the saddle, splitting it into a cart and a swappable saddle was carried forward.</p>
         <div class="fig-grid" style="margin-top:14px">
@@ -403,10 +415,12 @@
       </div>
     </div>
 
-    <div class="phase-head" id="p4"><span class="ph-num" aria-hidden="true">4</span><div><span class="ph-when">Phase 4 &middot; Week 4 &middot; report Section 4.2</span><h3>Commercial research and selection</h3></div></div>
+    <div class="phase-head" id="p4"><span class="ph-num" aria-hidden="true">4</span><div class="ph-main"><span class="ph-when">Phase 4 &middot; Week 4 &middot; report Section 4.2</span><h3>Commercial research and selection</h3></div>
+      <dl class="ph-io"><div><dt>Inputs</dt><dd>Concepts from Phase 3 and selection criteria</dd></div><div><dt>Outputs</dt><dd>One rail with the selected carriage; structure and lifting options priced</dd></div></dl></div>
 
-    <div class="case-item">
+    <div class="case-item se-core" id="rail">
       <div>
+        <span class="se-kind se-kind--trade">Trade study</span>
         <h4>Trade study 2: one rail, not two <span class="key">Key decision</span></h4>
         <p>Two parallel rails resist rocking better, but they must stay parallel over 170 in. or the carriages bind. One rail removes that alignment job and lets the frame stay narrow. In exchange the carriage itself must resist roll, so roll moment rating became a selection criterion alongside width, load rating, and price.</p>
         <p>The PBC Linear IVTAAQ gives an 8.86 in. wide carriage for $389.04, where a track roller carriage of similar size cost $1,044.93. Within the product family I chose the AAQ over the AAW because a 25 lbf side push 16 in. above the rail gives a 400 lbf&middot;in. roll moment: above the AAW rating of 345 and well inside the AAQ rating of 2,505.</p>
@@ -464,7 +478,7 @@
           <tbody>
             <tr><td data-label="Family">AAW</td><td data-label="Carriage W &times; L (in.)">4.92 &times; 7.87</td><td data-label="Roll rating (lbf&middot;in.)">345</td><td data-label="Price">$264.28</td></tr>
             <tr><td data-label="Family">AAB</td><td data-label="Carriage W &times; L (in.)">6.89 &times; 8.86</td><td data-label="Roll rating (lbf&middot;in.)">1,513</td><td data-label="Price">$338.30</td></tr>
-            <tr><td data-label="Family">AAQ (selected)</td><td data-label="Carriage W &times; L (in.)">8.86 &times; 10.83</td><td data-label="Roll rating (lbf&middot;in.)">2,505</td><td data-label="Price">$389.04</td></tr>
+            <tr class="sel"><td data-label="Family">AAQ (selected)</td><td data-label="Carriage W &times; L (in.)">8.86 &times; 10.83</td><td data-label="Roll rating (lbf&middot;in.)">2,505</td><td data-label="Price">$389.04</td></tr>
             <tr><td data-label="Family">ABK</td><td data-label="Carriage W &times; L (in.)">11.20 &times; 8.70</td><td data-label="Roll rating (lbf&middot;in.)">4,478</td><td data-label="Price">$496.71</td></tr>
           </tbody>
         </table>
@@ -472,8 +486,9 @@
       </div>
     </div>
 
-    <div class="case-item">
+    <div class="case-item" id="pricing">
       <div>
+        <span class="se-kind se-kind--trade">Trade study 3 &middot; Structure &middot; pricing</span>
         <h4>Pricing the structure and lifting options</h4>
         <p><b>Steel beam.</b> I priced three steel sections on commercial support legs. A rectangular tube gave the widest mounting surface at the lowest weight and cost.</p>
         <details class="more-detail">
@@ -499,10 +514,12 @@
         </figure>
     </div>
 
-    <div class="phase-head" id="p5"><span class="ph-num" aria-hidden="true">5</span><div><span class="ph-when">Phase 5 &middot; report Sections 4.3 and 4.4</span><h3>Detailed design: saddles and structure</h3></div></div>
+    <div class="phase-head" id="p5"><span class="ph-num" aria-hidden="true">5</span><div class="ph-main"><span class="ph-when">Phase 5 &middot; report Sections 4.3 and 4.4</span><h3>Detailed design: saddles and structure</h3></div>
+      <dl class="ph-io"><div><dt>Inputs</dt><dd>Selected rail and carriage; structure options</dd></div><div><dt>Outputs</dt><dd>V3 saddle design, the decision to reuse and narrow the existing frame, frame study, rail mounting</dd></div></dl></div>
 
-    <div class="case-item" id="saddles">
+    <div class="case-item se-core" id="saddles">
       <div>
+        <span class="se-kind se-kind--iter">Design iteration</span>
         <h4>Saddle design: three iterations, each simpler to machine <span class="key">Key decision</span></h4>
         <p>The saddle carries out the Interface function. This was a design iteration, not a trade study: each version fixed a problem found in the one before. Each chamber section rides on a universal saddle bolted to the carriage and an interchangeable saddle that stays with the section, so a section can be lifted off without disturbing the carriages.</p>
         <p><b>V1</b> nested one saddle inside the other. It needed six unique parts and two large faces machined to sit flat against each other. The 48 in. window section got two saddle stations so it cannot rock and its clamps stay clear.</p>
@@ -542,8 +559,9 @@
       </div>
     </div>
 
-    <div class="case-item">
+    <div class="case-item" id="structure-steel">
       <div>
+        <span class="se-kind se-kind--trade">Trade study 3 &middot; Structure &middot; option dropped</span>
         <h4>Structure, step 1: steel investigated and dropped</h4>
         <p>I took the steel beam further. I prepared two layouts for quotation, modeled a 170 in. beam on four A-frame stands in SolidWorks, and used that model to check the lab layout and place the crane. It showed about 22.35 in. between the chamber line and the tables.</p>
         <p>The PI suggested a continuous steel plate under the rail to avoid joints. At 1.25 to 1.50 in. thick it would weigh 601 to 722 lb. Eleven suppliers contacted or researched produced no workable offer: bar stock stops at 144 in. and hot-rolled plate is not flat enough.</p>
@@ -576,8 +594,9 @@
       </div>
     </div>
 
-    <div class="case-item" id="analysis">
+    <div class="case-item se-core" id="analysis">
       <div>
+        <span class="se-kind se-kind--trade">Trade study 3 &middot; Structure &middot; decision and analysis</span>
         <h4>Structure, step 2: back to the existing frame <span class="key">Key decision</span></h4>
         <p>That left the frame already in the lab, and one open question: would a much narrower T-slot frame be stiff enough to carry the rail?</p>
         <p><b>Support spacing (R01).</b> Beam estimates showed that spacing matters more than plate thickness: going from four support stations to eight cut the estimated deflection under a 1,000 lbf point load from 9.55 mm to 0.75 mm.</p>
@@ -627,8 +646,9 @@
       </div>
     </div>
 
-    <div class="case-item">
+    <div class="case-item" id="frame-final">
       <div>
+        <span class="se-kind">Detailed design</span>
         <h4>Structure, step 3: final frame and rail mounting</h4>
         <p>The final frame keeps the five existing upright stations and their 48, 48, 36, and 24 in. bays, which needs the least rework. I widened the study frame from 8 in. to 10 in. to make room for the mounting extrusion, brackets, and tools. That is still 58.3% narrower than the original 24 in.</p>
         <p>Six added cross members give the rail 11 support points, 12 to 20 in. apart. Footings widen to 14 in. for floor anchors and to 18 in. at the gas-system end.</p>
@@ -652,10 +672,12 @@
         </figure>
     </div>
 
-    <div class="phase-head" id="p6"><span class="ph-num" aria-hidden="true">6</span><div><span class="ph-when">Phase 6 &middot; report Sections 4.5 and 4.6</span><h3>Final proposed system</h3></div></div>
+    <div class="phase-head" id="p6"><span class="ph-num" aria-hidden="true">6</span><div class="ph-main"><span class="ph-when">Phase 6 &middot; report Sections 4.5 and 4.6</span><h3>Final proposed system</h3></div>
+      <dl class="ph-io"><div><dt>Inputs</dt><dd>Detailed designs from Phase 5</dd></div><div><dt>Outputs</dt><dd>Product breakdown, nine interfaces, priced bill of materials</dd></div></dl></div>
 
-    <div class="case-item case-item--full" id="architecture">
+    <div class="case-item case-item--full se-core" id="architecture">
       <div>
+        <span class="se-kind se-kind--req">System architecture</span>
         <h4>Final system architecture</h4>
         <p>The concept work, commercial selection, and detailed design converge on this system. It has six branches. Reused, bought, and machined parts are kept separate, and the two branches that are not yet fully defined are marked as open.</p>
         <figure class="case-fig pbs">
@@ -679,8 +701,9 @@
       </div>
     </div>
 
-    <div class="case-item case-item--full" id="interfaces">
+    <div class="case-item case-item--full se-core" id="interfaces">
       <div>
+        <span class="se-kind se-kind--req">Interface control</span>
         <h4>Interfaces and integration</h4>
         <p>I defined each interface from the chamber down to the floor and out to the lab, and recorded which ones are fixed in drawings and which are still open.</p>
         <div class="table-wrap">
@@ -719,6 +742,7 @@
 
     <div class="case-item case-item--full" id="cost">
       <div>
+        <span class="se-kind">Cost</span>
         <h4>Bill of materials and cost</h4>
         <p>I built the bill of materials from supplier quotes. The machining quote covered 38 saddle parts at $5,238. The final design has 40, so I extended the quote at its own unit prices to $5,963.33 and rebuilt the bill of materials around the corrected count.</p>
         <p>The priced scope is $10,776.95 for the rail, carriages, mounting hardware, and machined parts. It is a budget for those parts and not an installed cost: lifting equipment, floor anchors, carriage locks, freight, and installation are not in it yet.</p>
@@ -738,10 +762,12 @@
       </div>
     </div>
 
-    <div class="phase-head" id="p7"><span class="ph-num" aria-hidden="true">7</span><div><span class="ph-when">Phase 7 &middot; report Section 4.7 and Chapter 5</span><h3>Requirements assessment and verification plan</h3></div></div>
+    <div class="phase-head" id="p7"><span class="ph-num" aria-hidden="true">7</span><div class="ph-main"><span class="ph-when">Phase 7 &middot; report Section 4.7 and Chapter 5</span><h3>Requirements assessment and verification plan</h3></div>
+      <dl class="ph-io"><div><dt>Inputs</dt><dd>Final system and R01&ndash;R09</dd></div><div><dt>Outputs</dt><dd>Status of each requirement, a verification step for all nine, four-phase implementation plan</dd></div></dl></div>
 
-    <div class="case-item case-item--full" id="verification">
+    <div class="case-item case-item--full se-core" id="verification">
       <div>
+        <span class="se-kind se-kind--req">Verification</span>
         <h4>Requirement status and planned verification</h4>
         <p>The project closes where it started, with the nine requirements. Nothing here has been built, so no requirement is verified by test yet. For each requirement I recorded what the design provides, what evidence exists today, and the step that will verify it.</p>
         <div class="table-wrap">
@@ -749,15 +775,15 @@
           <caption>Requirement status at the end of the design phase and the planned verification for each (report Table 4.31, Section 5.2, and Table 5.1), shortened.</caption>
           <thead><tr><th>ID</th><th>Requirement</th><th>Design response</th><th>Evidence at handoff</th><th>Planned verification</th></tr></thead>
           <tbody>
-            <tr><td data-label="ID">R01</td><td data-label="Requirement">Load capacity</td><td data-label="Design response">Rated carriages, V3 saddle plates, reused frame with 11 rail supports</td><td data-label="Evidence at handoff">Catalog ratings; frame study at 1,055 psi on the 8 in. frame</td><td data-label="Planned verification">Analysis of the final 10 in. frame with its real rail connections and anchors; custom parts against the factor of 3</td></tr>
-            <tr><td data-label="ID">R02</td><td data-label="Requirement">Repeatability</td><td data-label="Design response">Common rail axis; lateral adjustment screws with jam nuts</td><td data-label="Evidence at handoff">Design features only</td><td data-label="Planned verification">Test: demonstrate &plusmn;1 mm and &plusmn;1&deg; on the assembled system</td></tr>
-            <tr><td data-label="ID">R03</td><td data-label="Requirement">Operator effort</td><td data-label="Design response">V-wheel carriages, one section per carriage</td><td data-label="Evidence at handoff">Estimate of 1.76 to 3.30 lbf to sustain motion</td><td data-label="Planned verification">Test: measure starting and sustained push forces with one operator</td></tr>
-            <tr><td data-label="ID">R04</td><td data-label="Requirement">Locking</td><td data-label="Design response">Rail leaves one degree of freedom; jam nuts hold the adjustment</td><td data-label="Evidence at handoff">Design features only</td><td data-label="Planned verification">Specify longitudinal locks and end stops, then check retention on the built system</td></tr>
-            <tr><td data-label="ID">R05</td><td data-label="Requirement">Seal integrity</td><td data-label="Design response">Saddles carry weight through chamber bodies, not sealing faces</td><td data-label="Evidence at handoff">Load path defined in drawings</td><td data-label="Planned verification">Review of contact locations and load transfer</td></tr>
-            <tr><td data-label="ID">R06</td><td data-label="Requirement">Shock and vibration</td><td data-label="Design response">Not addressed in this phase</td><td data-label="Evidence at handoff">None</td><td data-label="Planned verification">Analysis under repeated detonation loading at the final design review</td></tr>
-            <tr><td data-label="ID">R07</td><td data-label="Requirement">Stability</td><td data-label="Design response">Narrow frame with widened anchor footings</td><td data-label="Evidence at handoff">Geometry defined; anchors not specified</td><td data-label="Planned verification">Analysis of lateral loads and joint stiffness; inspection of installed anchors</td></tr>
-            <tr><td data-label="ID">R08</td><td data-label="Requirement">Footprint</td><td data-label="Design response">Main frame 24 in. to 10 in.; storage kept in the middle</td><td data-label="Evidence at handoff">22.35 in. clear per side in the lab model</td><td data-label="Planned verification">Inspection of the integrated CAD against equipment and service clearances</td></tr>
-            <tr><td data-label="ID">R09</td><td data-label="Requirement">Chamber interchange</td><td data-label="Design response">One universal plate for every rectangular section</td><td data-label="Evidence at handoff">Rectangular saddles drawn</td><td data-label="Planned verification">Design cylindrical tube adapters on the same universal plate</td></tr>
+            <tr><td data-label="ID"><span class="rid">R01</span></td><td data-label="Requirement">Load capacity</td><td data-label="Design response">Rated carriages, V3 saddle plates, reused frame with 11 rail supports</td><td data-label="Evidence at handoff">Catalog ratings; frame study at 1,055 psi on the 8 in. frame</td><td data-label="Planned verification">Analysis of the final 10 in. frame with its real rail connections and anchors; custom parts against the factor of 3</td></tr>
+            <tr><td data-label="ID"><span class="rid">R02</span></td><td data-label="Requirement">Repeatability</td><td data-label="Design response">Common rail axis; lateral adjustment screws with jam nuts</td><td data-label="Evidence at handoff">Design features only</td><td data-label="Planned verification">Test: demonstrate &plusmn;1 mm and &plusmn;1&deg; on the assembled system</td></tr>
+            <tr><td data-label="ID"><span class="rid">R03</span></td><td data-label="Requirement">Operator effort</td><td data-label="Design response">V-wheel carriages, one section per carriage</td><td data-label="Evidence at handoff">Estimate of 1.76 to 3.30 lbf to sustain motion</td><td data-label="Planned verification">Test: measure starting and sustained push forces with one operator</td></tr>
+            <tr><td data-label="ID"><span class="rid">R04</span></td><td data-label="Requirement">Locking</td><td data-label="Design response">Rail leaves one degree of freedom; jam nuts hold the adjustment</td><td data-label="Evidence at handoff">Design features only</td><td data-label="Planned verification">Specify longitudinal locks and end stops, then check retention on the built system</td></tr>
+            <tr><td data-label="ID"><span class="rid">R05</span></td><td data-label="Requirement">Seal integrity</td><td data-label="Design response">Saddles carry weight through chamber bodies, not sealing faces</td><td data-label="Evidence at handoff">Load path defined in drawings</td><td data-label="Planned verification">Review of contact locations and load transfer</td></tr>
+            <tr><td data-label="ID"><span class="rid">R06</span></td><td data-label="Requirement">Shock and vibration</td><td data-label="Design response">Not addressed in this phase</td><td data-label="Evidence at handoff">None</td><td data-label="Planned verification">Analysis under repeated detonation loading at the final design review</td></tr>
+            <tr><td data-label="ID"><span class="rid">R07</span></td><td data-label="Requirement">Stability</td><td data-label="Design response">Narrow frame with widened anchor footings</td><td data-label="Evidence at handoff">Geometry defined; anchors not specified</td><td data-label="Planned verification">Analysis of lateral loads and joint stiffness; inspection of installed anchors</td></tr>
+            <tr><td data-label="ID"><span class="rid">R08</span></td><td data-label="Requirement">Footprint</td><td data-label="Design response">Main frame 24 in. to 10 in.; storage kept in the middle</td><td data-label="Evidence at handoff">22.35 in. clear per side in the lab model</td><td data-label="Planned verification">Inspection of the integrated CAD against equipment and service clearances</td></tr>
+            <tr><td data-label="ID"><span class="rid">R09</span></td><td data-label="Requirement">Chamber interchange</td><td data-label="Design response">One universal plate for every rectangular section</td><td data-label="Evidence at handoff">Rectangular saddles drawn</td><td data-label="Planned verification">Design cylindrical tube adapters on the same universal plate</td></tr>
           </tbody>
         </table>
       </div>
@@ -803,6 +829,22 @@
     <div class="case-nav"><a href="experience.html">← All work</a><a href="lunar-rover.html">Next: Lunar rover →</a></div>
   </div>
 </section>
+<script>
+(function(){var nav=document.querySelector('.page-nav');if(!nav)return;
+var hdr=document.querySelector('.site-header'),list=nav.querySelector('.pn-list');
+function setH(){document.documentElement.style.setProperty('--hdr',hdr.offsetHeight+'px');}
+setH();window.addEventListener('resize',setH);
+var links=[].slice.call(list.querySelectorAll('a'));
+var targets=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+var cur=-1;
+function upd(){var y=hdr.offsetHeight+nav.offsetHeight+28,k=-1,i;
+for(i=0;i<targets.length;i++){if(targets[i]&&targets[i].getBoundingClientRect().top<=y)k=i;}
+if(k!==cur){if(cur>=0)links[cur].removeAttribute('aria-current');
+if(k>=0){var a=links[k];a.setAttribute('aria-current','location');list.scrollLeft=a.offsetLeft-(list.clientWidth-a.offsetWidth)/2;}
+cur=k;}}
+var t=false;window.addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(function(){t=false;upd();});}},{passive:true});
+window.addEventListener('load',upd);upd();})();
+</script>
 </main>
 
 <footer class="site-footer">
