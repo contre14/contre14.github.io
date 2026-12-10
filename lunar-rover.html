@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lunar rover team lead and thermal design — Alexander Contreras</title>
-<meta name="description" content="Team Lead and Heat Transfer Lead for a seven-person lunar rover design team: thermal requirements, trade studies, radiator and heat-pipe design in SolidWorks, and design reviews through CDR.">
+<title>Lunar rover team lead, power and thermal design — Alexander Contreras</title>
+<meta name="description" content="Team lead for a seven-person lunar rover design team, with power and thermal subsystem work: requirements, power budget, SolidWorks power box and wiring layout, radiators, and design reviews through CDR.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Lunar rover team lead and thermal design — Alexander Contreras">
-<meta property="og:description" content="Team Lead and Heat Transfer Lead for a seven-person lunar rover design team: thermal requirements, trade studies, radiator and heat-pipe design in SolidWorks, and design reviews through CDR.">
+<meta property="og:title" content="Lunar rover team lead, power and thermal design — Alexander Contreras">
+<meta property="og:description" content="Team lead for a seven-person lunar rover design team, with power and thermal subsystem work: requirements, power budget, SolidWorks power box and wiring layout, radiators, and design reviews through CDR.">
 <meta property="og:url" content="https://contre14.github.io/lunar-rover.html">
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -34,14 +34,14 @@
 <section class="case-head">
   <div class="container">
     <p class="crumbs"><a href="experience.html">Work</a> / Lunar rover</p>
-    <h1>Leading a seven-person lunar rover team and its thermal design</h1>
-    <p class="role-line">Team Lead &amp; Heat Transfer Lead · CSULB senior design (Team Auger) · Aug 2023 – May 2024</p>
-    <p class="summary">A design study for a rover that finds and drills water ice in a permanently shadowed lunar crater. I led the seven-person team from proposal through Critical Design Review and designed the thermal control system.</p>
-    <p class="outcome"><b>Outcome</b>A complete rover design presented at three reviews, with four thermal requirements each tied to a planned test. This was a design study: nothing was built or tested.</p>
+    <h1>Leading a seven-person lunar rover team, with power and thermal design</h1>
+    <p class="role-line">Team Lead · power and thermal subsystems · CSULB senior design (Team Auger) · Aug 2023 – May 2024</p>
+    <p class="summary">A design study for a rover that finds and drills water ice in a permanently shadowed lunar crater. I led the seven-person team from proposal through Critical Design Review. My own subsystem work was on power (requirements, budget, and the SolidWorks power box and wiring layout) and on thermal control.</p>
+    <p class="outcome"><b>Outcome</b>A complete rover design presented at three reviews, with six power and four thermal requirements each tied to a planned test. This was a design study: nothing was built or tested.</p>
     <p class="case-meta">7 engineers, one lead per subsystem · 10 months (MAE 478 / 479) · SolidWorks, trade studies, requirements and V&amp;V</p>
     <figure class="case-hero">
-          <a href="assets/img/thermal-design.jpg" target="_blank" rel="noopener"><img src="assets/img/thermal-design.jpg" width="1400" height="525" alt="The rover with its main and back radiators labeled, beside the radioisotope heater unit and the flexible heat-pipe loop"></a>
-          <figcaption>Thermal control layout: a radioisotope heater unit (RHU), main and back radiators, and a flexible heat-pipe loop (CDR slide 74).</figcaption>
+          <a href="assets/img/rover-power-box.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-box.jpg" width="1600" height="631" alt="SolidWorks model of the rover power box: the distribution unit, switching units, converter, and battery pack cabled together, with a dimensioned top view of the 30 inch box"></a>
+          <figcaption>Power box layout in SolidWorks: distribution unit, switching units, converter, and battery pack packaged and cabled inside a 30 in. box (CDR slide 65).</figcaption>
         </figure>
     <nav class="case-jump" aria-label="On this page"><a href="#problem">Problem</a><a href="#my-work">My Work</a><a href="#result">Result</a><a href="#sources">Sources</a></nav>
   </div>
@@ -52,7 +52,24 @@
     <div class="case-item">
       <div>
         <p>The customer need was a self-guided rover that locates water ice in the Moon&rsquo;s permanently shadowed regions, collects at least 20 samples of 100 g, operates for 50 days, and travels 2 km.</p>
-        <p>A permanently shadowed crater has no sunlight, so the thermal problem flips from collecting heat to managing it. Outside, the rover sees &minus;205 &deg;C to 55 &deg;C. Inside, the electronics have to stay between &minus;40 &deg;C and 40 &deg;C, and the collected water has to stay between 0 &deg;C and 100 &deg;C.</p>
+        <p>A permanently shadowed crater has no sunlight. That rules out solar arrays, so power comes from a radioisotope generator with a steady 100 W output, while the drill needs 400 W and the drive motors 250 W. It also flips the thermal problem from collecting heat to managing it: outside, the rover sees &minus;205 &deg;C to 55 &deg;C, while the electronics have to stay between &minus;40 &deg;C and 40 &deg;C.</p>
+        <details class="more-detail">
+          <summary>Technical details: power requirements (6)</summary>
+          <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Power subsystem requirements. All six are verified by test in the plan (CDR slides 6 and 60).</caption>
+          <thead><tr><th>ID</th><th>The power system shall</th><th>Test</th></tr></thead>
+          <tbody>
+            <tr><td data-label="ID">R.2.5.1</td><td data-label="The power system shall">Generate a minimum of 100 W &plusmn;10 W</td><td data-label="Test">PW&#8209;P.2</td></tr>
+            <tr><td data-label="ID">R.2.5.2</td><td data-label="The power system shall">Charge two 450 W &plusmn;10 batteries</td><td data-label="Test">PW&#8209;P.3</td></tr>
+            <tr><td data-label="ID">R.2.5.3</td><td data-label="The power system shall">Provide 100 W &plusmn;10 to the avionics system</td><td data-label="Test">PW&#8209;P.1</td></tr>
+            <tr><td data-label="ID">R.2.5.4</td><td data-label="The power system shall">Provide 400 W &plusmn;10 to the ice-extraction system</td><td data-label="Test">PW&#8209;P.1</td></tr>
+            <tr><td data-label="ID">R.2.5.5</td><td data-label="The power system shall">Provide 250 W &plusmn;10 to move the rover</td><td data-label="Test">PW&#8209;P.1</td></tr>
+            <tr><td data-label="ID">R.2.5.6</td><td data-label="The power system shall">Protect instrumentation with an overload relay</td><td data-label="Test">PW&#8209;P.2</td></tr>
+          </tbody>
+        </table>
+      </div>
+        </details>
         <details class="more-detail">
           <summary>Technical details: thermal requirements (4)</summary>
           <div class="table-wrap">
@@ -83,7 +100,23 @@
 
     <div class="case-item">
       <div>
-        <h3>A radioisotope heat source <span class="key">Key decision</span></h3>
+        <h3>Power requirements and budget</h3>
+        <p>I wrote the six power requirements and tied each one to a test procedure. The generator&rsquo;s steady output is well below what the drill and the drive motors draw, so the battery pack has to cover the difference. I budgeted each load against the generator and the batteries: 100 W for avionics, 400 W for ice extraction, and 250 W for mobility.</p>
+        <h3 style="margin-top:22px">Power box and wiring layout in SolidWorks <span class="key">Key decision</span></h3>
+        <p>The power units had to share one bay and still reach loads on both levels of the chassis. I modeled the power box in SolidWorks, packaging the distribution unit, switching units, converter, and battery pack in a 30 in. box, and laid out the wiring routes to the wheel motors, the drill motor, and up through the deck openings to the GNC, telecom, and avionics bays.</p>
+        <p>The chain runs from the generator through sequential and DC switching units, a battery charge and discharge unit for the NCA pack, and a main bus switching unit and DC-DC converter, to one power control and distribution unit that feeds every subsystem. The subsystem&rsquo;s trade studies selected an MMRTG (80%) and NCA lithium-ion cells (85%). <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
+        <h3 style="margin-top:22px">Electrical interfaces</h3>
+        <p>I coordinated the electrical interfaces with the avionics lead and the other subsystem leads, so each one had a power allocation and a wiring route to design against.</p>
+      </div>
+      <figure class="case-fig">
+          <a href="assets/img/rover-power-distribution.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-power-distribution.jpg" width="1600" height="582" loading="lazy" alt="Block diagram of the rover power system: a radioisotope generator feeding switching units, a battery charge and discharge unit with NCA batteries, a main bus switching unit, a DC-DC converter, and a power control and distribution unit, with wiring routes to GNC, telecom, avionics, the drill motor, and the wheel motors"></a>
+          <figcaption>Power distribution and wiring routes, from the generator to each subsystem (PDR slide 61).</figcaption>
+        </figure>
+    </div>
+
+    <div class="case-item">
+      <div>
+        <h3>Thermal control: a radioisotope heat source <span class="key">Key decision</span></h3>
         <p>With no sun, the rover needs a heat source that runs steadily for the whole mission. I compared three heater types in a weighted trade study on temperature control, sustainability, energy efficiency, mass, and temperature uniformity.</p>
         <p>Radioisotope heater units scored 94%, against 82% for electrical heaters and 77% for patch heaters. The design then became a matter of moving that steady heat to where it is needed and rejecting the excess. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
         <h3 style="margin-top:22px">Radiators</h3>
@@ -141,12 +174,14 @@
   <div class="container">
     <h2>Result</h2>
     <ul class="result-list">
+      <li><span class="what">Six power requirements, each tied to a planned test (PW-P.1 to PW-P.3)</span><span class="evidence-tag evidence-tag--projected">Projected</span><span class="src">CDR slides 6 and 60. Tests are planned, not run.</span></li>
+      <li><span class="what">Power box and wiring routes modeled in SolidWorks, with every unit packaged in a 30 in. box</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">CDR slides 64 and 65; PDR slide 61.</span></li>
       <li><span class="what">Four thermal requirements, each tied to a planned test (TH-P.1 to TH-P.3)</span><span class="evidence-tag evidence-tag--projected">Projected</span><span class="src">CDR slides 6 and 73. Tests are planned, not run.</span></li>
       <li><span class="what">Radioisotope heater units and ammonia selected by weighted trade study (94% and 90%)</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">CDR slides 77 and 78.</span></li>
       <li><span class="what">Two radiator panels and a heat-pipe loop modeled in SolidWorks, about 22 ft&sup2; of radiator area</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">CDR slides 74 to 76.</span></li>
       <li><span class="what">Design carried through SRR, PDR, and CDR, with three review-board recommendations closed</span><span></span><span class="src">CDR slide 8. A team result under my lead.</span></li>
     </ul>
-    <p style="max-width:760px">Every number here comes from analysis or planning. The next step for the thermal system would be the thermal balance test against the radiator dissipation risk.</p>
+    <p style="max-width:760px">Every number here comes from analysis or planning. The next steps would be the power distribution tests and the thermal balance test against the radiator dissipation risk.</p>
   </div>
 </section>
 
@@ -156,7 +191,7 @@
     <div class="doc-grid">
       <a class="doc-card" href="assets/files/lunar-rover-CDR.pdf" target="_blank" rel="noopener">
         <span class="label">Critical Design Review</span><strong>Full CDR deck</strong>
-        <span class="proves">Thermal requirements, design, trade studies, and risks are slides 73 to 82. The team roster is slide 3.</span><span class="size">PDF · 98 slides · 12 MB</span>
+        <span class="proves">Power is slides 60 to 72 and thermal is slides 73 to 82. The team roster is slide 3.</span><span class="size">PDF · 98 slides · 12 MB</span>
       </a>
       <a class="doc-card" href="assets/files/Alex_Contreras_LunarRover_CDR_Slides.pdf" target="_blank" rel="noopener">
         <span class="label">My slides</span><strong>CDR excerpt</strong>
@@ -183,6 +218,7 @@
         <span class="proves">Scope, deliverables, and schedule.</span><span class="size">PDF · 22 slides · 3 MB</span>
       </a>
     </div>
+    <p class="muted" style="max-width:760px;margin-top:18px">A note on roles: the roster on slide 3 lists my subsystem title as Heat Transfer Lead. I also did the power subsystem work described above; that attribution is my own account of the work.</p>
     <p class="case-cta">Questions about this project? <a href="mailto:alex.contreras.mae@gmail.com">Email me</a> · <a href="assets/files/Alex_Contreras_Resume.pdf">Résumé (PDF)</a></p>
     <div class="case-nav"><a href="detonation-chamber-rail.html">← Detonation chamber retrofit</a><a href="nsf-wetting-research.html">Next: NSF droplet-impact research →</a></div>
   </div>
