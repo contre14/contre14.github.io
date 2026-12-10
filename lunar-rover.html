@@ -100,6 +100,63 @@
 
     <div class="case-item">
       <div>
+        <h3>System requirements and flow-down</h3>
+        <p>As team lead I led the team in turning the customer need into five Level 1 requirements, then decomposing them into 30 Level 2 requirements across the seven subsystems. Every requirement names a verification method and one of 22 test procedures, so each line traces from the mission need down to a planned test.</p>
+        <p>The flow-down is direct in places. Level 1 asks for 20 samples of 100 g each (R 1.2 and R 1.3), which becomes the mechanisms requirement to retrieve 2,000 g &plusmn; 200 g of water ice within the chassis (R 2.3.1), verified by drill performance testing. Finding ice with 80% accuracy (R 1.1) becomes avionics requirements to scan 5 m&sup2; areas and tell ice from regolith with 90% accuracy (R 2.1.1 and R 2.1.2).</p>
+        <p>I kept the requirements and their verification current through the SRR, PDR, and CDR reviews.</p>
+        <details class="more-detail">
+          <summary>Technical details: Level 1 requirements (5)</summary>
+          <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Level 1 requirements with their assembly-level procedures (CDR slides 5 and 6).</caption>
+          <thead><tr><th>ID</th><th>Requirement</th><th>Procedure</th></tr></thead>
+          <tbody>
+            <tr><td data-label="ID">R 1.1</td><td data-label="Requirement">Autonomously identify areas in the permanently shadowed region with water ice deposits, with 80% &plusmn;5 accuracy</td><td data-label="Procedure">ASSY&#8209;P.3</td></tr>
+            <tr><td data-label="ID">R 1.2</td><td data-label="Requirement">Collect a minimum of 20 samples of water ice over the mission</td><td data-label="Procedure">ASSY&#8209;P.2</td></tr>
+            <tr><td data-label="ID">R 1.3</td><td data-label="Requirement">Each water ice sample shall be 100 g &plusmn; 5 g</td><td data-label="Procedure">ASSY&#8209;P.2</td></tr>
+            <tr><td data-label="ID">R 1.4</td><td data-label="Requirement">Be operational for a minimum of 50 days</td><td data-label="Procedure">ASSY&#8209;P.1</td></tr>
+            <tr><td data-label="ID">R 1.5</td><td data-label="Requirement">Travel a minimum distance of 2 km</td><td data-label="Procedure">ASSY&#8209;P.1</td></tr>
+          </tbody>
+        </table>
+      </div>
+        </details>
+        <details class="more-detail">
+          <summary>Technical details: Level 2 requirements by subsystem (30)</summary>
+          <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Level 2 requirements by subsystem, with one example each (CDR subsystem requirement slides). A team product.</caption>
+          <thead><tr><th>Subsystem</th><th>IDs</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Subsystem">Avionics</td><td data-label="IDs">R 2.1.1 to R 2.1.4</td><td data-label="Example">Differentiate water ice from regolith with 90% &plusmn;5 accuracy</td></tr>
+            <tr><td data-label="Subsystem">Structure</td><td data-label="IDs">R 2.2.1 to R 2.2.4</td><td data-label="Example">Support a maximum payload mass of 800 kg</td></tr>
+            <tr><td data-label="Subsystem">Mechanisms</td><td data-label="IDs">R 2.3.1 to R 2.3.4</td><td data-label="Example">Retrieve 2,000 g &plusmn; 200 g of water ice within the chassis</td></tr>
+            <tr><td data-label="Subsystem">GNC</td><td data-label="IDs">R 2.4.1 to R 2.4.4</td><td data-label="Example">Scan for obstacles within a 5 m &plusmn; 0.1 m range</td></tr>
+            <tr><td data-label="Subsystem">Power</td><td data-label="IDs">R 2.5.1 to R 2.5.6</td><td data-label="Example">Provide 400 W &plusmn;10 to the ice-extraction system</td></tr>
+            <tr><td data-label="Subsystem">Thermal</td><td data-label="IDs">R 2.6.1 to R 2.6.4</td><td data-label="Example">Keep internal electronics between &minus;40 &deg;C and 40 &deg;C</td></tr>
+            <tr><td data-label="Subsystem">Telecom</td><td data-label="IDs">R 2.7.1 to R 2.7.4</td><td data-label="Example">Relay data at 2.5 Mbps &plusmn; 0.5 Mbps to the moon base</td></tr>
+          </tbody>
+        </table>
+      </div>
+        </details>
+      </div>
+      <figure class="case-fig req-flow">
+          <div class="rf-tier"><span class="rf-label">Customer need</span>
+            <p>Find and collect water ice in a permanently shadowed lunar crater.</p></div>
+          <div class="rf-arrow" aria-hidden="true">&darr;</div>
+          <div class="rf-tier"><span class="rf-label">Level 1 &middot; 5 system requirements</span>
+            <ul><li>R 1.1 Find ice, 80% accuracy</li><li>R 1.2 20 samples</li><li>R 1.3 100 g each</li><li>R 1.4 50 days</li><li>R 1.5 2 km</li></ul></div>
+          <div class="rf-arrow" aria-hidden="true">&darr;</div>
+          <div class="rf-tier"><span class="rf-label">Level 2 &middot; 30 subsystem requirements</span>
+            <ul><li>Avionics 4</li><li>Structure 4</li><li>Mechanisms 4</li><li>GNC 4</li><li>Power 6</li><li>Thermal 4</li><li>Telecom 4</li></ul></div>
+          <div class="rf-arrow" aria-hidden="true">&darr;</div>
+          <div class="rf-tier"><span class="rf-label">Verification &middot; 22 test procedures</span>
+            <p>Each requirement names a method and a procedure, from subsystem tests up to three assembly-level procedures.</p></div>
+          <figcaption>How the requirements decompose, counted from the CDR requirement slides and the testing sequence (CDR slides 5 to 7).</figcaption>
+        </figure>
+    </div>
+
+    <div class="case-item">
+      <div>
         <h3>Power requirements and budget</h3>
         <p>I wrote the six power requirements and tied each one to a test procedure. The generator&rsquo;s steady output is well below what the drill and the drive motors draw, so the battery pack has to cover the difference. I budgeted each load against the generator and the batteries: 100 W for avionics, 400 W for ice extraction, and 250 W for mobility.</p>
         <h3 style="margin-top:22px">Power box and wiring layout in SolidWorks <span class="key">Key decision</span></h3>
@@ -145,7 +202,7 @@
     <div class="case-item">
       <div>
         <h3>Leading the team</h3>
-        <p>Seven of us each led one subsystem. I led the team in defining requirements and planning verification, kept requirements traceability for the SRR, PDR, and CDR reviews, and ran weekly meetings with the subsystem leads to resolve interface issues and assign action items.</p>
+        <p>Seven of us each led one subsystem. I ran weekly meetings with the subsystem leads to resolve interface issues and assign action items, and led the team through the SRR, PDR, and CDR reviews.</p>
         <p>Between PDR and CDR the team closed all three review-board recommendations: a new communication baseline, a wire-mesh wheel that sheds lunar dust, and a redundant navigation algorithm. In my team lead assessment at CDR, I named sublimation during drilling as the main open concern and set testing of the drill mechanism as the mitigation.</p>
         <details class="more-detail">
           <summary>Technical details: changes since PDR (3)</summary>
@@ -174,6 +231,7 @@
   <div class="container">
     <h2>Result</h2>
     <ul class="result-list">
+      <li><span class="what">Five Level 1 requirements decomposed into 30 subsystem requirements, each tied to one of 22 test procedures</span><span class="evidence-tag evidence-tag--projected">Projected</span><span class="src">CDR slides 5 to 7 and the subsystem requirement slides. A team result under my lead; tests are planned, not run.</span></li>
       <li><span class="what">Six power requirements, each tied to a planned test (PW-P.1 to PW-P.3)</span><span class="evidence-tag evidence-tag--projected">Projected</span><span class="src">CDR slides 6 and 60. Tests are planned, not run.</span></li>
       <li><span class="what">Power box and wiring routes modeled in SolidWorks, with every unit packaged in a 30 in. box</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">CDR slides 64 and 65; PDR slide 61.</span></li>
       <li><span class="what">Four thermal requirements, each tied to a planned test (TH-P.1 to TH-P.3)</span><span class="evidence-tag evidence-tag--projected">Projected</span><span class="src">CDR slides 6 and 73. Tests are planned, not run.</span></li>

@@ -560,3 +560,13 @@ img{height:auto}
   .hero--compact h1{padding-right:76px}
 }
 @media(max-width:900px){.case-head .case-hero-pair > figure:first-child{display:none}}
+
+/* Requirements flow-down diagram (rover page) */
+.req-flow{border:1px solid var(--line);border-radius:14px;background:#fff;padding:18px 18px 14px}
+.req-flow .rf-tier{border:1px solid var(--line);border-radius:10px;background:var(--bg-soft);padding:12px 14px}
+.req-flow .rf-label{display:block;font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:6px}
+.req-flow .rf-tier p{margin:0;font-size:.95rem;color:var(--ink)}
+.req-flow ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.req-flow li{font-size:.88rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 11px;color:var(--ink)}
+.req-flow .rf-arrow{text-align:center;color:var(--accent);font-size:1.2rem;line-height:1.5}
+.req-flow figcaption{margin-top:12px}
