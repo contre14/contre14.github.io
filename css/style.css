@@ -699,3 +699,17 @@ a.index-row:hover h3{color:var(--accent)}
 .rid{display:inline-block;font-size:.78rem;font-weight:700;line-height:1.5;color:var(--accent-dark);background:#dbeafe;border-radius:6px;padding:0 7px;white-space:nowrap}
 .req-table tr.sel td{background:#ecfdf5}
 .req-table tr.sel td:first-child{font-weight:700;box-shadow:inset 3px 0 0 #0f766e}
+
+/* Work maps of other sizes, sub-labels, and tables beside text */
+.se-map--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.se-map--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.se-map--3 a,.se-map--4 a{padding:14px 16px 16px}
+.se-map--3 b,.se-map--4 b{font-size:1rem}
+.se-map--3 .d,.se-map--4 .d{font-size:.86rem}
+@media(max-width:860px){.se-map--4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.se-map--3,.se-map--4{grid-template-columns:1fr}.se-map--3 a,.se-map--4 a{padding:10px 12px}}
+.se-map + .case-item,.se-map + .phase-head{margin-top:30px}
+.case-item .se-kind + h3{margin-top:0}
+.case-item p + .se-kind,.case-item .table-wrap + .se-kind,.case-item .more-detail + .se-kind,.case-item ul + .se-kind{margin-top:26px}
+.page-nav ~ .case-section h3[id]{scroll-margin-top:calc(var(--hdr,73px) + 96px)}
+.case-item.se-core > .table-wrap{align-self:start}

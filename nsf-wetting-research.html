@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210n">
+<link rel="stylesheet" href="css/style.css?v=20261210p">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -38,15 +38,16 @@
     <p class="role-line">NSF CSU-LSAMP Undergraduate Researcher · CSULB Space &amp; Combustion Lab · PI: Dr. Joseph Kalman · Jun 2021 – May 2024</p>
     <p class="summary">Binder-jet printing of solid rocket propellant depends on how a binder droplet wets ammonium perchlorate. I ran the droplet-impact tests, tightened the test procedure, and built the MATLAB pipeline that pulls the measurements out of each high-speed video.</p>
     <p class="outcome"><b>Outcome</b>One pipeline reduced 100+ test videos to the same three measurements and cut my analysis time per video by an estimated 50%. The data fed a peer-reviewed paper, which is a team result.</p>
-    
+    <div class="decisions"><h2>Decisions I made, and why they mattered</h2><ol><li><b>Automated the frame-by-frame measurements in MATLAB instead of measuring by hand.</b> Hand measurement would have limited the study to a handful of tests and made each result depend on who measured it. One pipeline handled 100+ videos.</li><li><b>Standardized the test procedure and inspected the hardware before every run.</b> Over time that turned an unreliable benchtop setup into a repeatable test.</li></ol></div>
     <p class="case-meta">Six authors, four on tests and analysis · 3 years · MATLAB, high-speed imaging at 15,000 fps</p>
     <figure class="case-hero">
           <a href="assets/img/wetting-highspeed.jpg" target="_blank" rel="noopener"><img src="assets/img/wetting-highspeed.jpg" width="1400" height="490" alt="Droplet-impact test rig and a high-speed image sequence of a droplet spreading"></a>
           <figcaption>The droplet-impact rig and one spreading sequence. From every frame the pipeline extracts spread diameter, contact angle, and contact-line velocity. Figure from the published paper (CC BY-NC-ND 4.0).</figcaption>
         </figure>
-    <nav class="case-jump" aria-label="On this page"><a href="#problem">Problem</a><a href="#my-work">My Work</a><a href="#result">Result</a><a href="#sources">Sources</a></nav>
+    
   </div>
 </section>
+<nav class="page-nav" aria-label="On this page"><div class="container"><span class="pn-label">On this page</span><div class="pn-list"><a href="#problem">Problem</a><a href="#test">1 Test method</a><a href="#pipeline">2 Data pipeline</a><a href="#reporting">3 Reporting</a><a href="#result">Result</a><a href="#sources">Sources</a></div></div></nav>
 <section class="case-section" id="problem">
   <div class="container">
     <h2>Problem</h2>
@@ -54,9 +55,24 @@
       <div>
         <p>The lab needed to measure how the structure of a polybutadiene binder changes the way a droplet spreads after it hits a surface. Two things made that hard.</p>
         <p>Spreading is over in milliseconds, so each test produces thousands of sub-millimeter frames that cannot be measured by hand. And the benchtop setup was not yet repeatable, so results varied from run to run.</p>
-        <details class="more-detail">
-          <summary>Technical details: test conditions</summary>
-          <div class="table-wrap">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case-section" id="my-work">
+  <div class="container">
+    <h2>My Work</h2>
+    <p class="mywork-intro">Three steps, in the order the work runs: a repeatable test, an automated analysis, and reporting.</p>
+    <ol class="se-map se-map--3"><li><a href="#test"><span class="n" aria-hidden="true">1</span><b>Test method</b><span class="d">Hardware checks, standard procedures, quality records</span></a></li><li><a href="#pipeline"><span class="n" aria-hidden="true">2</span><b>Data pipeline</b><span class="d">MATLAB, from raw frames to spreading data</span></a></li><li><a href="#reporting"><span class="n" aria-hidden="true">3</span><b>Reporting</b><span class="d">Weekly technical reports and a co-authored paper</span></a></li></ol>
+
+    <div class="case-item se-core" id="test">
+      <div>
+        <span class="se-kind se-kind--req">Step 1 &middot; Test method</span>
+        <h3>Making the test repeatable</h3>
+        <p>I inspected the test hardware before runs, wrote and updated the standardized procedures, and kept quality control records. Over time that turned an unreliable benchtop setup into a repeatable test.</p>
+      </div>
+      <div class="table-wrap">
         <table class="req-table">
           <caption>Test conditions, from the processing code and the paper.</caption>
           <thead><tr><th>Item</th><th>Value</th></tr></thead>
@@ -68,18 +84,11 @@
           </tbody>
         </table>
       </div>
-        </details>
-      </div>
     </div>
-  </div>
-</section>
 
-<section class="case-section" id="my-work">
-  <div class="container">
-    <h2>My Work</h2>
-
-    <div class="case-item case-item--full">
+    <div class="case-item case-item--full se-core" id="pipeline">
       <div>
+        <span class="se-kind se-kind--req">Step 2 &middot; Data pipeline</span>
         <h3>Automating the analysis in MATLAB <span class="key">Key decision</span></h3>
         <p>Measuring frames by hand would have limited the study to a handful of tests and made each result depend on who measured it. I automated the analysis so every video goes through the same steps and produces the same plots and tables.</p>
         <ul class="wins">
@@ -167,10 +176,10 @@
       </div>
     </div>
 
-    <div class="case-item">
+    <div class="case-item se-core" id="reporting">
       <div>
-        <h3>Making the test repeatable</h3>
-        <p>I inspected the test hardware before runs, wrote and updated the standardized procedures, and kept quality control records. Over time that turned an unreliable benchtop setup into a repeatable test.</p>
+        <span class="se-kind se-kind--req">Step 3 &middot; Reporting and roles</span>
+        <h3>Weekly technical reports</h3>
         <p>Each week I documented results, troubleshooting findings, and corrective actions in a technical report to the lab.</p>
         <h3 style="margin-top:22px">Who did what</h3>
         <p>The paper has six authors. Four of us ran experiments and analyzed data, the PI was responsible for the concept, and three authors wrote the manuscript. My part was the testing, the procedure, and the data reduction.</p>
@@ -220,6 +229,22 @@
     <div class="case-nav"><a href="lunar-rover.html">← Lunar rover</a><a href="shock-modeling.html">Next: Nonequilibrium shock model →</a></div>
   </div>
 </section>
+<script>
+(function(){var nav=document.querySelector('.page-nav');if(!nav)return;
+var hdr=document.querySelector('.site-header'),list=nav.querySelector('.pn-list');
+function setH(){document.documentElement.style.setProperty('--hdr',hdr.offsetHeight+'px');}
+setH();window.addEventListener('resize',setH);
+var links=[].slice.call(list.querySelectorAll('a'));
+var targets=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+var cur=-1;
+function upd(){var y=hdr.offsetHeight+nav.offsetHeight+90,k=-1,i;
+for(i=0;i<targets.length;i++){if(targets[i]&&targets[i].getBoundingClientRect().top<=y)k=i;}
+if(k!==cur){if(cur>=0)links[cur].removeAttribute('aria-current');
+if(k>=0){var a=links[k];a.setAttribute('aria-current','location');list.scrollLeft=a.offsetLeft-(list.clientWidth-a.offsetWidth)/2;}
+cur=k;}}
+var t=false;window.addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(function(){t=false;upd();});}},{passive:true});
+window.addEventListener('load',upd);upd();})();
+</script>
 </main>
 
 <footer class="site-footer">

@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210n">
+<link rel="stylesheet" href="css/style.css?v=20261210p">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -47,7 +47,7 @@
     
   </div>
 </section>
-<nav class="page-nav" aria-label="On this page"><div class="container"><span class="pn-label">On this page</span><div class="pn-list"><a href="#problem">Problem</a><a href="#system">System</a><a href="#power-budget">Power budget</a><a href="#power-trades">Power trades</a><a href="#thermal">Thermal control</a><a href="#heat-pipe">Heat-pipe loop</a><a href="#team">Team</a><a href="#result">Result</a><a href="#sources">Sources</a></div></div></nav>
+<nav class="page-nav" aria-label="On this page"><div class="container"><span class="pn-label">On this page</span><div class="pn-list"><a href="#problem">Problem</a><a href="#part-system">1 System level</a><a href="#part-power">2 Power subsystem</a><a href="#part-thermal">3 Thermal subsystem</a><a href="#part-team">4 Team leadership</a><a href="#result">Result</a><a href="#sources">Sources</a></div></div></nav>
 <section class="case-section" id="problem">
   <div class="container">
     <h2>Problem</h2>
@@ -55,38 +55,6 @@
       <div>
         <p>The customer need was a self-guided rover that locates water ice in the Moon&rsquo;s permanently shadowed regions, collects at least 20 samples of 100 g, operates for 50 days, and travels 2 km.</p>
         <p>A permanently shadowed crater has no sunlight. That rules out solar arrays, so power comes from a radioisotope generator with a steady 100 W output, while the drill needs 400 W and the drive motors 250 W. It also flips the thermal problem from collecting heat to managing it: outside, the rover sees &minus;205 &deg;C to 55 &deg;C, while the electronics have to stay between &minus;40 &deg;C and 40 &deg;C.</p>
-        <details class="more-detail">
-          <summary>Technical details: power requirements (6)</summary>
-          <div class="table-wrap">
-        <table class="req-table req-table--stack">
-          <caption>Power subsystem requirements. All six are verified by test in the plan (CDR slides 6 and 60).</caption>
-          <thead><tr><th>ID</th><th>The power system shall</th><th>Test</th></tr></thead>
-          <tbody>
-            <tr><td data-label="ID">R.2.5.1</td><td data-label="The power system shall">Generate a minimum of 100 W &plusmn;10 W</td><td data-label="Test">PW&#8209;P.2</td></tr>
-            <tr><td data-label="ID">R.2.5.2</td><td data-label="The power system shall">Charge two 450 W &plusmn;10 batteries</td><td data-label="Test">PW&#8209;P.3</td></tr>
-            <tr><td data-label="ID">R.2.5.3</td><td data-label="The power system shall">Provide 100 W &plusmn;10 to the avionics system</td><td data-label="Test">PW&#8209;P.1</td></tr>
-            <tr><td data-label="ID">R.2.5.4</td><td data-label="The power system shall">Provide 400 W &plusmn;10 to the ice-extraction system</td><td data-label="Test">PW&#8209;P.1</td></tr>
-            <tr><td data-label="ID">R.2.5.5</td><td data-label="The power system shall">Provide 250 W &plusmn;10 to move the rover</td><td data-label="Test">PW&#8209;P.1</td></tr>
-            <tr><td data-label="ID">R.2.5.6</td><td data-label="The power system shall">Protect instrumentation with an overload relay</td><td data-label="Test">PW&#8209;P.2</td></tr>
-          </tbody>
-        </table>
-      </div>
-        </details>
-        <details class="more-detail">
-          <summary>Technical details: thermal requirements (4)</summary>
-          <div class="table-wrap">
-        <table class="req-table req-table--stack">
-          <caption>Thermal subsystem requirements. All four are verified by test in the plan (CDR slides 6 and 73).</caption>
-          <thead><tr><th>ID</th><th>Requirement</th><th>Test</th></tr></thead>
-          <tbody>
-            <tr><td data-label="ID">R.2.6.1</td><td data-label="Requirement">Operate within &minus;205 &deg;C to 55 &deg;C</td><td data-label="Test">Thermal balance (TH&#8209;P.1)</td></tr>
-            <tr><td data-label="ID">R.2.6.2</td><td data-label="Requirement">Keep internal electronics between &minus;40 &deg;C and 40 &deg;C</td><td data-label="Test">Thermal vacuum (TH&#8209;P.2)</td></tr>
-            <tr><td data-label="ID">R.2.6.3</td><td data-label="Requirement">Keep external cameras and sensors between &minus;40 &deg;C and 70 &deg;C</td><td data-label="Test">Thermal vacuum (TH&#8209;P.2)</td></tr>
-            <tr><td data-label="ID">R.2.6.4</td><td data-label="Requirement">Keep the collected water between 0 &deg;C and 100 &deg;C</td><td data-label="Test">Thermal isolation (TH&#8209;P.3)</td></tr>
-          </tbody>
-        </table>
-      </div>
-        </details>
       </div>
       <figure class="case-fig">
           <a href="assets/img/rover-overall.jpg" target="_blank" rel="noopener"><img src="assets/img/rover-overall.jpg" width="1514" height="778" loading="lazy" alt="Two SolidWorks views of the full rover with overall dimensions"></a>
@@ -99,8 +67,13 @@
 <section class="case-section" id="my-work">
   <div class="container">
     <h2>My Work</h2>
+    <p class="mywork-intro">Four parts: the system level, the two subsystems I designed, and how I led the team. Each part lists what went in and what came out.</p>
+    <ol class="se-map se-map--4"><li><a href="#part-system"><span class="n" aria-hidden="true">1</span><b>System level</b><span class="d">Level 1 requirements, trade studies, verification</span></a></li><li><a href="#part-power"><span class="n" aria-hidden="true">2</span><b>Power subsystem</b><span class="d">Requirements, budget, power box, trade studies, risk</span></a></li><li><a href="#part-thermal"><span class="n" aria-hidden="true">3</span><b>Thermal subsystem</b><span class="d">Requirements, heat source, radiators, heat-pipe loop</span></a></li><li><a href="#part-team"><span class="n" aria-hidden="true">4</span><b>Team leadership</b><span class="d">Weekly interface meetings, three design reviews</span></a></li></ol><div class="se-index"><span class="se-index-label">Go straight to</span><a href="#system">Level 1 requirements</a><a href="#rover-flow">Requirements flow-down</a><a href="#system-trades">System trade studies</a><a href="#system-risk">System verification and risk</a><a href="#power-budget">Power requirements</a><a href="#power-box">Power box layout</a><a href="#power-interfaces">Electrical interfaces</a><a href="#power-trades">Power trade studies</a><a href="#power-risk">Power risk assessment</a><a href="#thermal">Thermal requirements</a><a href="#thermal-trade">Heat source trade study</a><a href="#radiators">Radiators</a><a href="#heat-pipe">Heat-pipe loop</a><a href="#thermal-risk">Thermal risk and test plan</a><a href="#team">Changes since PDR</a></div>
 
-    <div class="case-item" id="system">
+    <div class="phase-head" id="part-system"><span class="ph-num" aria-hidden="true">1</span><div class="ph-main"><span class="ph-when">Part 1 &middot; CDR slides 4 to 14</span><h3>System requirements, trade studies, and verification</h3></div>
+      <dl class="ph-io"><div><dt>Inputs</dt><dd>The customer need: find and collect water ice in a permanently shadowed lunar crater</dd></div><div><dt>Outputs</dt><dd>Five Level 1 requirements, three system trade studies, seven subsystems, three assembly verification procedures</dd></div></dl></div>
+
+    <div class="case-item se-core" id="system">
       <div>
         <span class="se-kind se-kind--req">Requirements &middot; Decomposition</span>
         <h3>System requirements and decomposition</h3>
@@ -118,7 +91,8 @@
           </tbody>
         </table>
         </div>
-        <h3 style="margin-top:22px">System trade studies <span class="key">Key decision</span></h3>
+        <span class="se-kind se-kind--trade">Trade study</span>
+        <h3 id="system-trades">System trade studies <span class="key">Key decision</span></h3>
         <p>Three Level 1 trade studies set the mission and the mobility architecture before any subsystem design: Cabeus crater as the site (85%), six equally distributed wheels (83%), and independent wheel drive (86.4%). <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
         <details class="more-detail">
           <summary>Technical details: system trade studies (3)</summary>
@@ -134,11 +108,12 @@
         </table>
       </div>
         </details>
-        <h3 style="margin-top:22px">System verification and risk</h3>
+        <span class="se-kind se-kind--req">Verification &middot; Risk</span>
+        <h3 id="system-risk">System verification and risk</h3>
         <p>The Level 1 requirements are verified at assembly level by three procedures: subsystem performance analysis, mission parameter analysis, and data analysis with final inspection. The mission risk assessment rated unpredictable soil behavior under the wheels as its high-consequence risk, mitigated by driving the rover in a lunar test bed.</p>
       </div>
       <div class="fig-stack">
-      <figure class="case-fig req-flow">
+      <figure class="case-fig req-flow" id="rover-flow">
           <div class="rf-tier"><span class="rf-label">Customer need</span>
             <p>Find and collect water ice in a permanently shadowed lunar crater.</p></div>
           <div class="rf-arrow" aria-hidden="true">&darr;</div>
@@ -162,15 +137,34 @@
       </div>
     </div>
 
-    <div class="case-item" id="power-budget">
+    <div class="phase-head" id="part-power"><span class="ph-num" aria-hidden="true">2</span><div class="ph-main"><span class="ph-when">Part 2 &middot; CDR slides 60 to 72</span><h3>Power subsystem</h3></div>
+      <dl class="ph-io"><div><dt>Inputs</dt><dd>Level 1 requirements; the avionics, drill, and drive motor loads</dd></div><div><dt>Outputs</dt><dd>Six power requirements, a power budget, the SolidWorks power box and wiring layout, two trade studies, three rated risks</dd></div></dl></div>
+
+    <div class="case-item se-core" id="power-budget">
       <div>
         <span class="se-kind se-kind--req">Requirements &middot; Power budget</span>
         <h3>Power requirements and budget</h3>
         <p>I wrote the six power requirements and tied each one to a test procedure. The generator&rsquo;s steady output is well below what the drill and the drive motors draw, so the battery pack has to cover the difference. I budgeted each load against the generator and the batteries: 100 W for avionics, 400 W for ice extraction, and 250 W for mobility.</p>
-        <h3 style="margin-top:22px">Power box and wiring layout in SolidWorks <span class="key">Key decision</span></h3>
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Power subsystem requirements. All six are verified by test in the plan (CDR slides 6 and 60).</caption>
+          <thead><tr><th>ID</th><th>The power system shall</th><th>Test</th></tr></thead>
+          <tbody>
+            <tr><td data-label="ID">R.2.5.1</td><td data-label="The power system shall">Generate a minimum of 100 W &plusmn;10 W</td><td data-label="Test">PW&#8209;P.2</td></tr>
+            <tr><td data-label="ID">R.2.5.2</td><td data-label="The power system shall">Charge two 450 W &plusmn;10 batteries</td><td data-label="Test">PW&#8209;P.3</td></tr>
+            <tr><td data-label="ID">R.2.5.3</td><td data-label="The power system shall">Provide 100 W &plusmn;10 to the avionics system</td><td data-label="Test">PW&#8209;P.1</td></tr>
+            <tr><td data-label="ID">R.2.5.4</td><td data-label="The power system shall">Provide 400 W &plusmn;10 to the ice-extraction system</td><td data-label="Test">PW&#8209;P.1</td></tr>
+            <tr><td data-label="ID">R.2.5.5</td><td data-label="The power system shall">Provide 250 W &plusmn;10 to move the rover</td><td data-label="Test">PW&#8209;P.1</td></tr>
+            <tr><td data-label="ID">R.2.5.6</td><td data-label="The power system shall">Protect instrumentation with an overload relay</td><td data-label="Test">PW&#8209;P.2</td></tr>
+          </tbody>
+        </table>
+      </div>
+        <span class="se-kind">Design</span>
+        <h3 id="power-box">Power box and wiring layout in SolidWorks <span class="key">Key decision</span></h3>
         <p>The power units had to share one bay and still reach loads on both levels of the chassis. I modeled the power box in SolidWorks, packaging the distribution unit, switching units, converter, and battery pack in a 30 in. box, and laid out the wiring routes to the wheel motors, the drill motor, and up through the deck openings to the GNC, telecom, and avionics bays.</p>
         <p>The chain runs from the generator through sequential and DC switching units, a battery charge and discharge unit for the NCA pack, and a main bus switching unit and DC-DC converter, to one power control and distribution unit that feeds every subsystem. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
-        <h3 style="margin-top:22px">Electrical interfaces</h3>
+        <span class="se-kind se-kind--req">Interface control</span>
+        <h3 id="power-interfaces">Electrical interfaces</h3>
         <p>I coordinated the electrical interfaces with the avionics lead and the other subsystem leads, so each one had a power allocation and a wiring route to design against.</p>
       </div>
       <div class="fig-stack">
@@ -185,9 +179,9 @@
       </div>
     </div>
 
-    <div class="case-item" id="power-trades">
+    <div class="case-item se-core" id="power-trades">
       <div>
-        <span class="se-kind se-kind--trade">Trade study &middot; Risk assessment</span>
+        <span class="se-kind se-kind--trade">Trade study</span>
         <h3>Power trade studies <span class="key">Key decision</span></h3>
         <p>Two weighted trade studies set the power hardware. For the source, a multi-mission radioisotope generator (MMRTG) scored 80%, against 70% for a GPHS-RTG and 50% for SNAP-27, on power output, heat generation, mass, and cost.</p>
         <p>For storage, NCA lithium-ion cells scored 85%, against 75% for LCO and 73% for NMC. NCA won on capacity, the heaviest-weighted criterion at 40%. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
@@ -204,7 +198,8 @@
         </table>
       </div>
         </details>
-        <h3 style="margin-top:22px">Power risk assessment</h3>
+        <span class="se-kind se-kind--req">Risk assessment</span>
+        <h3 id="power-risk">Power risk assessment</h3>
         <p>The power risk assessment carried three risks. The highest was power distribution: the complexity of the system could put thermal loads on the electronics that are hard to manage (high consequence, medium likelihood), answered with testing and simulation of the thermal loads.</p>
         <p>The second was a sudden demand from the wheel motors on unexpected terrain (medium, medium), answered with testing in a lunar test bed over terrain obstacles. The third was sourcing NCA batteries (low, low).</p>
         <details class="more-detail">
@@ -238,13 +233,32 @@
       </div>
     </div>
 
-    <div class="case-item" id="thermal">
+    <div class="phase-head" id="part-thermal"><span class="ph-num" aria-hidden="true">3</span><div class="ph-main"><span class="ph-when">Part 3 &middot; CDR slides 73 to 82</span><h3>Thermal subsystem</h3></div>
+      <dl class="ph-io"><div><dt>Inputs</dt><dd>Level 1 requirements; an environment from &minus;205 &deg;C to 55 &deg;C with no sunlight</dd></div><div><dt>Outputs</dt><dd>Four thermal requirements, two trade studies, two radiator panels, a heat-pipe loop, a thermal test plan</dd></div></dl></div>
+
+    <div class="case-item se-core" id="thermal">
       <div>
+        <span class="se-kind se-kind--req">Requirements</span>
+        <h3>Thermal requirements</h3>
+        <p>The thermal subsystem carried four requirements, each verified by a planned test.</p>
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Thermal subsystem requirements. All four are verified by test in the plan (CDR slides 6 and 73).</caption>
+          <thead><tr><th>ID</th><th>Requirement</th><th>Test</th></tr></thead>
+          <tbody>
+            <tr><td data-label="ID">R.2.6.1</td><td data-label="Requirement">Operate within &minus;205 &deg;C to 55 &deg;C</td><td data-label="Test">Thermal balance (TH&#8209;P.1)</td></tr>
+            <tr><td data-label="ID">R.2.6.2</td><td data-label="Requirement">Keep internal electronics between &minus;40 &deg;C and 40 &deg;C</td><td data-label="Test">Thermal vacuum (TH&#8209;P.2)</td></tr>
+            <tr><td data-label="ID">R.2.6.3</td><td data-label="Requirement">Keep external cameras and sensors between &minus;40 &deg;C and 70 &deg;C</td><td data-label="Test">Thermal vacuum (TH&#8209;P.2)</td></tr>
+            <tr><td data-label="ID">R.2.6.4</td><td data-label="Requirement">Keep the collected water between 0 &deg;C and 100 &deg;C</td><td data-label="Test">Thermal isolation (TH&#8209;P.3)</td></tr>
+          </tbody>
+        </table>
+      </div>
         <span class="se-kind se-kind--trade">Trade study</span>
-        <h3>Thermal control: a radioisotope heat source <span class="key">Key decision</span></h3>
+        <h3 id="thermal-trade">Thermal control: a radioisotope heat source <span class="key">Key decision</span></h3>
         <p>With no sun, the rover needs a heat source that runs steadily for the whole mission. I compared three heater types in a weighted trade study on temperature control, sustainability, energy efficiency, mass, and temperature uniformity.</p>
         <p>Radioisotope heater units scored 94%, against 82% for electrical heaters and 77% for patch heaters. The design then became a matter of moving that steady heat to where it is needed and rejecting the excess. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
-        <h3 style="margin-top:22px">Radiators</h3>
+        <span class="se-kind">Design</span>
+        <h3 id="radiators">Radiators</h3>
         <p>I designed two radiator panels in SolidWorks: a 3 &times; 3 ft back panel and a 4 &times; 4 ft main panel with a cutout for the mast, about 22 ft&sup2; in total.</p>
       </div>
       <figure class="case-fig">
@@ -253,13 +267,14 @@
         </figure>
     </div>
 
-    <div class="case-item" id="heat-pipe">
+    <div class="case-item se-core" id="heat-pipe">
       <div>
         <span class="se-kind">Design</span>
         <h3>Heat-pipe loop with a thermal switch <span class="key">Key decision</span></h3>
         <p>A flexible heat-pipe loop carries waste heat from the electronics box (the evaporator) to the radiator (the condenser). A thermal switch in the loop moves heat only when the box needs it, so the electronics do not overcool in the cold case.</p>
         <p>For the working fluid, ammonia scored 90% in a second trade study, against 67% for propylene and 60% for water, mainly on thermal conductivity and operating range. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
-        <h3 style="margin-top:22px">Risk and the test plan</h3>
+        <span class="se-kind se-kind--req">Risk &middot; Test plan</span>
+        <h3 id="thermal-risk">Risk and the test plan</h3>
         <p>The top thermal risk was that two radiators might not reject heat fast enough to hold the electronics in range (high consequence, medium likelihood). The plan answers it with thermal balance testing. Thermal vacuum testing covers the second risk, the ammonia freezing in the loop, and would show whether a different fluid is needed.</p>
       </div>
       <div class="fig-stack">
@@ -274,10 +289,13 @@
       </div>
     </div>
 
+    <div class="phase-head" id="part-team"><span class="ph-num" aria-hidden="true">4</span><div class="ph-main"><span class="ph-when">Part 4 &middot; SRR, PDR, and CDR</span><h3>Leading the team</h3></div>
+      <dl class="ph-io"><div><dt>Inputs</dt><dd>Seven subsystem leads and the review board&rsquo;s recommendations at PDR</dd></div><div><dt>Outputs</dt><dd>Three design reviews delivered and three recommendations closed</dd></div></dl></div>
+
     <div class="case-item" id="team">
       <div>
         <span class="se-kind">Leadership</span>
-        <h3>Leading the team</h3>
+        <h3>Weekly interface meetings and three reviews</h3>
         <p>Seven of us each led one subsystem. I ran weekly meetings with the subsystem leads to resolve interface issues and assign action items, and led the team through the SRR, PDR, and CDR reviews.</p>
         <p>Between PDR and CDR the team closed all three review-board recommendations: a new communication baseline, a wire-mesh wheel that sheds lunar dust, and a redundant navigation algorithm. In my team lead assessment at CDR, I named sublimation during drilling as the main open concern and set testing of the drill mechanism as the mitigation.</p>
         <details class="more-detail">
