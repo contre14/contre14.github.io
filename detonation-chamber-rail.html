@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Detonation chamber retrofit — Alexander Contreras</title>
-<meta name="description" content="M.S. project at UC Irvine: a retrofit of a detonation chamber support structure with a linear rail and saddles for modular access. Requirements, concept selection, saddle design, frame study, drawings, and bill of materials. Design stage.">
+<title>Detonation chamber retrofit: systems engineering — Alexander Contreras</title>
+<meta name="description" content="M.S. project at UC Irvine: systems engineering of a detonation chamber support and linear rail retrofit. Requirements, functional decomposition, traceability, trade studies, analysis, interfaces, and a verification plan. Design stage.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Detonation chamber retrofit — Alexander Contreras">
-<meta property="og:description" content="M.S. project at UC Irvine: a retrofit of a detonation chamber support structure with a linear rail and saddles for modular access. Requirements, concept selection, saddle design, frame study, drawings, and bill of materials. Design stage.">
+<meta property="og:title" content="Detonation chamber retrofit: systems engineering — Alexander Contreras">
+<meta property="og:description" content="M.S. project at UC Irvine: systems engineering of a detonation chamber support and linear rail retrofit. Requirements, functional decomposition, traceability, trade studies, analysis, interfaces, and a verification plan. Design stage.">
 <meta property="og:url" content="https://contre14.github.io/detonation-chamber-rail.html">
 <meta property="og:image" content="https://contre14.github.io/assets/img/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=20261210f">
+<link rel="stylesheet" href="css/style.css?v=20261210g">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -34,10 +34,10 @@
 <section class="case-head">
   <div class="container">
     <p class="crumbs"><a href="experience.html">Work</a> / Detonation chamber retrofit</p>
-    <h1>Retrofitting a detonation chamber for modular access</h1>
+    <h1>Systems engineering a detonation chamber retrofit</h1>
     <p class="role-line">Responsible Engineer · X Energy Laboratory, UC Irvine · Advisor: Dr. Xian Shi · Sep – Dec 2026</p>
-    <p class="summary">The lab&rsquo;s detonation chamber is a row of bolted aluminum sections weighing about 1,050 lb in total. Reaching one section meant two people lifting its neighbors off by hand. I designed a retrofit that reuses the lab&rsquo;s existing frame and adds a linear rail and saddles, intended to let one person slide a single section along a common axis.</p>
-    <p class="outcome"><b>Outcome</b>A delivered design package: SolidWorks models, a frame study, fabrication drawings, a quoted bill of materials, and a verification plan. The frame narrows from 24 in. to 10 in., which opens access on each side from about 15 in. to 22 in. It has not been built or tested yet.</p>
+    <p class="summary">The lab&rsquo;s detonation chamber is a row of bolted aluminum sections weighing about 1,050 lb in total. Reaching one section meant two people lifting its neighbors off by hand. I ran the retrofit as a systems engineering project: nine sponsor requirements, a functional decomposition traced to them, a trade study for each subsystem, analysis against the targets, defined interfaces, and a verification plan.</p>
+    <p class="outcome"><b>Outcome</b>A delivered design package in which eight of the nine requirements have a design response and all nine have a named verification step. The frame narrows from 24 in. to 10 in., which opens access on each side from about 15 in. to 22 in. It has not been built or tested yet.</p>
     <p class="case-meta">Individual, with weekly reviews by the PI and two graduate mentors · 10 weeks, Fall 2026 · SolidWorks, SolidWorks Simulation, hand calculations</p>
     <div class="case-hero-pair">
       <figure class="case-hero">
@@ -78,25 +78,15 @@
       <div>
         <p>The chamber&rsquo;s heaviest section weighs about 187 lb. To reach a channel in the middle, the sections around it must be unbolted, lifted off, put back, and realigned by trial. That takes two people, and a misaligned joint can spoil a test or keep the chamber from sealing.</p>
         <p>The chamber sits on a 24 in. wide T-slot frame between two optical tables that cannot move, which leaves 15.00 in. on one side and 15.69 in. on the other to work in.</p>
-        <details class="more-detail">
-          <summary>Technical details: sponsor requirements (8)</summary>
-          <div class="table-wrap">
-        <table class="req-table">
-          <caption>Starting targets from the sponsor&rsquo;s project description (report Table 2.1), shortened.</caption>
-          <thead><tr><th>Requirement</th><th>Starting target</th></tr></thead>
-          <tbody>
-            <tr><td>Load capacity</td><td>Heaviest chamber assembly plus fixtures, safety factor of 3 on yield for custom parts</td></tr>
-            <tr><td>Repeatability</td><td>&plusmn;1 mm and &plusmn;1&deg; at chamber interfaces</td></tr>
-            <tr><td>Operator effort</td><td>Under 50 lb to start motion, under 25 lb to sustain it, one person</td></tr>
-            <tr><td>Seal integrity</td><td>No rail or cart loads through sealing faces, bolts, or window mounts</td></tr>
-            <tr><td>Shock</td><td>Supports survive repeated detonation impulse loads without drift</td></tr>
-            <tr><td>Stability</td><td>Secured or fastened as a free-standing structure</td></tr>
-            <tr><td>Footprint</td><td>Inside the current bay, clear of shutoff valves, e-stops, and the breaker box</td></tr>
-            <tr><td>Interchange</td><td>Common mounting interface for both blocks and tubes</td></tr>
-          </tbody>
-        </table>
-      </div>
-        </details>
+        <h3>The sponsor&rsquo;s six objectives</h3>
+        <ol class="obj-list">
+          <li>Support every existing block and tube, with margin for planned additions.</li>
+          <li>Let one researcher open, close, move, and secure any chamber section without lifting it by hand.</li>
+          <li>Return each section to its test position repeatably, so alignment holds between runs.</li>
+          <li>Preserve sealing and pressure integrity, with no rail loads through sealing faces or window mounts.</li>
+          <li>Fit the current lab footprint without blocking gas feed, vacuum, ignition, or diagnostic lines.</li>
+          <li>If necessary, propose an alternative structure to the current T-slot frame.</li>
+        </ol>
       </div>
       <figure class="case-fig">
           <a href="assets/img/det-existing-setup.jpg" target="_blank" rel="noopener"><img src="assets/img/det-existing-setup.jpg" width="1200" height="900" loading="lazy" alt="Photo of the existing setup: aluminum chamber blocks sitting on a wide T-slot frame, with lab equipment stored underneath"></a>
@@ -109,54 +99,104 @@
 <section class="case-section" id="my-work">
   <div class="container">
     <h2>My Work</h2>
+    <nav class="case-subjump" aria-label="Sections of My Work"><a href="#requirements">Requirements</a><a href="#baseline">Baseline</a><a href="#functions">Functions</a><a href="#architecture">Architecture</a><a href="#trades">Trade studies</a><a href="#analysis">Analysis</a><a href="#interfaces">Interfaces</a><a href="#verification">Verification</a></nav>
 
-    <div class="case-item">
+    <div class="case-item" id="requirements">
       <div>
-        <h3>Baseline: inventory, survey, and functions</h3>
-        <p>I built a mass inventory from the lab&rsquo;s CAD models (20 unique components, 1,050.84 lb calculated, not weighed), then surveyed the bay and modeled it in SolidWorks so every concept could be checked against the real space.</p>
-        <p>I broke the system into five functions (support, translate, interface, locate and lock, integrate) and traced each one to the sponsor requirements it serves.</p>
-        <details class="more-detail">
-          <summary>Technical details: Mass inventory (4 rows)</summary>
-          <div class="table-wrap">
+        <h3>System requirements</h3>
+        <p>The sponsor&rsquo;s project description set nine starting requirements. I numbered them R01 to R09 and used them as the baseline for every later decision, so each trade study and each analysis answers a numbered requirement.</p>
+        <div class="table-wrap">
         <table class="req-table req-table--stack">
-          <caption>Main members of the rectangular chamber, from the CAD-based inventory (report Table 2.4).</caption>
-          <thead><tr><th>Component</th><th>Qty</th><th>Total mass (lb)</th></tr></thead>
+          <caption>The nine system requirements and the function each one was allocated to (report Tables 2.1 and 4.2), shortened.</caption>
+          <thead><tr><th>ID</th><th>Requirement</th><th>Starting target</th><th>Function</th></tr></thead>
           <tbody>
-            <tr><td data-label="Component">Modular blocks</td><td data-label="Qty">4</td><td data-label="Total mass (lb)">747.97</td></tr>
-            <tr><td data-label="Component">Window section</td><td data-label="Qty">7</td><td data-label="Total mass (lb)">150.82</td></tr>
-            <tr><td data-label="Component">Thin driver and cap</td><td data-label="Qty">2</td><td data-label="Total mass (lb)">57.73</td></tr>
-            <tr><td data-label="Component">Complete assembly</td><td data-label="Qty">282</td><td data-label="Total mass (lb)">1,050.84</td></tr>
+            <tr><td data-label="ID">R01</td><td data-label="Requirement">Load capacity</td><td data-label="Starting target">Heaviest chamber assembly plus fixtures, with a safety factor of 3 on yield for custom parts</td><td data-label="Function">Support</td></tr>
+            <tr><td data-label="ID">R02</td><td data-label="Requirement">Repeatability</td><td data-label="Starting target">&plusmn;1 mm and &plusmn;1&deg; at chamber interfaces when a section returns to position</td><td data-label="Function">Locate and lock</td></tr>
+            <tr><td data-label="ID">R03</td><td data-label="Requirement">Operator effort</td><td data-label="Starting target">Under 50 lb to start motion and under 25 lb to sustain it, one person, no lifting above the waist</td><td data-label="Function">Translate</td></tr>
+            <tr><td data-label="ID">R04</td><td data-label="Requirement">Locking</td><td data-label="Starting target">Held by the rail geometry (one degree of freedom) or by a controllable mechanical lock</td><td data-label="Function">Locate and lock</td></tr>
+            <tr><td data-label="ID">R05</td><td data-label="Requirement">Seal integrity</td><td data-label="Starting target">No rail or cart loads through sealing faces, bolts, or window mounts</td><td data-label="Function">Interface</td></tr>
+            <tr><td data-label="ID">R06</td><td data-label="Requirement">Shock and vibration</td><td data-label="Starting target">Supports survive repeated detonation impulse loads without drift</td><td data-label="Function">Support</td></tr>
+            <tr><td data-label="ID">R07</td><td data-label="Requirement">Stability</td><td data-label="Starting target">Meets free-standing structure rules (OSHA 1910.212(b)); secured or fastened</td><td data-label="Function">Support</td></tr>
+            <tr><td data-label="ID">R08</td><td data-label="Requirement">Footprint</td><td data-label="Starting target">Inside the current bay, clear of shutoff valves and e-stops, 3 ft from the breaker box</td><td data-label="Function">Integrate</td></tr>
+            <tr><td data-label="ID">R09</td><td data-label="Requirement">Chamber interchange</td><td data-label="Starting target">Common mounting interface or adapters for both blocks and tubes</td><td data-label="Function">Interface</td></tr>
           </tbody>
         </table>
       </div>
-        </details>
       </div>
-      <figure class="case-fig">
-          <a href="assets/img/det-survey-top.jpg" target="_blank" rel="noopener"><img src="assets/img/det-survey-top.jpg" width="1600" height="890" loading="lazy" alt="Dimensioned top view of the lab bay from my survey, showing the chamber frame between two optical tables with the access gaps and working area marked"></a>
-          <figcaption>My survey of the bay, top view, with the access gaps and working area dimensioned in inches (report Figure 2.2).</figcaption>
+      <figure class="case-fig req-flow">
+          <div class="rf-tier"><span class="rf-label">Sponsor need</span>
+            <p>One researcher can open, move, realign, and secure any chamber section without lifting it by hand.</p></div>
+          <div class="rf-arrow" aria-hidden="true">&darr;</div>
+          <div class="rf-tier"><span class="rf-label">6 project objectives</span>
+            <ul><li>Support every block and tube</li><li>One-person handling</li><li>Repeatable position</li><li>Protect seals</li><li>Fit the lab</li><li>New structure if needed</li></ul></div>
+          <div class="rf-arrow" aria-hidden="true">&darr;</div>
+          <div class="rf-tier"><span class="rf-label">9 system requirements</span>
+            <ul><li>R01 Load</li><li>R02 Repeatability</li><li>R03 Operator effort</li><li>R04 Locking</li><li>R05 Seal integrity</li><li>R06 Shock</li><li>R07 Stability</li><li>R08 Footprint</li><li>R09 Interchange</li></ul></div>
+          <div class="rf-arrow" aria-hidden="true">&darr;</div>
+          <div class="rf-tier"><span class="rf-label">5 functions</span>
+            <ul><li>Support</li><li>Translate</li><li>Interface</li><li>Locate and lock</li><li>Integrate</li></ul></div>
+          <div class="rf-arrow" aria-hidden="true">&darr;</div>
+          <div class="rf-tier"><span class="rf-label">Subsystems, each with a trade study</span>
+            <ul><li>Support structure</li><li>Rail mounting</li><li>Linear guide</li><li>Saddles</li><li>Handling</li><li>Retention</li></ul></div>
+          <div class="rf-arrow" aria-hidden="true">&darr;</div>
+          <div class="rf-tier"><span class="rf-label">Verification plan</span>
+            <ul><li>Design review</li><li>Procure and fabricate</li><li>Install</li><li>Verify and hand off</li></ul></div>
+          <figcaption>How the project flows from the sponsor&rsquo;s need down to the verification plan.</figcaption>
         </figure>
     </div>
 
-    <div class="case-item">
+    <div class="case-item" id="baseline">
       <div>
-        <h3>Reusing the frame instead of replacing it <span class="key">Key decision</span></h3>
-        <p>Replacing the frame was the obvious route, and it did not fit. A custom welded steel table could not be narrower than 18 in. and weighed 1,465 lb, more than the chamber. A steel beam or continuous plate could not be bought flat in a 170 in. length or carried into the lab. That left the frame already there, and the question of whether a much narrower T-slot frame would be stiff enough.</p>
-        <p>Beam estimates showed that support spacing matters more than plate thickness: going from four support stations to eight cut the estimated deflection under a 1,000 lbf point load from 9.55 mm to 0.75 mm.</p>
-        <p>A linear static study in SolidWorks Simulation on an 8 in. wide frame with seven stations (1,080.1 lbf plus gravity, 334,306 elements) predicted a peak stress of 1,055 psi and a peak displacement of 0.064 mm. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
-        <p><b>Margin:</b> 1,055 psi is about 30 times below the 31,200 psi yield of 6063-T6, against a required factor of 3. This is for the 8 in. study frame. The final 10 in. frame is the next analysis.</p>
-        <p>The final frame keeps the five existing upright stations and adds six cross members, so the rail is supported at 11 points 12 to 20 in. apart on one continuous 80 &times; 40 mm extrusion.</p>
+        <h3>Baseline: mass budget and lab constraints</h3>
+        <p>Before any concept work I measured what the system has to carry and where it has to fit.</p>
+        <p><b>Mass budget.</b> I built an inventory from the lab&rsquo;s CAD models: 20 unique components, 282 parts, and 1,050.84 lb for the rectangular chamber, with the center of gravity of each section. The heaviest single section is a 186.99 lb modular block. These are calculated masses, not weighed ones.</p>
+        <p><b>Lab survey.</b> I surveyed the bay and modeled it in SolidWorks so every concept could be checked against the real space.</p>
+        <div class="table-wrap">
+        <table class="req-table">
+          <caption>Constraints from the lab survey (report Table 2.5 and Section 2.4).</caption>
+          <thead><tr><th>Constraint</th><th>Measured</th></tr></thead>
+          <tbody>
+            <tr><td>Available workspace</td><td>211.25 &times; 54.69 in.</td></tr>
+            <tr><td>Existing frame</td><td>170 &times; 24 &times; 39 in.</td></tr>
+            <tr><td>Operator access gaps</td><td>15.00 in. and 15.69 in.</td></tr>
+            <tr><td>Tallest equipment</td><td>80.31 in.</td></tr>
+            <tr><td>Electrical separation</td><td>45.13 in. measured against a 42 in. design target</td></tr>
+            <tr><td>Operating height</td><td>39 in. today; acceptable range 6 in. lower to 12 in. higher</td></tr>
+            <tr><td>Window clamps</td><td>Bottom clamps extend 1.25 in. below the window section</td></tr>
+          </tbody>
+        </table>
+      </div>
+        <p style="margin-top:16px"><b>Derived design criteria.</b> From the inventory and the survey I set the targets the structure concepts were screened against.</p>
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Derived structural criteria used for concept screening (report Table 4.5).</caption>
+          <thead><tr><th>Parameter</th><th>Target</th><th>Driven by</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Parameter">Width</td><td data-label="Target">8 to 12 in.</td><td data-label="Driven by">Operator access on both sides (R08)</td></tr>
+            <tr><td data-label="Parameter">Length</td><td data-label="Target">170 to 205 in.</td><td data-label="Driven by">How the thin driver is supported</td></tr>
+            <tr><td data-label="Parameter">Height</td><td data-label="Target">31.75 to 49.75 in.</td><td data-label="Driven by">Allowed operating height range</td></tr>
+            <tr><td data-label="Parameter">Design load</td><td data-label="Target">3,150 lbf</td><td data-label="Driven by">1,050 lbf chamber weight times a factor of 3 (R01)</td></tr>
+            <tr><td data-label="Parameter">Storage</td><td data-label="Target">Central, under the structure</td><td data-label="Driven by">Keep the vacuum and electrical equipment where it is</td></tr>
+          </tbody>
+        </table>
+      </div>
         <details class="more-detail">
-          <summary>Technical details: Deflection estimates by number of stations</summary>
+          <summary>Technical details: Mass budget (10 lines)</summary>
           <div class="table-wrap">
         <table class="req-table req-table--stack">
-          <caption>Estimated deflection of a 6 in. frame with a 1 in. top plate under 1,000 lbf (report Table 4.24).</caption>
-          <thead><tr><th>Stations</th><th>Bay (in.)</th><th>Spread load (mm)</th><th>Point load (mm)</th></tr></thead>
+          <caption>Main components of the rectangular chamber from the CAD-based inventory (report Table 2.4). The total includes hardware not listed.</caption>
+          <thead><tr><th>Component</th><th>Qty</th><th>Unit mass (lb)</th><th>Total (lb)</th></tr></thead>
           <tbody>
-            <tr><td data-label="Stations">4</td><td data-label="Bay (in.)">56.7</td><td data-label="Spread load (mm)">2.19</td><td data-label="Point load (mm)">9.55</td></tr>
-            <tr><td data-label="Stations">5</td><td data-label="Bay (in.)">42.5</td><td data-label="Spread load (mm)">0.69</td><td data-label="Point load (mm)">4.03</td></tr>
-            <tr><td data-label="Stations">6</td><td data-label="Bay (in.)">34.0</td><td data-label="Spread load (mm)">0.28</td><td data-label="Point load (mm)">2.06</td></tr>
-            <tr><td data-label="Stations">7</td><td data-label="Bay (in.)">28.3</td><td data-label="Spread load (mm)">0.14</td><td data-label="Point load (mm)">1.19</td></tr>
-            <tr><td data-label="Stations">8</td><td data-label="Bay (in.)">24.3</td><td data-label="Spread load (mm)">0.07</td><td data-label="Point load (mm)">0.75</td></tr>
+            <tr><td data-label="Component">Modular aluminum blocks</td><td data-label="Qty">4</td><td data-label="Unit mass (lb)">186.99</td><td data-label="Total (lb)">747.97</td></tr>
+            <tr><td data-label="Component">Thin driver</td><td data-label="Qty">1</td><td data-label="Unit mass (lb)">47.25</td><td data-label="Total (lb)">47.25</td></tr>
+            <tr><td data-label="Component">Driver cap</td><td data-label="Qty">1</td><td data-label="Unit mass (lb)">10.48</td><td data-label="Total (lb)">10.48</td></tr>
+            <tr><td data-label="Component">Window flanges</td><td data-label="Qty">2</td><td data-label="Unit mass (lb)">5.32</td><td data-label="Total (lb)">10.63</td></tr>
+            <tr><td data-label="Component">Window body</td><td data-label="Qty">1</td><td data-label="Unit mass (lb)">38.04</td><td data-label="Total (lb)">38.04</td></tr>
+            <tr><td data-label="Component">Window panes</td><td data-label="Qty">2</td><td data-label="Unit mass (lb)">34.56</td><td data-label="Total (lb)">69.12</td></tr>
+            <tr><td data-label="Component">Window plates</td><td data-label="Qty">2</td><td data-label="Unit mass (lb)">16.52</td><td data-label="Total (lb)">33.03</td></tr>
+            <tr><td data-label="Component">Test cap</td><td data-label="Qty">1</td><td data-label="Unit mass (lb)">10.51</td><td data-label="Total (lb)">10.51</td></tr>
+            <tr><td data-label="Component">External C-clamps</td><td data-label="Qty">10</td><td data-label="Unit mass (lb)">2.44</td><td data-label="Total (lb)">24.44</td></tr>
+            <tr><td data-label="Component">Complete assembly</td><td data-label="Qty">282</td><td data-label="Unit mass (lb)"></td><td data-label="Total (lb)">1,050.84</td></tr>
           </tbody>
         </table>
       </div>
@@ -164,27 +204,125 @@
       </div>
       <div class="fig-stack">
       <figure class="case-fig">
-          <a href="assets/img/det-fea-study1.jpg" target="_blank" rel="noopener"><img src="assets/img/det-fea-study1.jpg" width="1600" height="465" loading="lazy" alt="Two simulation plots of the frame: von Mises stress and vertical displacement, each with a color scale"></a>
-          <figcaption>Study 1 on the 8 in. frame: von Mises stress in psi (left) and vertical displacement in mm (right) (report Figure 4.29).</figcaption>
+          <a href="assets/img/det-mass-inventory.jpg" target="_blank" rel="noopener"><img src="assets/img/det-mass-inventory.jpg" width="1600" height="339" loading="lazy" alt="Header of the mass inventory sheet: side and top views of the chamber with its six sections numbered and the assembly center of gravity marked"></a>
+          <figcaption>My Week 1 mass inventory sheet: the six chamber sections in side and top view with the assembly center of gravity (report Appendix A).</figcaption>
         </figure>
       <figure class="case-fig">
-          <a href="assets/img/det-base-frame.jpg" target="_blank" rel="noopener"><img src="assets/img/det-base-frame.jpg" width="1296" height="775" loading="lazy" alt="Dimensioned drawing of the final base frame in top, side, and end views"></a>
-          <figcaption>Final base frame, drawing BF-1: 169.49 in. long, 38.98 in. high, 9.78 in. main width, dimensions in inches (report Figure 4.30).</figcaption>
+          <a href="assets/img/det-survey-top.jpg" target="_blank" rel="noopener"><img src="assets/img/det-survey-top.jpg" width="1600" height="890" loading="lazy" alt="Dimensioned top view of the lab bay from my survey, showing the chamber frame between two optical tables with the access gaps and working area marked"></a>
+          <figcaption>My survey of the bay, top view, with the access gaps and working area dimensioned in inches (report Figure 2.2).</figcaption>
+        </figure>
+      <figure class="case-fig">
+          <a href="assets/img/det-survey-side.jpg" target="_blank" rel="noopener"><img src="assets/img/det-survey-side.jpg" width="1600" height="594" loading="lazy" alt="Dimensioned side view of the lab bay from my survey, showing the chamber on its frame, the equipment stored underneath, and the electrical clearance"></a>
+          <figcaption>Side view of the same survey: frame height, stored equipment, and the 42 in. electrical clearance target (report Figure 2.3).</figcaption>
         </figure>
       </div>
     </div>
 
+    <div class="case-item" id="functions">
+      <div>
+        <h3>Functional decomposition and traceability</h3>
+        <p>I broke the system into five functions and traced every requirement to the one function that owns it. Each function was then allocated to hardware, so each subsystem was designed against a short, known list of requirements.</p>
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Functions, the requirements they serve, and the hardware each was allocated to (report Tables 4.2 and 4.29).</caption>
+          <thead><tr><th>Function</th><th>What it must do</th><th>Requirements</th><th>Allocated to</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Function">Support</td><td data-label="What it must do">Carry every chamber section</td><td data-label="Requirements">R01, R06, R07</td><td data-label="Allocated to">Reconfigured frame, mounting extrusion, floor anchors</td></tr>
+            <tr><td data-label="Function">Translate</td><td data-label="What it must do">Let one operator move a section along the axis</td><td data-label="Requirements">R03</td><td data-label="Allocated to">Linear guide: one rail, seven carriages</td></tr>
+            <tr><td data-label="Function">Interface</td><td data-label="What it must do">Hold blocks and tubes without loading sealing faces</td><td data-label="Requirements">R05, R09</td><td data-label="Allocated to">Universal and interchangeable saddles</td></tr>
+            <tr><td data-label="Function">Locate and lock</td><td data-label="What it must do">Return a section to position and keep it there</td><td data-label="Requirements">R02, R04</td><td data-label="Allocated to">Adjustment brackets and screws; locks and end stops</td></tr>
+            <tr><td data-label="Function">Integrate</td><td data-label="What it must do">Stay compatible with the lab and its equipment</td><td data-label="Requirements">R08</td><td data-label="Allocated to">Frame layout in the lab model; central storage; crane position</td></tr>
+          </tbody>
+        </table>
+      </div>
+      </div>
+      <figure class="case-fig trace-fig">
+          <div class="table-wrap"><table class="trace-matrix">
+            <thead><tr><th scope="col">Function</th><th scope="col">R01</th><th scope="col">R02</th><th scope="col">R03</th><th scope="col">R04</th><th scope="col">R05</th><th scope="col">R06</th><th scope="col">R07</th><th scope="col">R08</th><th scope="col">R09</th></tr></thead>
+            <tbody><tr><th scope="row">Support</th><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td></td><td></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td></td></tr><tr><th scope="row">Translate</th><td></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Interface</th><td></td><td></td><td></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td></tr><tr><th scope="row">Locate and lock</th><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">Integrate</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="on"><span aria-hidden="true">&#9679;</span><span class="sr-only">traces</span></td><td></td></tr></tbody>
+          </table></div>
+          <figcaption>Traceability matrix: each function against the requirements it serves. Every requirement is owned by exactly one function (report Table 4.2).</figcaption>
+        </figure>
+    </div>
+
+    <div class="case-item case-item--full" id="architecture">
+      <div>
+        <h3>System architecture</h3>
+        <p>The final system has six branches. Reused, bought, and machined parts are kept separate, and the two branches that are not yet fully defined are marked as open.</p>
+        <figure class="case-fig pbs">
+          <div class="pbs-root">Chamber support and rail system</div>
+          <div class="pbs-grid">
+            <div class="pbs-node"><h4>Support structure</h4><ul><li>Existing 80/20 T-slot frame, reconfigured</li><li>169.49 in. long, 10 in. wide, 38.98 in. high</li><li>Five upright stations, six added cross members</li></ul><span class="st">Reused</span></div>
+            <div class="pbs-node"><h4>Rail mounting</h4><ul><li>One continuous 80 &times; 40 mm extrusion, laid flat</li><li>11 support points, 12 to 20 in. apart</li></ul><span class="st">Bought</span></div>
+            <div class="pbs-node"><h4>Linear guide</h4><ul><li>PBC Linear IVTAAQ</li><li>Two 2,160 mm rail sections</li><li>Seven carriages</li></ul><span class="st">Bought</span></div>
+            <div class="pbs-node"><h4>Saddles (V3)</h4><ul><li>7 universal plates</li><li>6 interchangeable plates</li><li>24 adjustment brackets</li><li>Driver stand and two side walls</li></ul><span class="st">Machined, 40 parts</span></div>
+            <div class="pbs-node"><h4>Handling</h4><ul><li>Telescoping jib crane (preferred)</li><li>Hoist attachment points</li></ul><span class="st">Preferred, to confirm</span></div>
+            <div class="pbs-node"><h4>Retention</h4><ul><li>Longitudinal locks</li><li>End stops</li><li>Floor anchors</li></ul><span class="st">To be specified</span></div>
+          </div>
+          <ol class="load-path" aria-label="Load path"><li class="lp-label">Load path</li><li>Chamber section</li><li class="arr" aria-hidden="true">&rarr;</li><li>Interchangeable saddle</li><li class="arr" aria-hidden="true">&rarr;</li><li>Universal saddle</li><li class="arr" aria-hidden="true">&rarr;</li><li>Carriage</li><li class="arr" aria-hidden="true">&rarr;</li><li>Rail</li><li class="arr" aria-hidden="true">&rarr;</li><li>Mounting extrusion</li><li class="arr" aria-hidden="true">&rarr;</li><li>Frame</li><li class="arr" aria-hidden="true">&rarr;</li><li>Floor anchors</li></ol>
+          <figcaption>Product breakdown of the final proposed system with the status of each branch, and the load path from a chamber section to the floor (report Table 4.29 and Section 4.5).</figcaption>
+        </figure>
+        <div class="fig-grid">
+        <figure class="case-fig">
+          <a href="assets/img/det-components.jpg" target="_blank" rel="noopener"><img src="assets/img/det-components.jpg" width="1404" height="639" loading="lazy" alt="Six parts of the proposed system: frame, guide rail and carriage, universal saddle, interchangeable saddle, adjuster bracket, and driver middle stand"></a>
+          <figcaption>The parts that make up the system (report Figure 4.31).</figcaption>
+        </figure>
+        <figure class="case-fig">
+          <a href="assets/img/det-saddle-v3.jpg" target="_blank" rel="noopener"><img src="assets/img/det-saddle-v3.jpg" width="1548" height="374" loading="lazy" alt="Three final saddle assemblies made from flat plates with bolt-on L-brackets, for the block, the window, and the thin driver"></a>
+          <figcaption>The three saddle assemblies: block, window, and thin driver (report Figure 4.26).</figcaption>
+        </figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-item" id="trades">
+      <div>
+        <h3>Trade study 1: how the sections move</h3>
+        <p>I started from how three published rigs support their sections (the Caltech GALCIT detonation tube, a Warsaw University of Technology detonation tube, and a blast simulator), then compared three concepts for the Translate and Locate functions.</p>
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Support and handling concepts (report Table 4.3).</caption>
+          <thead><tr><th>Concept</th><th>For</th><th>Against</th><th>Outcome</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Concept">Linear rail</td><td data-label="For">Common axis for motion and alignment; commercial parts</td><td data-label="Against">Rail must be installed straight; higher part cost</td><td data-label="Outcome">Selected</td></tr>
+            <tr><td data-label="Concept">Overhead gantry</td><td data-label="For">Lifts heavy sections; vertical motion</td><td data-label="Against">Limited overhead clearance; still needs locating and locking</td><td data-label="Outcome">Not selected for moving sections</td></tr>
+            <tr><td data-label="Concept">Rolling cradle</td><td data-label="For">Sections move independently; simple and cheap</td><td data-label="Against">Lower positioning accuracy; needs a separate locating device</td><td data-label="Outcome">Not selected</td></tr>
+          </tbody>
+        </table>
+      </div>
+        <p style="margin-top:16px">A first universal cart model showed one support could take both chamber shapes, and listed seven problems to solve next: rail attachment, tube retention, locking, access to bolted joints, optical access, loading, and window clamp clearance.</p>
+      </div>
+      <figure class="case-fig">
+          <a href="assets/img/det-cart-concept.jpg" target="_blank" rel="noopener"><img src="assets/img/det-cart-concept.jpg" width="1600" height="374" loading="lazy" alt="Three SolidWorks views of an early universal cart: a block with a rectangular and a curved cutout, shown carrying a cylindrical tube and a rectangular block"></a>
+          <figcaption>First universal cart concept in SolidWorks, shown empty, with the cylindrical tube, and with a rectangular block (report Figure 4.2).</figcaption>
+        </figure>
+    </div>
+
     <div class="case-item">
       <div>
-        <h3>One rail, not two <span class="key">Key decision</span></h3>
-        <p>I compared an overhead gantry, rolling cradles, and a linear rail, and studied how three published detonation and blast rigs support their sections.</p>
-        <p>I chose a single linear guide with one carriage per chamber section. Two parallel rails resist rocking better, but they must stay parallel over 170 in. or the carriages bind. One rail removes that alignment job and lets the frame stay narrow. In exchange the carriage itself must resist roll, so roll moment rating became a selection criterion.</p>
-        <p>The PBC Linear IVTAAQ gives an 8.86 in. wide carriage for $389.04, where a track roller carriage of similar size cost $1,044.93. A 25 lbf side push gives a 400 lbf&middot;in. roll moment against a 2,505 lbf&middot;in. rating, and a loaded carriage should need 1.76 to 3.30 lbf to keep moving. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
+        <h3>Trade study 2: one rail, not two <span class="key">Key decision</span></h3>
+        <p>Two parallel rails resist rocking better, but they must stay parallel over 170 in. or the carriages bind. One rail removes that alignment job and lets the frame stay narrow. In exchange the carriage itself must resist roll, so roll moment rating became a selection criterion alongside width, load rating, and price.</p>
+        <p>The PBC Linear IVTAAQ gives an 8.86 in. wide carriage for $389.04, where a track roller carriage of similar size cost $1,044.93. Within the product family I chose the AAQ over the AAW because a 25 lbf side push 16 in. above the rail gives a 400 lbf&middot;in. roll moment: above the AAW rating of 345 and well inside the AAQ rating of 2,505.</p>
+        <p>The final layout is a single 170 in. rail in two sections, one carriage per block, two under the 48 in. window section, and one under the thin driver with a separate support at its outboard end.</p>
         <details class="more-detail">
-          <summary>Technical details: Carriages compared (6 options)</summary>
+          <summary>Technical details: Rail layouts considered (3)</summary>
           <div class="table-wrap">
         <table class="req-table req-table--stack">
-          <caption>Carriages compared (report Table 4.11). Prices are per carriage, recorded in October 2026.</caption>
+          <caption>Rail configurations (report Table 4.7).</caption>
+          <thead><tr><th>Layout</th><th>Description</th><th>Consideration</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Layout">Short single rail</td><td data-label="Description">About 170 in., with a separate support for the thin driver</td><td data-label="Consideration">Needs a separate way to support and handle the driver</td></tr>
+            <tr><td data-label="Layout">Extended single rail</td><td data-label="Description">About 205 in., carrying the whole chamber</td><td data-label="Consideration">Driver must be removed to create working space</td></tr>
+            <tr><td data-label="Layout">Dual rail</td><td data-label="Description">Main rail plus a secondary rail to park sections on</td><td data-label="Consideration">More rail, more floor width, and a way to transfer sections</td></tr>
+          </tbody>
+        </table>
+      </div>
+        </details>
+      </div>
+      <div class="fig-stack">
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Carriages compared. Prices are per carriage, recorded in October 2026 (report Table 4.11).</caption>
           <thead><tr><th>Product</th><th>Carriage W &times; L (in.)</th><th>Price</th></tr></thead>
           <tbody>
             <tr><td data-label="Product">HSR ball guide</td><td data-label="Carriage W &times; L (in.)">3.94 &times; 4.31</td><td data-label="Price">$403.06</td></tr>
@@ -196,18 +334,73 @@
           </tbody>
         </table>
       </div>
-        </details>
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Carriage families within the selected product line (report Table 4.12).</caption>
+          <thead><tr><th>Family</th><th>Carriage W &times; L (in.)</th><th>Roll rating (lbf&middot;in.)</th><th>Price</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Family">AAW</td><td data-label="Carriage W &times; L (in.)">4.92 &times; 7.87</td><td data-label="Roll rating (lbf&middot;in.)">345</td><td data-label="Price">$264.28</td></tr>
+            <tr><td data-label="Family">AAB</td><td data-label="Carriage W &times; L (in.)">6.89 &times; 8.86</td><td data-label="Roll rating (lbf&middot;in.)">1,513</td><td data-label="Price">$338.30</td></tr>
+            <tr><td data-label="Family">AAQ (selected)</td><td data-label="Carriage W &times; L (in.)">8.86 &times; 10.83</td><td data-label="Roll rating (lbf&middot;in.)">2,505</td><td data-label="Price">$389.04</td></tr>
+            <tr><td data-label="Family">ABK</td><td data-label="Carriage W &times; L (in.)">11.20 &times; 8.70</td><td data-label="Roll rating (lbf&middot;in.)">4,478</td><td data-label="Price">$496.71</td></tr>
+          </tbody>
+        </table>
       </div>
-      <figure class="case-fig">
-          <a href="assets/img/det-components.jpg" target="_blank" rel="noopener"><img src="assets/img/det-components.jpg" width="1404" height="639" loading="lazy" alt="Six parts of the proposed system: frame, guide rail and carriage, universal saddle, interchangeable saddle, adjuster bracket, and driver middle stand"></a>
-          <figcaption>The parts that make up the system. The frame is reused; the rail and carriage are bought; the saddles and brackets are machined (report Figure 4.31).</figcaption>
-        </figure>
+      </div>
     </div>
 
     <div class="case-item">
       <div>
-        <h3>Three saddle designs, each simpler to machine <span class="key">Key decision</span></h3>
-        <p>Each chamber section rides on a universal saddle bolted to the carriage and an interchangeable saddle that stays with the section, so a section can be lifted off without disturbing the carriages.</p>
+        <h3>Trade study 3: reusing the frame instead of replacing it <span class="key">Key decision</span></h3>
+        <p>Replacing the frame was the obvious route, and it did not fit. I took four structure options far enough to price them, model them, or ask suppliers for them.</p>
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Structure options and why each was kept or dropped (report Sections 4.2.6, 4.2.7, and 4.4).</caption>
+          <thead><tr><th>Option</th><th>What I found</th><th>Outcome</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Option">Custom welded steel table</td><td data-label="What I found">Rated for 5,000 lb, but 18 in. minimum width and 1,465 lb, more than the chamber</td><td data-label="Outcome">Rejected</td></tr>
+            <tr><td data-label="Option">Steel beam on A-frame stands</td><td data-label="What I found">Rectangular tube was the lightest and cheapest of three sections; modeled at 170 in. on four stands</td><td data-label="Outcome">Dropped: a 170 in. member is hard to buy, make, and carry into the lab</td></tr>
+            <tr><td data-label="Option">Continuous steel plate</td><td data-label="What I found">601 to 722 lb; bar stock stops at 144 in. and hot-rolled plate is not flat enough</td><td data-label="Outcome">Rejected</td></tr>
+            <tr><td data-label="Option">Reconfigured existing frame</td><td data-label="What I found">Reuses material on hand; open question was stiffness at a narrow width</td><td data-label="Outcome">Selected after analysis</td></tr>
+          </tbody>
+        </table>
+      </div>
+        <p style="margin-top:16px">Steel was dropped for procurement, fabrication, and installation reasons, not for strength. The steel model still earned its keep: I used it to check clearances and place the lifting crane in the lab layout.</p>
+        <details class="more-detail">
+          <summary>Technical details: Steel sections compared (3)</summary>
+          <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Steel beam options with nine support legs (report Table 4.16). Material only.</caption>
+          <thead><tr><th>Section</th><th>Width &times; depth (in.)</th><th>Structure weight (lb)</th><th>Material cost</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Section">Rectangular tube</td><td data-label="Width &times; depth (in.)">12.00 &times; 4.00</td><td data-label="Structure weight (lb)">429</td><td data-label="Material cost">$1,786.26</td></tr>
+            <tr><td data-label="Section">W8&times;35 beam</td><td data-label="Width &times; depth (in.)">8.02 &times; 8.12</td><td data-label="Structure weight (lb)">559</td><td data-label="Material cost">$2,229.85</td></tr>
+            <tr><td data-label="Section">W10&times;49 beam</td><td data-label="Width &times; depth (in.)">10.00 &times; 10.00</td><td data-label="Structure weight (lb)">757</td><td data-label="Material cost">$2,097.44</td></tr>
+          </tbody>
+        </table>
+      </div>
+        </details>
+      </div>
+      <div class="fig-stack">
+      <figure class="case-fig">
+          <a href="assets/img/det-rfq-layouts.jpg" target="_blank" rel="noopener"><img src="assets/img/det-rfq-layouts.jpg" width="1600" height="846" loading="lazy" alt="Two side-view sketches of steel support layouts: three coupled 60 inch stands, and a single continuous 170 inch beam on four A-frame stations"></a>
+          <figcaption>The two steel layouts I prepared for quotation: three coupled stands or one continuous beam (report Appendix E).</figcaption>
+        </figure>
+      <figure class="case-fig">
+          <a href="assets/img/det-steel-concept.jpg" target="_blank" rel="noopener"><img src="assets/img/det-steel-concept.jpg" width="1600" height="528" loading="lazy" alt="SolidWorks model of a long steel beam on four A-frame supports, with elevation and end views"></a>
+          <figcaption>The continuous beam on four A-frame supports, modeled in SolidWorks (report Figure 4.27).</figcaption>
+        </figure>
+      <figure class="case-fig">
+          <a href="assets/img/det-table-concept.jpg" target="_blank" rel="noopener"><img src="assets/img/det-table-concept.jpg" width="1600" height="384" loading="lazy" alt="Sketch of a long steel table on casters with a steel top plate and storage plates for the vacuum and electrical equipment"></a>
+          <figcaption>The table configuration I drew for the supplier inquiry (report Figure 4.19).</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="case-item">
+      <div>
+        <h3>Trade study 4: three saddle designs, each simpler to machine <span class="key">Key decision</span></h3>
+        <p>The saddle is the Interface function. Each chamber section rides on a universal saddle bolted to the carriage and an interchangeable saddle that stays with the section, so a section can be lifted off without disturbing the carriages.</p>
         <p><b>V1</b> nested one saddle inside the other. It needed six unique parts and two large faces machined to sit flat against each other.</p>
         <p><b>V2</b> cut material away to save cost, but the tabs and corners that remained needed tight tolerances, so the parts became harder to machine, not cheaper.</p>
         <p><b>V3</b> is two flat plates with bolt-on L-brackets that carry 5/8-18 adjustment screws and jam nuts. A 0.2 in. gap on each side lets the operator shift a section sideways or correct its yaw. Off-the-shelf brackets had one fastener and could rotate under load, so I designed a bracket with two mounting holes.</p>
@@ -231,26 +424,180 @@
       </div>
       <div class="fig-stack">
       <figure class="case-fig">
+          <a href="assets/img/det-saddle-v1.jpg" target="_blank" rel="noopener"><img src="assets/img/det-saddle-v1.jpg" width="1600" height="394" loading="lazy" alt="Three V1 saddle assemblies carrying a modular block, the window section on two stations, and the thin driver"></a>
+          <figcaption>V1 saddles carrying the block, the window section on two stations, and the thin driver (report Figure 4.22).</figcaption>
+        </figure>
+      <figure class="case-fig">
           <a href="assets/img/det-saddle-v1-v2.jpg" target="_blank" rel="noopener"><img src="assets/img/det-saddle-v1-v2.jpg" width="1187" height="388" loading="lazy" alt="Two saddle models side by side: V1, a nested tray, and V2, a plate with machined corner features and adjustment tabs"></a>
           <figcaption>V1 (left) nests one saddle in the other. V2 (right) removes material but keeps machined tabs and corners (report Figure 4.23).</figcaption>
         </figure>
       <figure class="case-fig">
-          <a href="assets/img/det-saddle-v3.jpg" target="_blank" rel="noopener"><img src="assets/img/det-saddle-v3.jpg" width="1548" height="374" loading="lazy" alt="Three final saddle assemblies made from flat plates with bolt-on L-brackets, for the block, the window, and the thin driver"></a>
-          <figcaption>V3, the final design: flat plates with bolt-on adjustment brackets for the block, window, and thin driver (report Figure 4.26).</figcaption>
+          <a href="assets/img/det-drawing-v3-assy.jpg" target="_blank" rel="noopener"><img src="assets/img/det-drawing-v3-assy.jpg" width="1600" height="1140" loading="lazy" alt="Assembly drawing of the V3 block saddle: two stacked flat plates on a carriage with four L-brackets and adjustment screws, in top, isometric, and two side views"></a>
+          <figcaption>V3 block saddle assembly drawing: two flat plates on the carriage with four bolt-on adjustment brackets (report Appendix D).</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="case-item" id="analysis">
+      <div>
+        <h3>Analysis against the requirements</h3>
+        <p><b>Operator effort (R03).</b> Using the manufacturer&rsquo;s rolling resistance coefficient of 0.008 to 0.015, a loaded 220 lbf station should need 1.76 to 3.30 lbf to keep moving, about 13% of the 25 lbf limit. <span class="evidence-tag evidence-tag--modeled">Modeled</span></p>
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Estimated force to sustain motion on a level rail (report Table 4.13).</caption>
+          <thead><tr><th>Moving weight</th><th>Estimated force</th><th>Share of the 25 lbf limit</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Moving weight">187 lbf (block only)</td><td data-label="Estimated force">1.50 to 2.81 lbf</td><td data-label="Share of the 25 lbf limit">11.2%</td></tr>
+            <tr><td data-label="Moving weight">220 lbf (loaded station)</td><td data-label="Estimated force">1.76 to 3.30 lbf</td><td data-label="Share of the 25 lbf limit">13.2%</td></tr>
+            <tr><td data-label="Moving weight">1,260 lbf (whole assembly)</td><td data-label="Estimated force">10.08 to 18.90 lbf</td><td data-label="Share of the 25 lbf limit">75.6%</td></tr>
+          </tbody>
+        </table>
+      </div>
+        <p style="margin-top:16px"><b>Support spacing (R01).</b> Beam estimates showed that spacing matters more than plate thickness: going from four support stations to eight cut the estimated deflection under a 1,000 lbf point load from 9.55 mm to 0.75 mm. That finding set the final design, where the rail is supported at 11 points.</p>
+        <p><b>Frame study (R01).</b> A linear static study in SolidWorks Simulation on an 8 in. wide frame with seven stations predicted a peak stress of 1,055 psi and a peak displacement of 0.064 mm. <span class="evidence-tag evidence-tag--modeled">Modeled</span> That is about 30 times below the 31,200 psi yield of 6063-T6, against a required factor of 3. The study is for the 8 in. frame; the final 10 in. frame is the next analysis.</p>
+        <p><b>Mounting extrusion (R01, operating height).</b> I compared two extrusions under the rail and chose the flatter one: it lowers the chamber by 40 mm and saves 21.1 lb, and its estimated local deflection is still only 0.136 mm.</p>
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Rail mounting extrusion options under a 208.3 lbf station load on a 19.5 in. span (report Table 4.28).</caption>
+          <thead><tr><th>Parameter</th><th>80 &times; 80 mm</th><th>80 &times; 40 mm, flat (selected)</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Parameter">Second moment of area</td><td data-label="80 &times; 80 mm">4.1235 in&#8308;</td><td data-label="80 &times; 40 mm, flat (selected)">0.6076 in&#8308;</td></tr>
+            <tr><td data-label="Parameter">Weight over 169.5 in.</td><td data-label="80 &times; 80 mm">60.4 lbf</td><td data-label="80 &times; 40 mm, flat (selected)">39.3 lbf</td></tr>
+            <tr><td data-label="Parameter">Estimated deflection</td><td data-label="80 &times; 80 mm">0.020 mm</td><td data-label="80 &times; 40 mm, flat (selected)">0.136 mm</td></tr>
+            <tr><td data-label="Parameter">Estimated bending stress</td><td data-label="80 &times; 80 mm">394 psi</td><td data-label="80 &times; 40 mm, flat (selected)">1,330 psi</td></tr>
+          </tbody>
+        </table>
+      </div>
+        <details class="more-detail">
+          <summary>Technical details: Frame study setup (Study 1)</summary>
+          <div class="table-wrap">
+        <table class="req-table">
+          <caption>SolidWorks Simulation setup for Study 1 (report Table 4.25 and Appendix F). Simplified extrusion geometry and bonded joints; mesh convergence was not checked independently.</caption>
+          <thead><tr><th>Item</th><th>Definition</th></tr></thead>
+          <tbody>
+            <tr><td>Frame</td><td>8 in. wide, seven support stations, continuous top plate</td></tr>
+            <tr><td>Materials</td><td>6063-T6 extrusions, 6061-T6 top plate</td></tr>
+            <tr><td>Loads</td><td>Six section loads of 208.3, 190.6, 194.2, 194.2, 194.5, and 98.3 lbf (1,080.1 lbf total) plus gravity</td></tr>
+            <tr><td>Restraints</td><td>14 fixed faces, 12 roller or slider faces, bonded contacts</td></tr>
+            <tr><td>Mesh</td><td>0.5 in. elements; 334,306 elements; 655,515 nodes</td></tr>
+          </tbody>
+        </table>
+      </div>
+        </details>
+        <details class="more-detail">
+          <summary>Technical details: Deflection estimates by number of stations</summary>
+          <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Estimated deflection of a 6 in. frame with a 1 in. top plate under 1,000 lbf (report Table 4.24).</caption>
+          <thead><tr><th>Stations</th><th>Bay (in.)</th><th>Spread load (mm)</th><th>Point load (mm)</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Stations">4</td><td data-label="Bay (in.)">56.7</td><td data-label="Spread load (mm)">2.19</td><td data-label="Point load (mm)">9.55</td></tr>
+            <tr><td data-label="Stations">5</td><td data-label="Bay (in.)">42.5</td><td data-label="Spread load (mm)">0.69</td><td data-label="Point load (mm)">4.03</td></tr>
+            <tr><td data-label="Stations">6</td><td data-label="Bay (in.)">34.0</td><td data-label="Spread load (mm)">0.28</td><td data-label="Point load (mm)">2.06</td></tr>
+            <tr><td data-label="Stations">7</td><td data-label="Bay (in.)">28.3</td><td data-label="Spread load (mm)">0.14</td><td data-label="Point load (mm)">1.19</td></tr>
+            <tr><td data-label="Stations">8</td><td data-label="Bay (in.)">24.3</td><td data-label="Spread load (mm)">0.07</td><td data-label="Point load (mm)">0.75</td></tr>
+          </tbody>
+        </table>
+      </div>
+        </details>
+      </div>
+      <div class="fig-stack">
+      <figure class="case-fig">
+          <a href="assets/img/det-frame-models.jpg" target="_blank" rel="noopener"><img src="assets/img/det-frame-models.jpg" width="1600" height="394" loading="lazy" alt="Three views of the 8 inch frame: a detailed model with the extrusion profile, a dimensioned drawing, and the simplified model used for analysis"></a>
+          <figcaption>The 8 in. study frame: detailed model, dimensioned drawing, and the simplified model used for the analysis (report Figure 4.28).</figcaption>
         </figure>
       <figure class="case-fig">
+          <a href="assets/img/det-fea-study1.jpg" target="_blank" rel="noopener"><img src="assets/img/det-fea-study1.jpg" width="1600" height="465" loading="lazy" alt="Two simulation plots of the frame: von Mises stress and vertical displacement, each with a color scale"></a>
+          <figcaption>Study 1 on the 8 in. frame: von Mises stress in psi (left) and vertical displacement in mm (right) (report Figure 4.29).</figcaption>
+        </figure>
+      <figure class="case-fig">
+          <a href="assets/img/det-base-frame.jpg" target="_blank" rel="noopener"><img src="assets/img/det-base-frame.jpg" width="1296" height="775" loading="lazy" alt="Dimensioned drawing of the final base frame in top, side, and end views"></a>
+          <figcaption>Final base frame, drawing BF-1: 169.49 in. long, 38.98 in. high, 9.78 in. main width, dimensions in inches (report Figure 4.30).</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="case-item case-item--full" id="interfaces">
+      <div>
+        <h3>Interfaces and integration</h3>
+        <p>I defined each interface from the chamber down to the floor and out to the lab, and recorded which ones are fixed in drawings and which are still open.</p>
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Interface list for the proposed system (report Sections 4.3 to 4.5).</caption>
+          <thead><tr><th>Interface</th><th>Definition</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Interface">Chamber section to interchangeable saddle</td><td data-label="Definition">Section sits between adjustment brackets with a 0.2 in. gap per side; 5/8-18 screws with jam nuts set lateral position and yaw; weight goes through the chamber body, not a sealing face</td><td data-label="Status">Drawn, revision A</td></tr>
+            <tr><td data-label="Interface">Interchangeable to universal saddle</td><td data-label="Definition">Flat plate bolted to flat plate; the interchangeable plate stays with its section when it is lifted off</td><td data-label="Status">Drawn, revision A</td></tr>
+            <tr><td data-label="Interface">Universal saddle to carriage</td><td data-label="Definition">Six recessed screws into the carriage&rsquo;s M8 threaded holes, heads flush with the plate</td><td data-label="Status">Drawn, revision A</td></tr>
+            <tr><td data-label="Interface">Carriage to rail</td><td data-label="Definition">V-wheel carriage with adjustable preload; one per block, two under the window, one under the driver</td><td data-label="Status">Selected from catalog</td></tr>
+            <tr><td data-label="Interface">Rail to mounting extrusion</td><td data-label="Definition">Two 2,160 mm rail sections on one continuous extrusion, so no joint in the support under the rail splice; 108 fastener sets</td><td data-label="Status">Splice alignment to validate</td></tr>
+            <tr><td data-label="Interface">Extrusion to frame</td><td data-label="Definition">11 transverse supports, 12 to 20 in. apart</td><td data-label="Status">Drawn (BF-1)</td></tr>
+            <tr><td data-label="Interface">Frame to floor</td><td data-label="Definition">Anchoring required; footings widened to 14 in. for anchors</td><td data-label="Status">Hardware to be specified</td></tr>
+            <tr><td data-label="Interface">System to lab</td><td data-label="Definition">22.35 in. clear per side, 18.35 in. where equipment projects; 18 in. local width at the gas-system end; equipment storage kept in the middle</td><td data-label="Status">Modeled (BF-2); to confirm in integrated CAD</td></tr>
+            <tr><td data-label="Interface">Lifting equipment to section</td><td data-label="Definition">Telescoping jib crane for taking a section fully off the rail</td><td data-label="Status">Mounting, reach, and hoist points to confirm</td></tr>
+          </tbody>
+        </table>
+      </div>
+        <div class="fig-grid">
+        <figure class="case-fig">
+          <a href="assets/img/det-integration-plan.jpg" target="_blank" rel="noopener"><img src="assets/img/det-integration-plan.jpg" width="1600" height="1118" loading="lazy" alt="Dimensioned floor plan of the lab with the chamber line between a larger and a smaller table, a jib crane angled at one end, and clearances marked"></a>
+          <figcaption>Lab integration study, floor plan: chamber line, both tables, door access, and the crane position. Drawn on the steel beam model (report Appendix E).</figcaption>
+        </figure>
+        <figure class="case-fig">
+          <a href="assets/img/det-integration-side.jpg" target="_blank" rel="noopener"><img src="assets/img/det-integration-side.jpg" width="1600" height="1114" loading="lazy" alt="Side view of the chamber on its support with a jib crane reaching over one end, dimensioned in inches"></a>
+          <figcaption>Lab integration study, side view: crane reach over the chamber line (report Appendix E).</figcaption>
+        </figure>
+        <figure class="case-fig">
+          <a href="assets/img/det-floor-plan.jpg" target="_blank" rel="noopener"><img src="assets/img/det-floor-plan.jpg" width="1264" height="915" loading="lazy" alt="Floor plan of the final structure in the lab, showing 22.35 inches of clearance on each side of the narrow frame between the two optical tables"></a>
+          <figcaption>The final structure in the bay, drawing BF-2: 22.35 in. clear on each side of the frame.</figcaption>
+        </figure>
+        <figure class="case-fig">
           <a href="assets/img/det-drawing-v3-1.jpg" target="_blank" rel="noopener"><img src="assets/img/det-drawing-v3-1.jpg" width="1600" height="1196" loading="lazy" alt="Engineering drawing of the V3 universal saddle plate with a hole table, tolerances, and machining notes"></a>
           <figcaption>Drawing sheet V3-1, the universal saddle: hole table, tolerances, and machining notes for a 0.625 in. 6061-T6 plate.</figcaption>
+        </figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-item case-item--full" id="verification">
+      <div>
+        <h3>Verification plan and requirement status</h3>
+        <p>Nothing here has been built, so no requirement is verified by test yet. For each requirement I recorded what the design provides, what evidence exists today, and the step that will verify it.</p>
+        <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Requirement status at the end of the design phase and the planned verification for each (report Table 4.31, Section 5.2, and Table 5.1), shortened.</caption>
+          <thead><tr><th>ID</th><th>Requirement</th><th>Design response</th><th>Evidence at handoff</th><th>Planned verification</th></tr></thead>
+          <tbody>
+            <tr><td data-label="ID">R01</td><td data-label="Requirement">Load capacity</td><td data-label="Design response">Rated carriages, V3 saddle plates, reused frame with 11 rail supports</td><td data-label="Evidence at handoff">Catalog ratings; frame study at 1,055 psi on the 8 in. frame</td><td data-label="Planned verification">Analysis of the final 10 in. frame with its real rail connections and anchors; custom parts against the factor of 3</td></tr>
+            <tr><td data-label="ID">R02</td><td data-label="Requirement">Repeatability</td><td data-label="Design response">Common rail axis; lateral adjustment screws with jam nuts</td><td data-label="Evidence at handoff">Design features only</td><td data-label="Planned verification">Test: demonstrate &plusmn;1 mm and &plusmn;1&deg; on the assembled system</td></tr>
+            <tr><td data-label="ID">R03</td><td data-label="Requirement">Operator effort</td><td data-label="Design response">V-wheel carriages, one section per carriage</td><td data-label="Evidence at handoff">Estimate of 1.76 to 3.30 lbf to sustain motion</td><td data-label="Planned verification">Test: measure starting and sustained push forces with one operator</td></tr>
+            <tr><td data-label="ID">R04</td><td data-label="Requirement">Locking</td><td data-label="Design response">Rail leaves one degree of freedom; jam nuts hold the adjustment</td><td data-label="Evidence at handoff">Design features only</td><td data-label="Planned verification">Specify longitudinal locks and end stops, then check retention on the built system</td></tr>
+            <tr><td data-label="ID">R05</td><td data-label="Requirement">Seal integrity</td><td data-label="Design response">Saddles carry weight through chamber bodies, not sealing faces</td><td data-label="Evidence at handoff">Load path defined in drawings</td><td data-label="Planned verification">Review of contact locations and load transfer</td></tr>
+            <tr><td data-label="ID">R06</td><td data-label="Requirement">Shock and vibration</td><td data-label="Design response">Not addressed in this phase</td><td data-label="Evidence at handoff">None</td><td data-label="Planned verification">Analysis under repeated detonation loading at the final design review</td></tr>
+            <tr><td data-label="ID">R07</td><td data-label="Requirement">Stability</td><td data-label="Design response">Narrow frame with widened anchor footings</td><td data-label="Evidence at handoff">Geometry defined; anchors not specified</td><td data-label="Planned verification">Analysis of lateral loads and joint stiffness; inspection of installed anchors</td></tr>
+            <tr><td data-label="ID">R08</td><td data-label="Requirement">Footprint</td><td data-label="Design response">Main frame 24 in. to 10 in.; storage kept in the middle</td><td data-label="Evidence at handoff">22.35 in. clear per side in the lab model</td><td data-label="Planned verification">Inspection of the integrated CAD against equipment and service clearances</td></tr>
+            <tr><td data-label="ID">R09</td><td data-label="Requirement">Chamber interchange</td><td data-label="Design response">One universal plate for every rectangular section</td><td data-label="Evidence at handoff">Rectangular saddles drawn</td><td data-label="Planned verification">Design cylindrical tube adapters on the same universal plate</td></tr>
+          </tbody>
+        </table>
+      </div>
+        <figure class="case-fig pbs">
+          <div class="pbs-grid pbs-grid--4">
+            <div class="pbs-node"><h4>1 &middot; Final design review</h4><ul><li>Integrated CAD and equipment clearances</li><li>Structural analysis of the final frame</li><li>Locking, anchoring, and lifting interfaces</li><li>Reconcile drawings and material callouts</li></ul><span class="st">Analysis and inspection</span></div>
+            <div class="pbs-node"><h4>2 &middot; Procure and fabricate</h4><ul><li>Revised machining and guide quotes</li><li>Confirm quantities and lead times</li><li>Rail splice preparation</li><li>Inspect received parts</li></ul><span class="st">Inspection</span></div>
+            <div class="pbs-node"><h4>3 &middot; Install</h4><ul><li>Reconfigure the existing frame</li><li>Install approved anchors</li><li>Align the rail</li><li>Fit carriages and saddles</li></ul><span class="st">Inspection</span></div>
+            <div class="pbs-node"><h4>4 &middot; Verify and hand off</h4><ul><li>Check alignment and retention</li><li>Measure starting and sustained forces</li><li>Demonstrate repeatable positioning</li><li>Document exceptions</li></ul><span class="st">Test and demonstration</span></div>
+          </div>
+          <figcaption>The four-phase implementation sequence I handed to the lab, with the release criteria for each phase (report Table 5.1).</figcaption>
         </figure>
       </div>
     </div>
 
     <div class="case-item case-item--full">
       <div>
-        <h3>Bill of materials and quote reconciliation</h3>
+        <h3>Cost, deliverables, and schedule</h3>
         <p>I built the bill of materials from supplier quotes. The machining quote covered 38 saddle parts at $5,238. The final design has 40, so I extended the quote at its own unit prices to $5,963.33 and rebuilt the bill of materials around the corrected count.</p>
         <p>The priced scope is $10,776.95 for the rail, carriages, mounting hardware, and machined parts. It is a budget for those parts and not an installed cost: lifting equipment, floor anchors, carriage locks, freight, and installation are not in it yet.</p>
-        <p>The handoff includes a four-phase plan: final design review, procurement and fabrication, installation, then verification with measured push forces and a repeatability check.</p>
+        <p>The project ran in four phases over ten weeks against eight sponsor deliverables, with a weekly review.</p>
         <details class="more-detail">
           <summary>Technical details: Procurement estimate by supplier</summary>
           <div class="table-wrap">
@@ -267,6 +614,25 @@
         </table>
       </div>
         </details>
+        <details class="more-detail">
+          <summary>Technical details: Sponsor deliverables and schedule (8 deliverables)</summary>
+          <div class="table-wrap">
+        <table class="req-table req-table--stack">
+          <caption>Deliverables and due dates set by the sponsor at the start of the project (report Tables 2.2 and 2.3), shortened.</caption>
+          <thead><tr><th>Deliverable</th><th>What it had to contain</th><th>Due</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Deliverable">D1 Requirements document</td><td data-label="What it had to contain">Measured inventory, positioning tolerances, safety constraints</td><td data-label="Due">Week 1</td></tr>
+            <tr><td data-label="Deliverable">D2 Design phase</td><td data-label="What it had to contain">Candidate designs with costs, pros and cons</td><td data-label="Due">Week 5</td></tr>
+            <tr><td data-label="Deliverable">D3 Design selection</td><td data-label="What it had to contain">Final choice with justification over the alternatives</td><td data-label="Due">End of week 5</td></tr>
+            <tr><td data-label="Deliverable">D4 Lab compatibility assessment</td><td data-label="What it had to contain">Floor plan with clearances and conflicts identified</td><td data-label="Due">Week 6</td></tr>
+            <tr><td data-label="Deliverable">D5 Design schematic (CAD)</td><td data-label="What it had to contain">Working assembly with load checks on critical parts</td><td data-label="Due">Week 6</td></tr>
+            <tr><td data-label="Deliverable">D6 Bill of materials</td><td data-label="What it had to contain">Quotes for commercial parts, estimates for custom parts</td><td data-label="Due">Week 7</td></tr>
+            <tr><td data-label="Deliverable">D7 Implementation plan</td><td data-label="What it had to contain">Procurement, fabrication, installation, commissioning</td><td data-label="Due">Week 8</td></tr>
+            <tr><td data-label="Deliverable">D8 Final review and handoff</td><td data-label="What it had to contain">Presentation, CAD, drawings, calculations, quotes</td><td data-label="Due">Week 9</td></tr>
+          </tbody>
+        </table>
+      </div>
+        </details>
       </div>
     </div>
   </div>
@@ -278,38 +644,15 @@
     <div class="case-item case-item--full">
       <div>
         <ul class="result-list">
+      <li><span class="what">Nine requirements traced to five functions and six hardware branches, each with a design status and a planned verification step</span><span></span><span class="src">Requirements, traceability, and verification tables above (report Tables 2.1, 4.2, 4.31, and 5.1).</span></li>
       <li><span class="what">Main frame width drops from 24 in. to 10 in.</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Base frame drawing BF-1. Local footings are 14 in. and 18 in. wide.</span></li>
       <li><span class="what">Working room beside the chamber grows from 15.00 and 15.69 in. to 22.35 in. per side</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Lab survey and floor plan, drawing BF-2.</span></li>
       <li><span class="what">A loaded carriage is predicted to need 1.76 to 3.30 lbf to keep moving, against a 25 lbf limit</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">Rolling resistance estimate for one section on its carriage. Starting and running forces still have to be measured.</span></li>
       <li><span class="what">Frame study predicts 1,055 psi peak stress, about 30 times below yield, and 0.064 mm peak displacement</span><span class="evidence-tag evidence-tag--modeled">Modeled</span><span class="src">SolidWorks Simulation Study 1 on the earlier 8 in. frame. The final 10 in. frame has not been analyzed yet.</span></li>
-      <li><span class="what">Full priced scope of $10,776.95 for rail, carriages, mounting hardware, and 40 machined saddle parts</span><span class="evidence-tag evidence-tag--projected">Projected</span><span class="src">Bill of materials revision 2. A budget estimate, not a purchase order. About $670 of it is new frame hardware; the existing frame is reused.</span></li>
+      <li><span class="what">Full priced scope of $10,776.95 for rail, carriages, mounting hardware, and 40 machined saddle parts</span><span class="evidence-tag evidence-tag--projected">Projected</span><span class="src">Bill of materials revision 2. A budget estimate, not a purchase order.</span></li>
       <li><span class="what">Delivered to the lab: models, fabrication drawings, the bill of materials, and a four-phase verification plan</span><span></span><span class="src">M.S. project report (MAE 294, Fall 2026).</span></li>
     </ul>
-        <figure class="case-fig">
-          <a href="assets/img/det-floor-plan.jpg" target="_blank" rel="noopener"><img src="assets/img/det-floor-plan.jpg" width="1264" height="915" loading="lazy" alt="Floor plan of the final structure in the lab, showing 22.35 inches of clearance on each side of the narrow frame between the two optical tables"></a>
-          <figcaption>The final structure in the bay, drawing BF-2: 22.35 in. clear on each side of the frame.</figcaption>
-        </figure>
-        <p style="margin-top:18px">Nothing here has been built, so no requirement is verified by test yet. The status I handed to the lab lists what the design provides and what is still to verify for each of the nine requirements.</p>
-        <details class="more-detail">
-          <summary>Technical details: Requirement status at handoff (9 requirements)</summary>
-          <div class="table-wrap">
-        <table class="req-table req-table--stack">
-          <caption>Requirement status at the end of the design phase (report Table 4.31), shortened.</caption>
-          <thead><tr><th>Requirement</th><th>What the design provides</th><th>Still to verify</th></tr></thead>
-          <tbody>
-            <tr><td data-label="Requirement">Load capacity</td><td data-label="What the design provides">Catalog ratings and a preliminary frame study support the concept</td><td data-label="Still to verify">Final load paths, custom parts, joints, and anchors against the yield margin</td></tr>
-            <tr><td data-label="Requirement">Repeatability</td><td data-label="What the design provides">Common rail plus fine adjustment screws</td><td data-label="Still to verify">&plusmn;1 mm and &plusmn;1&deg; not yet demonstrated</td></tr>
-            <tr><td data-label="Requirement">Operator effort</td><td data-label="What the design provides">Predicted 1.76 to 3.30 lbf to sustain motion</td><td data-label="Still to verify">Starting force, running force, one-person handling</td></tr>
-            <tr><td data-label="Requirement">Locking</td><td data-label="What the design provides">Rail guidance; adjustment screws with jam nuts</td><td data-label="Still to verify">Longitudinal locks and end stops not yet specified</td></tr>
-            <tr><td data-label="Requirement">Seal integrity</td><td data-label="What the design provides">Weight carried through chamber bodies, not sealing faces</td><td data-label="Still to verify">Contact locations and load transfer review</td></tr>
-            <tr><td data-label="Requirement">Shock</td><td data-label="What the design provides">Not addressed in this phase</td><td data-label="Still to verify">Repeated detonation loading</td></tr>
-            <tr><td data-label="Requirement">Stability</td><td data-label="What the design provides">Narrow frame geometry defined</td><td data-label="Still to verify">Floor anchors, lateral loads, joint stiffness</td></tr>
-            <tr><td data-label="Requirement">Footprint</td><td data-label="What the design provides">Main frame 24 in. to 10 in.</td><td data-label="Still to verify">Final equipment and service clearances</td></tr>
-            <tr><td data-label="Requirement">Interchange</td><td data-label="What the design provides">Rectangular saddles defined on a common plate</td><td data-label="Still to verify">Cylindrical tube adapters</td></tr>
-          </tbody>
-        </table>
-      </div>
-        </details>
+        <p style="margin-top:18px">Open at handoff: shock loading has not been evaluated, longitudinal locks, end stops, and floor anchors are not specified, and the cylindrical tube adapters are future work. Each of these is an entry in the verification plan above.</p>
       </div>
     </div>
   </div>
