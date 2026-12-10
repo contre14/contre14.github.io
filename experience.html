@@ -7,7 +7,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <title>Experience — Alexander Contreras</title>
-<link rel="stylesheet" href="css/style.css?v=9">
+<link rel="stylesheet" href="css/style.css?v=10">
 </head>
 <body>
 
@@ -176,57 +176,78 @@
     <div class="pcard">
       <div class="pcard-head">
         <div class="headmeta">Aug 2023 – May 2024 · CSULB Senior Design (Team Auger)</div>
-        <h2 class="big-title">Lunar Rover — Thermal Control System</h2>
-        <div class="headline">Project Manager &amp; Thermal Systems Lead · 7-person team</div>
+        <h2 class="big-title">Lunar Rover — Power System &amp; Electrical Integration</h2>
+        <div class="headline">Project &amp; Power Lead · 7-person team</div>
       </div>
-      <a href="assets/img/rover-external.jpg" target="_blank" rel="noopener">
-        <img class="pcard-hero clickable" src="assets/img/rover-external.jpg" alt="SolidWorks external view of the lunar rover with labeled subsystems">
-      </a>
+      <figure class="pcard-figure">
+        <a href="assets/img/rover-power-box.jpg" target="_blank" rel="noopener">
+          <img class="pcard-hero clickable" src="assets/img/rover-power-box.jpg" width="1600" height="630" alt="SolidWorks model of the rover power box: the power control and distribution unit, switching units, DC-DC converter, and NCA battery pack cabled together, with a dimensioned top view of the 30 inch box">
+        </a>
+        <figcaption class="pcard-caption">Power box electrical layout in SolidWorks: distribution unit, switching units, converter, and battery pack packaged and cabled inside a 30 in. box (CDR slide 65). Click to enlarge.</figcaption>
+      </figure>
       <div class="pcard-body">
-        <div class="support" style="margin-top:0">
-          <figure class="figure">
-            <a href="assets/img/radiator-design.jpg" target="_blank" rel="noopener">
-              <img src="assets/img/radiator-design.jpg" alt="SolidWorks radiator panel design with dimensions">
-            </a>
-            <figcaption>Radiator panel design (SolidWorks), sized for the required heat-rejection area. Click to enlarge.</figcaption>
-          </figure>
-          <figure class="figure">
-            <a href="assets/img/thermal-design.jpg" target="_blank" rel="noopener">
-              <img src="assets/img/thermal-design.jpg" alt="Thermal system overview on the rover">
-            </a>
-            <figcaption>Thermal-control layout — RHU heat source, main + back radiators, and the flexible heat-pipe loop. Click to enlarge.</figcaption>
-          </figure>
-        </div>
         <div class="pcard-cols">
           <div class="pcard-main">
             <p>
-              Our rover had to operate inside a permanently-shadowed lunar crater — no sunlight for warmth,
-              surface temperatures from −205 °C to 100 °C, and avionics that had to stay inside a survivable
-              band for the whole mission. I led the thermal design that kept them there, and managed the
-              7-person team through all four design reviews.
+              Our rover had to find and drill water ice inside a permanently shadowed lunar crater, where
+              there is no sunlight to run solar arrays. That leaves a radioisotope generator that makes
+              about 100 W continuously and loads that ask for far more in bursts: 400 W for ice extraction,
+              250 W for the drive motors, and 100 W for avionics. I led the 7-person team from proposal
+              through CDR and owned the power subsystem that had to cover those peaks.
             </p>
-            <p style="font-weight:600;color:var(--ink);margin-top:16px">How I approached it</p>
+            <p style="font-weight:600;color:var(--ink);margin-top:16px">What I owned</p>
             <ul class="wins">
-              <li>With no sun, the problem flips from <em>collecting</em> heat to <em>managing</em> it — I built the design around a radioisotope heater unit (RHU) as a steady source and sized everything to reject the excess</li>
-              <li>Designed the radiator panels in <b>SolidWorks</b>, iterating the geometry to ~22 ft² so heat-flux density dropped <b>~59%</b> — the margin needed to hold the survival band</li>
-              <li>A flexible heat-pipe loop (FHPL) with a thermal switch moves waste heat from the electronics box to the radiators only when needed, so the box doesn't overcool in the cold case</li>
-              <li>Wrote the thermal-balance / vacuum test plan to prove it out, and used mass/power/cost trade studies to steer the design — which also cut estimated project cost <b>~35%</b></li>
+              <li><b>SolidWorks wiring harness and electrical layout</b> — modeled the power box and harness in SolidWorks, packaging the power units in a 30 in. box and routing harness runs to the wheel motors, the drill motor, and the second-level GNC, telecom, and avionics bays</li>
+              <li><b>Avionics integration</b> — carried the avionics power interface from requirement to layout: a 100 W allocation and a harness route through the deck opening to the second-level avionics bay</li>
+              <li><b>Power distribution</b> — defined the chain from the MMRTG through sequential and DC switching, battery charge and discharge, main-bus switching, and DC-DC conversion to a power control and distribution unit that feeds each subsystem, with overload-relay protection for the instruments</li>
+              <li><b>Power budgeting</b> — developed power budgets for every load against the generator and NCA battery pack, showing a <b>20% margin</b> under modeled peak transient loads</li>
+              <li><b>Project lead</b> — led the cross-functional team in defining requirements and planning V&amp;V, documented requirements traceability for the SRR, PDR, and CDR reviews, and ran weekly meetings with subsystem leads to resolve interface issues. Cross-subsystem trade studies on cost, mass, and power cut estimated project cost by <b>35%</b></li>
             </ul>
+            <p class="evidence-note">
+              <b>Modeled result.</b> This was a design-stage project, so the 20% margin comes from the power
+              budget model under peak transient loads, not from hardware test, and the cost figure is an
+              estimate. Power testing (PW-P.1 to PW-P.3) is planned in the CDR. Thermal control was led by
+              the team's Heat Transfer Lead and is covered in CDR slides 73–81.
+            </p>
           </div>
           <aside class="pcard-side">
             <div class="tools-wrap">
               <h4>Tools</h4>
-              <span class="tag">SolidWorks</span><span class="tag">Thermal Design</span><span class="tag">Systems Eng.</span><span class="tag">V&amp;V</span>
+              <span class="tag">SolidWorks</span><span class="tag">Electrical Layout</span><span class="tag">Power Budgeting</span><span class="tag">Systems Eng.</span><span class="tag">V&amp;V</span>
             </div>
             <div class="links-col">
               <h4>Links</h4>
-              <a class="btn-link" href="assets/files/Alex_Contreras_LunarRover_CDR_Slides.pdf" target="_blank" rel="noopener">▶ My CDR Slides (29)</a>
+              <a class="btn-link" href="assets/files/lunar-rover-CDR.pdf#page=61" target="_blank" rel="noopener">▶ Power section in the CDR (slides 60–72)</a>
               <a class="btn-link" href="assets/files/lunar-rover-CDR.pdf" target="_blank" rel="noopener">Full CDR</a>
+              <a class="btn-link" href="assets/files/Alex_Contreras_LunarRover_CDR_Slides.pdf" target="_blank" rel="noopener">CDR excerpt (29 slides)</a>
               <a class="btn-link" href="assets/files/lunar-rover-PDR.pdf" target="_blank" rel="noopener">PDR</a>
               <a class="btn-link" href="assets/files/lunar-rover-IandT.pdf" target="_blank" rel="noopener">Integration &amp; Test</a>
-              <a class="btn-link" href="assets/files/lunar-rover-Proposal.pdf" target="_blank" rel="noopener">Proposal · SRR · SOW</a>
+              <a class="btn-link" href="assets/files/lunar-rover-Proposal.pdf" target="_blank" rel="noopener">Proposal</a>
+              <a class="btn-link" href="assets/files/lunar-rover-SRR.pdf" target="_blank" rel="noopener">SRR</a>
+              <a class="btn-link" href="assets/files/lunar-rover-SOW.pdf" target="_blank" rel="noopener">SOW</a>
             </div>
           </aside>
+        </div>
+
+        <div class="support">
+          <figure class="figure">
+            <a href="assets/img/rover-power-distribution.jpg" target="_blank" rel="noopener">
+              <img src="assets/img/rover-power-distribution.jpg" width="1600" height="582" loading="lazy" alt="Block diagram of the rover power system: MMRTG feeding switching units, a battery charge and discharge unit with NCA batteries, a main bus switching unit, a DC-DC converter, and a power control and distribution unit, with wiring routes to GNC, telecom, avionics, the drill motor, and the wheel motors">
+            </a>
+            <figcaption>Power distribution and wiring routes: MMRTG to the power control and distribution unit, then out to each subsystem (PDR slide 61). Click to enlarge.</figcaption>
+          </figure>
+          <figure class="figure">
+            <a href="assets/img/rover-power-components.jpg" target="_blank" rel="noopener">
+              <img src="assets/img/rover-power-components.jpg" width="1600" height="567" loading="lazy" alt="The rover power box and SolidWorks models of its seven units: sequential switching unit, DC switching unit, battery charge and discharge unit, main bus switching unit, DC-DC converter unit, power control and distribution unit, and NCA batteries">
+            </a>
+            <figcaption>The power box on the rover and the units inside it (CDR slide 64). Click to enlarge.</figcaption>
+          </figure>
+          <figure class="figure">
+            <a href="assets/img/rover-external.jpg" target="_blank" rel="noopener">
+              <img src="assets/img/rover-external.jpg" width="1400" height="525" loading="lazy" alt="SolidWorks external view of the lunar rover with labeled subsystems">
+            </a>
+            <figcaption>The full rover, a team design across seven subsystems. Click to enlarge.</figcaption>
+          </figure>
         </div>
       </div>
     </div>
